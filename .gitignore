@@ -1,0 +1,7 @@
+.env
+.venv/
+.mamba313/
+data/
+external/
+work/
+runs/

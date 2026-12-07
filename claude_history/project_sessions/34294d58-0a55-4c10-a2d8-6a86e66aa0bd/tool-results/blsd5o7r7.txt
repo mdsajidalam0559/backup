@@ -1,0 +1,260 @@
+# Fortysix
+
+**How a 46-qubit inverse square root works, and where its 16 qubits went: a walk through Syed Asad Ali's circuit.**
+
+The inverse-square-root task of the [Google Quantum AI circuit compilation competition](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) asks for a circuit that gives every integer x from 1 to 3,133,452 a phase of 1/√x turns. The score is the circuit's cost, **qubits × charge**, where the charge is its mean Toffoli count plus the price of its rotations. The best 62-qubit circuits have a charge of 1,509 (1,214 Toffolis plus 295 for rotations). This notebook takes apart a **46-qubit** circuit, [321aff836362](https://www.kaggle.com/code/syed3000/vqcc-own-circuit-portfolio-notebook) by **Syed Asad Ali**, with a charge of 1,742.67 (1,511.57 Toffolis plus 231.1
+
+**The short answer.** The 46-qubit circuit is not the 62-qubit design squeezed. It is a different algorithm: a square root in place of a wide lookup, a division in place of a long Horner chain. Its width is -25.8% (46 against 62), its charge is **+15.5%** (1,742.67 against 1,508.96), and the product is a cost saving of 14.3%. One qubit is worth about 38 Toffolis at this size. Section 5 has the qubit accounting, section 6 how the design got there.
+
+**How to read it.** Each section explains one idea in plain language, then shows it on the real circuit: tables computed from the circuit file, animations of one input (x = 161) that you can check by hand, and short exercises at the end. The code is hidden; click any cell to see it. New words are in the glossary just below. The notebook is a companion to [Tangfastic](https://www.kaggle.com/code/manwithacat/tangfastic-learning-the-62-qubit-invsqrroot), which does the same for a 62-qubit circuit; you do not need to have read it. There is also an [interactive circuit viewer](https://manwithacat.github.io/kickmix-macos/viewer/) (the 46-qubit circuit is its default once the update is deployed).
+
+**Evidence tiers.** Numbers carry the tier they were measured at:
+- *exact (all x)*: our bit-level simulation of the circuit over all 3,133,452 legal inputs, run locally with the `qhdl` tools of this project (embedded here and pinned by SHA-256);
+- *static*: counted from the circuit file, which this notebook reads and checks by SHA-256;
+- *sampled (this notebook)*: re-checked here on sampled inputs with a small Python tracer;
+- *author's source*: stated in the author's published generator source, which we read as data;
+- *sandbox build*: produced by running the author's generator in an isolated offline sandbox on our machine, not in this notebook (section 6);
+- *local official verifier*: the unmodified competition verifier on our local build;
+- *official verifier on Kaggle*: the gate at the end of this notebook.
+
+**AI assistance.** I wrote this notebook with Claude (Anthropic's AI model): it did the stage analysis and drafted the text and code under my direction, and I checked the results. Any mistakes are mine to correct; please say so in the comments.
+
+<details>
+<summary><b>Glossary: read this first (click to open)</b></summary>
+
+- **Qubit, wire, width.** A wire carries one qubit. The *live width* at an operation is the number of wires that hold something still needed. Q, the circuit's qubit count, is its peak live width.
+- **Basis state, trajectory.** These circuits only permute basis states and add phases. So one input x can be followed as a string of 0s and 1s on the wires (what the animations show). All x travel at once on a quantum computer, and the phases must come out right for each.
+- **Toffoli (CCX), CSWAP.** A Toffoli flips a target if two controls are both 1; it counts 1 in the charge. A controlled swap (CSWAP) swaps two wires if a control is 1; it also counts 1. CNOT, X, plain swaps and the phase gates Z and CZ are Clifford gates and are free.
+- **Rotation (Z_POW).** Multiplies the state by a phase of θ turns when its wire holds 1. A rotation by a general angle counts about 7 Toffolis here; a T gate (an eighth of a turn) counts a quarter.
+- **Charge.** Mean Toffolis per shot plus the rotation charge. **Cost = Q × charge.** One qubit is worth charge/Q Toffolis: the *exchange rate*.
+- **Measurement-based uncomputation (HMR).** Erasing a temporary wire for free: measure it in the X basis (the instruction is called HMR). The wire becomes 0. If the random outcome m is 1, each input picks up a sign (−1) to the power of the wire's value, which the circuit must cancel later with free Clifford gates conditioned on m. That owed sign is called a *ghost* or *phase debt*; cancelling it is a *phase correction*. The toy in section 4.4 shows it on one Toffoli.
+- **Hold, release, rebuild.** The three choices for a temporary value: keep a wire for it, free the wire and lose the value, or free the wire and rebuild the value later at a price.
+- **Peak run.** A stretch of operations at the circuit's full width. Lowering Q means freeing a wire in every peak run.
+- **Information-bearing.** A wire whose value cannot be computed from the other live wires, so it cannot be dropped and recomputed for free (the shift flags here).
+- **Normalise.** Shift x left by an even number 2k of places so that n = x·4ᵏ is between 2²⁰ and 2²². Then 1/√x = 2ᵏ/√n, so only 1/√n needs computing.
+- **Flags.** The four wires (q22 to q25) that hold k, the shift count, for the whole body of the circuit.
+- **Consuming square root, root v, residual h.** A square root computed in place: the 22 wires that held n end up holding a 12-bit root v and a 10-bit remainder h, with no copy.
+- **Table, coefficient D, metadata H.** A lookup table with 128 rows, addressed by the top 7 bits of v, gives a coefficient D and a few metadata bits H used to correct the root.
+- **Frame.** An invertible XOR-recombination of wires. A table can be loaded in a frame that makes the loader cheap, and the frame is undone later with free CNOTs. So the wires of a table word are *not* a plain binary number.
+- **Non-restoring division, quotient digit, quotient history.** A division in which each row adds *or* subtracts the divisor depending on the sign of the running remainder; the sign of each row is a ±1 quotient digit. Because a reversible circuit cannot subtract back without knowing whether it added, it must keep every digit (the quotient history) until the phase is written. Section 4.5 has a four-digit example.
+- **Phase kickback.** Writing a number into the phase, bit by bit, without ever storing it: a wire holding bit j of the number is rotated by 2ʲ times a base angle.
+- **Draw.** The verifier's measurement outcomes come from a random generator seeded with the file's SHA-256, so changing the bytes changes the draw a little.
+- **Names from the 62-qubit design (Tangfastic).** N_fwd and N_inv normalise forward and back, LUT is the wide lookup; A_a, A_b, A_c, CURV, DEC, SEED, LUT_b, LUT_c, PH1, PH2, MERGE are its other stages. They appear only in the comparison tables; see [Tangfastic](https://www.kaggle.com/code/manwithacat/tangfastic-learning-the-62-qubit-invsqrroot) for what each does. The 46-qubit stage names used here are in the table of section 4.9.
+
+</details>
+
+## 1. The task, and what a qubit is worth
+
+A quantum circuit acts on all inputs at once, but each input x is a basis state that the circuit follows as a string of 0s and 1s, and the circuit adds a phase to it. For this task the phase on input x must be 1/√x of a turn, to within 2⁻²⁴, for every x from 1 to 3,133,452 (22 bits). The circuit may use scratch qubits, but every one must be back to 0 at the end and x must be restored. *[the organisers' [paper](https://arxiv.org/abs/2610.23832) and verifier]*
+
+**The cost.** The score charges the circuit **qubits × charge**, where the charge counts expensive gates. A Toffoli counts 1. A rotation by a general angle counts about 7 Toffolis for the angles this verifier needs (28 T gates at a quarter of a Toffoli each); Clifford gates are free. Measurements are free and random, so some repair gates run only for some outcomes; the score uses the *mean* Toffoli count per shot.
+
+**The exchange rate.** Because cost = Q × charge, one qubit is worth charge/Q Toffolis. For the 46-qubit circuit that is 1,742.67 / 46 = **37.9 Toffolis per qubit**; for the 62-qubit pick it is 1,508.96 / 62 = **24.3**. A trick that frees one wire pays if it adds fewer Toffolis than that. The rate rises as the circuit narrows, because the same charge is shared by fewer qubits. *[charge: exact (all x)]*
+
+## 2. Credits and lineage
+
+The circuit is **Syed Asad Ali**'s. It is published in his Apache-2.0 notebook [VQCC own circuit portfolio](https://www.kaggle.com/code/syed3000/vqcc-own-circuit-portfolio-notebook) (version 12) and dataset [vqcc-own-circuit-portfolio](https://www.kaggle.com/datasets/syed3000/vqcc-own-circuit-portfolio) (version 12), together with the complete generator source that rebuilds it byte for byte. His file headers credit "Opus and Astra", which we read as the AI assistants he worked with. We obtained the circuit from our dataset [VQCC public circuits (Apache-2.0)](https://www.kaggle.com/datasets/manwithacat/vqcc-apache-public-circuits), which records its source, version and SHA-256 (`321aff8363621
+
+| circuit | who | qubits | cost (local official verifier) |
+| --- | --- | ---: | ---: |
+| **321aff836362** | **Syed Asad Ali**, notebook v12; author-reported exact expectation 1,511.5703 Toffolis, 1 T, 33 rotations | 46 | **80,162.73** |
+| 9c708f7b9abc | Asterios Panoras: a splice of WCao24's normaliser into Thomas Gamet's file, on the 62-qubit design; the current 62-qubit pick of our portfolio | 62 | 93,555.26 |
+| 2366b67cf072 | the [Tangfastic](https://www.kaggle.com/code/manwithacat/tangfastic-learning-the-62-qubit-invsqrroot) specimen: yoyobar's [circuit](https://www.kaggle.com/code/yoyobar/lb-22-99-invsqrt-101-62-qubits) as cleaned in [Leo Tang's notebook](https://www.kaggle.com/code/leotang09/vqcc-t7421-submission) | 62 | 100,692.56 |
+
+The 62-qubit line is the shared work of many authors: lookup-plus-Horner circuits developed in public notebooks (credits in section 8 and in Tangfastic). The 46-qubit circuit comes from a different line, the author's own; section 6.2 says what his package shows about it.
+
+**What we ran, and where.** Everything computed in this notebook comes from the circuit file; we do not run the author's generator here. For section 6 we ran his generator separately, in an isolated offline sandbox on our own machine, to rebuild the circuit and the intermediate steps of its width ladder; that evidence is embedded as data and labelled *sandbox build*.
+
+## 3. The headline numbers, and a correction
+
+The three circuits side by side, all measured on the files. Toffolis and widths are exact over all 3,133,452 inputs *[exact (all x), embedded]*; the costs are the local official verifier's *[local official verifier]*.
+
+**Reading the table.** The 46-qubit circuit has 74.2% of the pick's width and a **15.5% larger charge**. The Toffoli count is 24.5% higher (1,511.57 against 1,213.87); the rotation charge is 21.7% lower (231.10 against 295.09; 33 rotations against 41). The product of the two is 0.8568: a saving of 14.3%, all of it from width and then partly paid back in charge. *[exact (all x)]*
+
+**A correction to a common shorthand.** It is easy to read that the two lines have "about the same charge", 1,509 against 1,512. Those two numbers are not the same quantity: 1,509 is the 62-qubit pick's *total charge* (Toffolis plus rotations) and 1,512 is the 46-qubit circuit's *Toffoli count alone*. Compared like with like, the 46-qubit circuit pays 15.5% more charge for 25.8% fewer qubits. That is the real trade, and it is why the rest of this notebook asks what the extra charge bought.
+
+## 4. How the circuit computes 1/√x
+
+Here is the whole circuit in six boxes: the first four build the answer, the fifth writes it into the phase, the sixth undoes everything. The number in each box is its share of the mean Toffolis. *[exact (all x)]*
+
+Three facts frame everything below, and the checks in this section run them on sampled inputs. *[sampled (this notebook); exact (all x) for the stage Toffolis]*
+
+1. **The phase is complete soon after the endpoint's last rotation, at operation 10,594 of 34,789.** For almost every input it is right at that point; the three smallest inputs, x = 1, 2 and 3, still owe one half-turn Clifford phase, which the endpoint's own tidy-up pays at op 10,622. From about 31% of the way through, the phase equals 1/√x (with all measurement outcomes 0). The remaining **69% of the operations only clean up**: they erase every temporary and restore x, and they cost 775.57 of the 1,511.57 mean Toffolis.
+2. **The circuit works on a normalised copy.** x is shifted left by an even number of places so that n = x·4ᵏ lies in [2²⁰, 2²²), and k (0 to 10) is kept in four flag wires. Then 1/√x = 2ᵏ/√n.
+3. **1/√n is found as (1/s)·(1 − a small correction), where s = 1 + v/4096 ≈ √(n/2²⁰) comes from a square root.** The circuit computes the root v of n in place, looks up a coefficient from a 128-row table indexed by the top 7 bits of v, multiplies it by what is left over (the residual h), divides by s, and writes the quotient bit by bit into the phase.
+
+The 24 stages are the **builder's own cuts**: the author's generator marks each stage boundary by name, and we carried those cut points to the final file by an exact text-diff map. The four divider stages (marked ≈) are approximate: their boundaries are our reading, good to about ±30 operations, and the divider clean-up start to about ±250. The stage table with exact mean Toffolis and widths is in section 4.9.
+
+### 4.1 One input through every stage: x = 161
+
+The table below follows x = 161 (binary 10100001) through the circuit with all measurement outcomes 0. "What the wires hold" is read from the circuit at the end of each stage, using the builder's own owner map for the register names. Values for n, k, v and h are plain numbers; table words are shown as bits in wire order (they sit in a frame, so they are not binary numbers). *[sampled (this notebook): one input; the formulas are the author's integer model, the numbers are read from the circuit]*
+
+### 4.2 Normalise and root (operations 0–1,637)
+
+The first 609 operations turn x into n = x·4ᵏ in place, for even shifts only. A chain of prefix ANDs finds where the leading 1 sits; controlled swaps (CSWAPs, one Toffoli each, 51 Toffolis in all) then shift the register left by 2k places; and k, from 0 to 10, is written in binary into the four flag wires q22–q25. Shifting by an even number of places is enough, because moving x by two places scales 1/√x by exactly 2. The author's patch notes say this forward version needs the same Toffolis as the older one but peaks at 37 wires instead of 46 (the live-width profile here reads 36). *[static; exact (all x); author's source]*
+
+Then the consuming square root (stage ROOT, operations 609–1,637, 96 Toffolis) replaces the 22-bit n, *in the same 22 wires*, by two numbers: a 12-bit **root** v on q10–q21 and a 10-bit signed **residual** h on q0–q9. The root satisfies v ≈ 4096·(√(n/2²⁰) − 1). The author's notes describe a *consuming* root, digit by digit with a signed residual: each step consumes bits of n as it produces bits of the root, so no wires are added. *[author's source; the check in section 4.5 measures v against the exact value]*
+
+The first animation follows x = 161 through both stages. **Before op 609** the whole register is one number (the panel shows it and the flags). **After op 609** it is two: the root bits are drawn in orange and the residual bits in purple, and the panel shows each as a number against the value it ends on (v = 2,400, h = 41, from the table above).
+
+### 4.3 The table, the coefficient and the product (operations 1,638–6,720)
+
+Now the circuit needs a correction for the fact that s only approximates √n. A 128-row table indexed by the top 7 bits of v gives per-row constants (the author's names: a coefficient D of 13 bits and metadata bits H). The circuit loads them (LOAD1) and then runs small fixed-point stages from the author's code: a five-row *coefficient* adder that builds the coefficient from the table words and the low root bits (COEF1), a *seed* from three root bits (SEED), and a *product* with the residual h that ends in a signed 15-bit word P (PROD). *[author's source]*
+
+**Load.** The table words are not stored in plain binary: they are written in a **frame**, an invertible XOR-recombination chosen to make the loader and its clean-up cheaper, which later stages undo for free with CNOTs. The cell below checks, on sampled inputs covering all 128 rows, which wires depend on the address only and how many independent bit patterns the table has. *[sampled (this notebook)]*
+
+In the 62-qubit design the lookup writes 36 such wires and holds them for about 14,000 operations. Here the table has 128 rows, not 256, and the words are used and let go.
+
+**Measure the coefficient away.** At operation 6,707 a run of thirteen consecutive HMR instructions erases the 13 coefficient wires D by measurement (stage CRET). That is the end of the product, and it is the moment the circuit shrinks from 45 wires to 33 (the lowest point of the first half). The sign errors the measurements may leave are owed to the phase and repaid later, in the clean-up. The next section is a toy that shows why that is legal. *[static]*
+
+**Why a second load.** The coefficient is needed again at the end, to undo the product: undoing needs D as a *value*, and a phase cannot be read back. Rather than hold D for 10,000 operations through the divider, this circuit **lets it go and loads the table a second time** (71 Toffolis, stage LOAD2) when the clean-up needs it.
+
+### 4.4 Why measuring a value away is legal
+
+Start with the smallest case. A Toffoli computes t = a AND b onto a fresh wire, and we use t. Now we want t gone, for free. **Measure it in the X basis (HMR).** The wire is reset to 0 and the circuit gets a random bit m. The rule: each basis state picks up the sign (−1) to the power of m·t, where t is the value the wire held. If m = 0 nothing is owed. If m = 1 the state is wrong by a sign that depends on t = a·b, a function of wires that are still live, and one **CZ gate on a and b** cancels it exactly. The ledger below enumerates all cases. *[computed here: exact]*
+
+**The circuit's version.** The 13 coefficient wires D are each a function of the 7-bit table address (the check above found that the table wires depend on the address alone, on the inputs sampled). Measuring them away leaves the sign (−1) to the power of the sum of m_i times D_i(address): a function of 7 wires that are live for a long time. The circuit repays the debts of the table wires in its clean-up, above all in the long block of Clifford gates of stage BODY_RET (section 4.7), while the address is still there to be read. The animation steps through ops 6,700–6,735 one operation at a time for x = 161 with a random draw: the thirteen D wires (red) are measured one after another; the p
+
+### 4.5 The divider (stages DIV_FWD, DIV_CLEAN: 270 and 323 Toffolis)
+
+The quantity needed is (1/s)·(1 − correction), so the circuit now **divides by s = (4096 + v)/4096**. It is a **non-restoring division** in 24 rows: each row adds or subtracts the divisor, depending on the sign of the running remainder, and each row's sign is a ±1 quotient digit. A four-digit toy shows the idea (5/7 to four signed digits); the cell also shows why a reversible circuit must keep the digits. *[computed here: exact]*
+
+In the real divider the digits are wires. It must keep **every quotient digit** (the author's source calls them the quotient history) until the phase is written, and it needs them again to run the rows backwards afterwards. The division is therefore the largest single block of work: about 270 Toffolis forward (DIV_FWD) and 323 for the clean-up (DIV_CLEAN, whose start is approximate), together 593 Toffolis, 39% of the circuit. The clean-up has more because the author's patches retire several history signs there and rebuild them from AND programs (section 6). *[exact (all x); author's source]*
+
+The check below measures the result: when the endpoint ends, the phase times 2^(10−k) times s lies within 3 × 10⁻⁴ of 1 (2.4 × 10⁻⁴ on the inputs sampled here). The division alone gets that close; the table-and-product correction fixes the rest to the 2⁻²⁴ the verifier requires. *[sampled (this notebook)]*
+
+In the 62-qubit design there is no division: the same 1/√ is built as a quadratic polynomial with Horner's rule (Tangfastic §5), at the price of wide tables. The division costs 593 Toffolis here (forward and clean-up); the Horner stages that do the equivalent job in the 62-qubit design (A_a, A_b, A_c and CURV) cost 656.5 *[exact (all x)]*. They are close in Toffolis. What separates them is width.
+
+### 4.6 The phase endpoint (stage PHASE, operations 9,877–10,667, 105 Toffolis, 33 generic rotations and one T gate)
+
+A **rotation** Z_POW(q, θ) multiplies the state by a phase of θ turns when wire q holds 1. So a wire that holds bit j of a number, rotated by 2ʲ times a base angle, adds that bit's share of the number to the phase: the answer is *kicked back* into the phase, bit by bit, without ever being written down. The rotations here are binary fractions of a turn from 2⁻¹⁸ up to 2⁻⁴ (each with a tiny calibrated offset), one T gate (2⁻³ turn) and a few corrections near 10⁻¹¹ turn. *[sampled (this notebook)]*
+
+The stage also holds 63 controlled swaps. They are the stage's largest cost, and the author's divider source says what they do: they rotate the quotient word cyclically by the exponent, so that the digit that lands on each wire carries the right weight for this k. *[author's source]* One wire takes eight of them in sequence: the endpoint streams bits through it, instead of holding the whole quotient on 15 wires. (The author's source records 34 angle records and a 26-ring rotation layout for this stage.)
+
+The animation has **one frame per rotation operation**, plus a start frame and two clean-up frames. The wires that get rotated are drawn in green and the wire of the current rotation is ringed. The panel gives the wire, the angle, the wire's bit (a rotation on a wire holding 0 adds nothing), the phase so far, and **what is still to add** to reach 1/√161 = 0.0788110 turn. The bar fills as the phase approaches its target. *[sampled (this notebook), zero outcomes]*
+
+### 4.7 Undo everything (operations 10,668–34,788)
+
+What follows the endpoint is **uncomputation**, 69% of the operations. The circuit undoes the division (DIV_EXIT, DIV_CLEAN), reloads the table (LOAD2), undoes the coefficient and the product (COEF2 to A_REST), restores the raw root bits (R_PAID), clears the table (BODY_RET), and runs the square root and the normalisation backwards (ROOT_INV, NORM_INV) to restore x.
+
+**The table clean-up is the extreme case** (stage BODY_RET, operations 26,132–33,309). It holds 6.32 Toffolis on average. The cell below counts its Clifford phase gates from the circuit file: every table wire that was measured away left a sign that depends on the 7-bit address, and the repayment is written out as CZ and Z gates, in conditioned blocks. It is pure phase work at width 33–45 over more than 7,000 operations, and none of it appears in the score. *[static]*
+
+### 4.8 The whole circuit in one picture
+
+The figure shows the whole circuit for x = 161 with random measurement outcomes (a draw) as a still: the wire-by-operation raster (blue where a wire holds 1; 25 operations per pixel column), the 24 stage bands above it, the live width below, and the events discussed above. The first half fills the wires (x is rewritten into root and residual, the table words arrive) and the second half empties them again. The red ticks along the top edge are the HMR outcomes that flipped the sign in this draw. *[sampled (this notebook): one input, one draw]*
+
+### 4.9 Stage reference table
+
+The 24 stages of the builder's cut list. The mean Toffolis are exact over all inputs; the width is the exact live width; "ops at 46" counts operations at the full width. Stages marked ≈ are the four approximate divider stages. *[exact (all x); boundaries: the builder's cuts carried to the file by an exact diff map; ≈ our reading]*
+
+| stage | operations | what it does | mean Toffolis | live width | ops at 46 |
+| --- | --- | --- | ---: | ---: | ---: |
+| NORM | 0–609 | shift x left by an even number of places; write the shift count k in four flag wires | 51 | 22–36 | 0 |
+| ROOT | 609–1,638 | consuming square root: the 22 wires become 12 root bits v and 10 residual bits h | 96 | 26–39 | 0 |
+| LOAD1 | 1,638–5,248 | first table load: a 128-row table, addressed by the top 7 root bits, gives a coefficient D (13 wires) and metadata H (3) | 56 | 27–46 | 2,501 |
+| COEF1 | 5,248–5,563 | first coefficient arithmetic: the low root bits refine D | 44 | 42–46 | 126 |
+| META1 | 5,563–5,592 | first metadata bits measured away (rebuilt later) | 1 | 38–44 | 0 |
+| SEED | 5,592–5,704 | three-row seed from three root bits | 10 | 38–46 | 10 |
+| PROD | 5,704–6,707 | product of the coefficient and the residual h: a signed 15-bit word P | 103 | 43–46 | 444 |
+| CRET | 6,707–6,720 | the 13 coefficient wires measured away, one HMR each: width 45 to 33 | 0 | 33–45 | 0 |
+| DIV_FWD (≈) | 6,720–9,877 | divider, forward rows: divide by (4096 + v), keeping every quotient digit | 270 | 33–46 | 880 |
+| PHASE (≈) | 9,877–10,668 | phase endpoint: one rotation per quotient bit; the answer goes into the phase | 105 | 40–46 | 102 |
+| DIV_EXIT (≈) | 10,668–10,808 | divider exit | 5 | 41–45 | 0 |
+| DIV_CLEAN (≈) | 10,808–17,306 | divider clean-up: the rows run backwards, history signs retired and repaid | 323 | 31–46 | 533 |
+| LOAD2 | 17,306–21,361 | second table load (a different table; four root wires reused as work space) | 71 | 31–46 | 3,309 |
+| H3 | 21,361–21,378 | second H3 ready; root bit a6 measured away | 1 | 43–44 | 0 |
+| COEF2 | 21,378–21,681 | second coefficient arithmetic | 43 | 44–46 | 126 |
+| META2 | 21,681–21,766 | second metadata measured away; data for the inverse product | 0 | 43–44 | 0 |
+| SEED_CLR | 21,766–24,203 | inverse product, then the seed cleared | 130 | 40–46 | 213 |
+| CSRC | 24,203–24,232 | coefficient sources rebuilt | 3 | 41–41 | 0 |
+| A_REST | 24,232–24,734 | coefficient inverse: the table output is restored | 36 | 40–46 | 54 |
+| R_PAID | 24,734–26,132 | raw root bits restored; the root frame's debt repaid | 18 | 40–46 | 324 |
+| BODY_RET | 26,132–33,310 | body return: shared table clean-up, thousands of Clifford phase gates repay the measured-away wires, outputs erased | 6.32 | 33–45 | 0 |
+| ROOT_INV | 33,310–34,523 | square root undone: back to the normalised number | 96 | 26–39 | 0 |
+| NORM_INV | 34,523–34,778 | normalisation undone: back to x | 43.25 | 22–30 | 0 |
+| LAYOUT | 34,778–34,789 | final layout swaps | 0 | 22–24 | 0 |
+| | | **total** | **1,511.57** | 22–46 | 8,622 |
+
+The first half is a mirror of the second in two places: the root costs exactly 96 Toffolis going forward and 96 coming back, at the same widths, and the normalisation does the same (51 forward, 43.25 back, plus the author's changes at the end). The next cell recomputes this table from the circuit file and checks the stage means against sampled shots with random outcomes.
+
+## 5. Where the 16 qubits went
+
+Start with what cannot go. **The body is 26 wires.** x needs 22 qubits at the start and the end, and the circuit has to remember the shift, 4 flag wires (k from 0 to 10). Neither can be dropped: the exact all-x test on the first flag, q22, finds 573,648 states of the other 45 wires that occur with both q22 = 0 and q22 = 1, so the other wires cannot tell the circuit its value, and it has "no recompute of any degree" *[exact (all x), qhdl explain wire q22]*. The root bits and residual are the same 22 wires as the normalised number, in place. So the minimum is 26 wires, and **the 46-qubit circuit has 20 wires of scratch above that**. The 62-qubit design has 22 + 1 flag = 23 and **39 scratch wir
+
+The figure shows how many wires are live at each operation for the three circuits (top; the horizontal axis is the *fraction* of each circuit's operations, so the 46-qubit line, with 34,789 operations, is compressed against the 62-qubit lines with 44,410 and 36,965), and the 46-qubit circuit by stage (bottom). The 46-qubit line sits lower throughout: its average live width is 42.7 wires, the 62-qubit Tangfastic specimen's 55.1 and the pick's 53.7. Above the 22 input wires that is 20.7 scratch wires on average against 33.1. *[exact (all x), static liveness]*
+
+### 5.0 The register map: 62 against 46
+
+The same wires, drawn to scale at the lookup plateau, where both designs are at their widest. The 62-qubit design holds its 22 input wires, one flag, the 36 table words and 3 temporaries. The 46-qubit design holds its 22 wires *relabelled* after the root (12 root bits v and 10 residual bits h), four flags and 20 working wires, of which 16 carry table data (13 coefficient and 3 metadata wires) at the end of the first load. *[the plateau decompositions are exact (all x) and static; the 20-wire cap is the author's]*
+
+### 5.1 Two shapes of circuit
+
+The 62-qubit circuit is wide for a long, single stretch: **96 separate runs at full width** in the specimen, one of them 9,818 operations long, the lookup plateau, where 36 table words are held for about 14,000 operations while the lookup and the Horner chain run beside them (Tangfastic §4 and §8). To go from 62 to 61 you must free a wire in every one of those runs.
+
+The 46-qubit circuit is at its full width in **391 separate, short runs** (25% of operations, the longest 2,606). Almost every middle stage touches 46 somewhere (last column of the stage table): the two table loads, the coefficient stages, the divider rows. So the circuit is balanced rather than blocked: no single hold is responsible, and reaching 45 would need a saving in every one of those stages at once. The exact idle-wire test on the 46-qubit file finds that the four flag wires are idle across 283 of the 391 peak runs and are information-bearing (above); beyond them the next-longest idle wires cover at most 156 runs. *[exact (all x), static]*
+
+### 5.2 Width stage by stage, against the 62-qubit design
+
+Here is the Tangfastic specimen's stage map with the same statistics. (The current pick has the same stage structure. Its three spliced spans remove 122 static Toffolis in all (`qhdl diff`) and keep the peak at 62, but cut the time at full width to 9,214 operations in 74 runs.) *[exact (all x)]*
+
+| 62-qubit stage | mean Toffolis | live width | mean width | ops at 62 |
+| --- | ---: | ---: | ---: | ---: |
+| N_fwd | 71 | 23–48 | 33.4 | 0 |
+| LUT | 177 | 23–62 | 59.4 | 9,819 |
+| PH1 | 70 | 59–62 | 61.7 | 364 |
+| DEC | 43.98 | 53–62 | 58.5 | 2,076 |
+| A_a | 69 | 49–61 | 56.0 | 0 |
+| LUT_b | 43 | 51–56 | 55.5 | 0 |
+| A_b | 202 | 52–62 | 57.2 | 90 |
+| PH2 | 127 | 57–62 | 60.4 | 204 |
+| MERGE | 6 | 58–60 | 58.2 | 0 |
+| A_c | 248.5 | 53–62 | 57.4 | 154 |
+| LUT_c | 59 | 54–62 | 61.1 | 1,326 |
+| CURV | 137 | 40–62 | 57.3 | 396 |
+| SEED | 7 | 40–58 | 44.4 | 0 |
+| N_inv | 67 | 23–40 | 35.1 | 0 |
+
+The lookup, DEC and the three undo stages (A_c, LUT_c, CURV) hold 57 to 62 wires. In the 46-qubit circuit the corresponding stages (tables, coefficient, product, divider) are at 40 to 46. Three differences, from the two tables:
+- **The table is narrower.** 16 table wires (13 coefficient and 3 metadata; 20 working wires at the loader's peak), from a 7-bit address (128 rows), against 36 table wires (39 scratch wires at the plateau), from an 8-bit address (256 rows).
+- **The table words are not held.** The 62-qubit design holds its lookup words through the whole of the Horner chain and releases them only in SEED, about 14,500 operations later. The 46-qubit circuit loads, uses, then **measures the coefficient away** (the 13-HMR run, section 4.4) and **reloads** the table when the undo needs it.
+- **The arithmetic works on a smaller number.** The Horner chain carries a 17-bit slope and a 17-bit constant plus 14 digit wires. Here the correction is a product of a 13-bit coefficient and a 10-bit residual that is already in the body; the long, slowly-converging part is the divider, whose state is the running remainder and quotient history.
+
+### 5.3 The moves that got to 46
+
+The generator is a base design that already peaked at 48 qubits (the author's Q48 composition), with thirteen small patches on top, each of which lowers a local peak (section 6 lists them and shows the ladder). Each move is one of four kinds:
+- **measure away**: a wire is measured with HMR the moment its last reader is done, and the owed sign is repaid later by Clifford gates; free in Toffolis;
+- **rebuild**: the wire is needed again later, so it is recomputed from other live wires, at the cost of a few Toffolis (one for the top coefficient bit and for root bit a6, three for metadata bit H2, a short exact AND program for root bit v9 and for three history signs);
+- **reuse**: a wire's value is recovered by running something backwards (three raw root bits come back from the seed rows run in reverse, for no Toffoli), or consumed wires become working space (the second loader's work space includes four address wires);
+- **release early**: a carry is erased as soon as it has been used, instead of at the end of the adder.
+
+At 38 Toffolis per qubit, every one of these is a bargain: even the largest price stated in the patch headers, three Toffolis to rebuild H2, is about a twelfth of a qubit. The expensive part of narrowness is not in these moves. It is in having an algorithm whose state is small enough that such moves are enough.
+
+### 5.4 What it cost
+
+Sum the stages by what they do (62-qubit column: the Tangfastic specimen; the current pick is 113.6 Toffolis lower in total *[exact (all x)]*):
+
+| what | 62 qubits (Toffolis) | 46 qubits (Toffolis) | change |
+| --- | ---: | ---: | ---: |
+| normalise (forward and inverse) | 138.00 | 94.25 | -43.8 |
+| square root (forward and inverse) | 0.00 | 192.00 | +192.0 |
+| table loads and table clean-up | 279.00 | 133.32 | -145.7 |
+| coefficient, seed and product arithmetic | 707.48 | 389.00 | -318.5 |
+| divider and phase endpoint | 203.00 | 703.00 | +500.0 |
+| **all Toffolis** | **1,327.48** | **1,511.57** | **+184.1** |
+
+- **Gains:** the normalisation is 44 Toffolis cheaper, the table loads and clean-up 146 cheaper (a 128 × 16 table twice against a 256 × 36 table once), and the coefficient/seed/product arithmetic 318 cheaper.
+- **Costs:** the square root costs **192** that the 62-qubit design does not have, and the division with its phase endpoint is **500 more** than the 62-qubit phase stages. The divider is the price of the narrow state.
+- **Net:** +184 Toffolis against the specimen, and the rotations are cheaper (33 against 41, each about 3% cheaper at the verifier's measured margin); the charge ends 15.5% above the pick's.
+
+So where did the 16 qubits go? **The lookup plateau gives an exact ledger** (figure above), because both designs are at their peak there. The 62-qubit plateau is 22 (the input) + 1 (flag) + 36 (table words) + 3 (a handful of temporaries) = 62. The 46-qubit plateau is 22 + 4 (flags) + 20 (the loader's working wires, of which 16 hold table words when the load ends) = 46. The difference is 16 = 19 fewer scratch wires − 3 more flag wires: the narrower table and a loader with a working-space cap. *[exact (all x), static; the 3 temporaries are 39 − 36 and the 20 is the author's cap]* The same arithmetic holds at the other stages in the table below: wherever the 62-qubit design holds more than 
+
+Two warnings. These are our reading of the stage widths, not a wire-by-wire ledger: the designs are different algorithms, so no 16 particular wires correspond. And the 46-qubit circuit is tight almost everywhere: it reaches its full width in 12 of its 24 stages, the 62-qubit specimen in 8 of 14.
+
+| stage family | 62 qubits: max / mean live | 46 qubits: max / mean live |
+| --- | ---: | ---: |
+| normalise (forward and inverse) | 48 / 34.7 | 36 / 31.2 |
+| square root (forward and inverse) | none | 39 / 30.1 |
+| table loads and table clean-up | 62 / 59.3 | 46 / 44.0 |
+| coefficient, seed and product arithmetic | 62 / 52.0 | 46 / 44.1 |
+| divider and phase endpoint | 62 / 59.0 | 46 / 43.8 |
+

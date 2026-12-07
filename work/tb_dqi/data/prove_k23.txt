@@ -1,0 +1,188 @@
+32719988 FALSE nc=68 n=23 (vars 23 fresh 0) cut=32717095 window=2893
+32719989 FALSE nc=68 n=23 (vars 23 fresh 0) cut=32717095 window=2894
+32719990 FALSE nc=68 n=23 (vars 23 fresh 0) cut=32717095 window=2895
+32719991 FALSE nc=68 n=23 (vars 23 fresh 0) cut=32717095 window=2896
+32719994 FALSE nc=68 n=23 (vars 23 fresh 0) cut=32717095 window=2899
+32719996 FALSE nc=68 n=23 (vars 23 fresh 0) cut=32717095 window=2901
+32831247 FALSE nc=108 n=23 (vars 23 fresh 0) cut=32829660 window=1587
+32831248 FALSE nc=107 n=23 (vars 23 fresh 0) cut=32829691 window=1557
+32831253 FALSE nc=109 n=23 (vars 23 fresh 0) cut=32829673 window=1580
+32831254 FALSE nc=111 n=23 (vars 23 fresh 0) cut=32829539 window=1715
+32831255 FALSE nc=110 n=23 (vars 23 fresh 0) cut=32829673 window=1582
+32831256 FALSE nc=111 n=23 (vars 23 fresh 0) cut=32829674 window=1582
+32831258 FALSE nc=111 n=23 (vars 23 fresh 0) cut=32829691 window=1567
+32831259 FALSE nc=85 n=23 (vars 23 fresh 0) cut=32831003 window=256
+32831260 FALSE nc=85 n=23 (vars 23 fresh 0) cut=32831004 window=256
+32831261 FALSE nc=85 n=22 (vars 22 fresh 0) cut=32831052 window=209
+32831265 FALSE nc=85 n=23 (vars 23 fresh 0) cut=32831056 window=209
+32831268 FALSE nc=85 n=23 (vars 23 fresh 0) cut=32831056 window=212
+32831269 FALSE nc=85 n=22 (vars 22 fresh 0) cut=32831013 window=256
+32831270 FALSE nc=85 n=23 (vars 23 fresh 0) cut=32831056 window=214
+39850760 FALSE nc=182 n=23 (vars 23 fresh 0) cut=39848619 window=2141
+39850768 FALSE nc=205 n=23 (vars 23 fresh 0) cut=39842017 window=8751
+39850769 FALSE nc=205 n=22 (vars 22 fresh 0) cut=39842013 window=8756
+39850935 FALSE nc=77 n=23 (vars 23 fresh 0) cut=39850815 window=120
+39885774 FALSE nc=148 n=22 (vars 22 fresh 0) cut=39880030 window=5744
+39885943 FALSE nc=58 n=23 (vars 23 fresh 0) cut=39885843 window=100
+39885948 FALSE nc=63 n=23 (vars 23 fresh 0) cut=39885843 window=105
+39885949 FALSE nc=64 n=23 (vars 23 fresh 0) cut=39885843 window=106
+39885950 FALSE nc=65 n=23 (vars 23 fresh 0) cut=39885843 window=107
+39885951 FALSE nc=66 n=23 (vars 23 fresh 0) cut=39885843 window=108
+39924920 FALSE nc=114 n=23 (vars 23 fresh 0) cut=39923367 window=1553
+39924921 FALSE nc=115 n=23 (vars 23 fresh 0) cut=39923363 window=1558
+39924922 FALSE nc=116 n=23 (vars 23 fresh 0) cut=39923363 window=1559
+39924925 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39921728 window=3197
+39924926 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39921672 window=3254
+39924927 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39921718 window=3209
+39924932 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39923368 window=1564
+39924937 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39921728 window=3209
+39924938 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39921672 window=3266
+39924939 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39921718 window=3221
+39924940 FALSE nc=124 n=23 (vars 23 fresh 0) cut=39921718 window=3222
+39925073 FALSE nc=47 n=23 (vars 23 fresh 0) cut=39924984 window=89
+39925076 FALSE nc=50 n=23 (vars 23 fresh 0) cut=39924984 window=92
+39925078 FALSE nc=52 n=23 (vars 23 fresh 0) cut=39924984 window=94
+39950968 FALSE nc=100 n=23 (vars 23 fresh 0) cut=39949531 window=1437
+39950969 FALSE nc=100 n=23 (vars 23 fresh 0) cut=39949494 window=1475
+39950972 FALSE nc=100 n=23 (vars 23 fresh 0) cut=39949377 window=1595
+39950978 FALSE nc=100 n=23 (vars 23 fresh 0) cut=39949567 window=1411
+39950981 FALSE nc=100 n=23 (vars 23 fresh 0) cut=39949494 window=1487
+39950983 FALSE nc=100 n=23 (vars 23 fresh 0) cut=39949382 window=1601
+39951086 FALSE nc=39 n=23 (vars 23 fresh 0) cut=39951005 window=81
+39951087 FALSE nc=40 n=23 (vars 23 fresh 0) cut=39951005 window=82
+39965615 FALSE nc=65 n=23 (vars 23 fresh 0) cut=39965365 window=250
+39965625 FALSE nc=69 n=23 (vars 23 fresh 0) cut=39965418 window=207
+39965626 FALSE nc=71 n=23 (vars 23 fresh 0) cut=39965189 window=437
+39966250 FALSE nc=414 n=23 (vars 23 fresh 0) cut=39957947 window=8303
+39966259 FALSE nc=415 n=23 (vars 23 fresh 0) cut=39957969 window=8290
+39966264 FALSE nc=415 n=23 (vars 23 fresh 0) cut=39959351 window=6913
+39966267 FALSE nc=415 n=22 (vars 22 fresh 0) cut=39959356 window=6911
+39984079 FALSE nc=159 n=22 (vars 22 fresh 0) cut=39971628 window=12451
+39984080 FALSE nc=159 n=22 (vars 22 fresh 0) cut=39971628 window=12452
+39984093 FALSE nc=166 n=23 (vars 23 fresh 0) cut=39971628 window=12465
+40005254 FALSE nc=233 n=21 (vars 21 fresh 0) cut=39985254 window=20000
+40005255 FALSE nc=233 n=19 (vars 19 fresh 0) cut=39985255 window=20000
+40005289 FALSE nc=77 n=23 (vars 23 fresh 0) cut=40005013 window=276
+40005292 FALSE nc=77 n=22 (vars 22 fresh 0) cut=40005122 window=170
+40005294 FALSE nc=77 n=22 (vars 22 fresh 0) cut=40005122 window=172
+40005303 FALSE nc=81 n=22 (vars 22 fresh 0) cut=40005122 window=181
+40005304 FALSE nc=82 n=23 (vars 23 fresh 0) cut=40005122 window=182
+40005307 FALSE nc=85 n=23 (vars 23 fresh 0) cut=40005044 window=263
+40038170 FALSE nc=111 n=23 (vars 23 fresh 0) cut=40035201 window=2969
+40038173 FALSE nc=111 n=23 (vars 23 fresh 0) cut=40035192 window=2981
+40038175 FALSE nc=171 n=23 (vars 23 fresh 0) cut=40027338 window=10837
+40038244 FALSE nc=101 n=23 (vars 23 fresh 0) cut=40038065 window=179
+40038249 FALSE nc=101 n=23 (vars 23 fresh 0) cut=40038065 window=184
+40038250 FALSE nc=101 n=23 (vars 23 fresh 0) cut=40038022 window=228
+40038251 FALSE nc=101 n=23 (vars 23 fresh 0) cut=40038021 window=230
+40038252 FALSE nc=101 n=23 (vars 23 fresh 0) cut=40038021 window=231
+40038256 FALSE nc=103 n=23 (vars 23 fresh 0) cut=40038066 window=190
+40038257 FALSE nc=104 n=23 (vars 23 fresh 0) cut=40038065 window=192
+40038258 FALSE nc=105 n=23 (vars 23 fresh 0) cut=40038065 window=193
+40038261 FALSE nc=108 n=23 (vars 23 fresh 0) cut=40038066 window=195
+40038262 FALSE nc=109 n=22 (vars 22 fresh 0) cut=40038031 window=231
+40038263 FALSE nc=110 n=23 (vars 23 fresh 0) cut=40038022 window=241
+40085383 FALSE nc=135 n=23 (vars 23 fresh 0) cut=40082228 window=3155
+40085388 FALSE nc=195 n=23 (vars 23 fresh 0) cut=40072873 window=12515
+40085389 FALSE nc=195 n=23 (vars 23 fresh 0) cut=40072868 window=12521
+40085390 FALSE nc=195 n=23 (vars 23 fresh 0) cut=40072868 window=12522
+40085391 FALSE nc=195 n=23 (vars 23 fresh 0) cut=40072868 window=12523
+40085501 FALSE nc=125 n=23 (vars 23 fresh 0) cut=40085212 window=289
+40136803 FALSE nc=219 n=23 (vars 23 fresh 0) cut=40121549 window=15254
+40136845 FALSE nc=162 n=23 (vars 23 fresh 0) cut=40133268 window=3577
+40136853 FALSE nc=170 n=23 (vars 23 fresh 0) cut=40133031 window=3822
+40136854 FALSE nc=173 n=23 (vars 23 fresh 0) cut=40126774 window=10080
+69539194 FALSE nc=278 n=18 (vars 18 fresh 0) cut=69519194 window=20000
+69539202 FALSE nc=286 n=23 (vars 23 fresh 0) cut=69519202 window=20000
+69539203 FALSE nc=287 n=21 (vars 21 fresh 0) cut=69519203 window=20000
+69539370 FALSE nc=78 n=23 (vars 23 fresh 0) cut=69539249 window=121
+69600764 FALSE nc=283 n=4 (vars 4 fresh 0) cut=69580764 window=20000
+69600934 FALSE nc=59 n=23 (vars 23 fresh 0) cut=69600833 window=101
+69600939 FALSE nc=64 n=23 (vars 23 fresh 0) cut=69600833 window=106
+69600940 FALSE nc=65 n=23 (vars 23 fresh 0) cut=69600833 window=107
+69600941 FALSE nc=66 n=23 (vars 23 fresh 0) cut=69600833 window=108
+69600942 FALSE nc=67 n=23 (vars 23 fresh 0) cut=69600833 window=109
+69658476 FALSE nc=253 n=3 (vars 3 fresh 0) cut=69638476 window=20000
+69658477 FALSE nc=255 n=3 (vars 3 fresh 0) cut=69638477 window=20000
+69658478 FALSE nc=218 n=23 (vars 23 fresh 0) cut=69640064 window=18414
+69658481 FALSE nc=259 n=3 (vars 3 fresh 0) cut=69638481 window=20000
+69658482 FALSE nc=260 n=3 (vars 3 fresh 0) cut=69638482 window=20000
+69658483 FALSE nc=261 n=3 (vars 3 fresh 0) cut=69638483 window=20000
+69658488 FALSE nc=267 n=4 (vars 4 fresh 0) cut=69638488 window=20000
+69658493 FALSE nc=268 n=4 (vars 4 fresh 0) cut=69638493 window=20000
+69658494 FALSE nc=268 n=4 (vars 4 fresh 0) cut=69638494 window=20000
+69658495 FALSE nc=268 n=4 (vars 4 fresh 0) cut=69638495 window=20000
+69658496 FALSE nc=268 n=4 (vars 4 fresh 0) cut=69638496 window=20000
+69658630 FALSE nc=48 n=23 (vars 23 fresh 0) cut=69658540 window=90
+69658633 FALSE nc=51 n=23 (vars 23 fresh 0) cut=69658540 window=93
+69658635 FALSE nc=53 n=23 (vars 23 fresh 0) cut=69658540 window=95
+69702846 FALSE nc=226 n=18 (vars 18 fresh 0) cut=69682846 window=20000
+69702847 FALSE nc=227 n=17 (vars 17 fresh 0) cut=69682847 window=20000
+69702850 FALSE nc=230 n=3 (vars 3 fresh 0) cut=69682850 window=20000
+69702856 FALSE nc=234 n=4 (vars 4 fresh 0) cut=69682856 window=20000
+69702859 FALSE nc=235 n=17 (vars 17 fresh 0) cut=69682859 window=20000
+69702861 FALSE nc=235 n=4 (vars 4 fresh 0) cut=69682861 window=20000
+69702965 FALSE nc=40 n=23 (vars 23 fresh 0) cut=69702883 window=82
+69702966 FALSE nc=41 n=23 (vars 23 fresh 0) cut=69702883 window=83
+69735739 FALSE nc=192 n=3 (vars 3 fresh 0) cut=69715739 window=20000
+69735749 FALSE nc=202 n=11 (vars 11 fresh 0) cut=69715749 window=20000
+69735750 FALSE nc=203 n=9 (vars 9 fresh 0) cut=69715750 window=20000
+69770661 nocut
+69770670 nocut
+69770675 nocut
+69770678 nocut
+69771309 nocut
+69771310 nocut
+69771323 nocut
+69822946 nocut
+69822947 nocut
+69823049 nocut
+69823052 nocut
+69823054 nocut
+69823063 nocut
+69823064 FALSE nc=130 n=23 (vars 22 fresh 1) cut=69811934 window=11130
+69823067 nocut
+69887740 nocut
+69887743 nocut
+69887745 nocut
+69887882 nocut
+69887887 nocut
+69887888 nocut
+69887889 nocut
+69887890 nocut
+69887894 nocut
+69887895 nocut
+69887896 nocut
+69887899 nocut
+69887900 nocut
+69887901 nocut
+69948391 nocut
+69948396 nocut
+69948397 nocut
+69948398 nocut
+69948399 nocut
+69948577 FALSE nc=173 n=21 (vars 20 fresh 1) cut=69928577 window=20000
+70016255 nocut
+70016365 nocut
+70016373 nocut
+70016374 nocut
+78295991 nocut
+78295992 nocut
+78295993 nocut
+78295997 nocut
+78296000 nocut
+78296001 nocut
+78296002 nocut
+78296003 nocut
+78296004 nocut
+78296009 nocut
+78296010 nocut
+78296011 nocut
+78296012 nocut
+78296014 nocut
+78436605 FALSE nc=49 n=23 (vars 23 fresh 0) cut=78436341 window=264
+78436606 FALSE nc=49 n=23 (vars 23 fresh 0) cut=78436388 window=218
+78436607 FALSE nc=49 n=23 (vars 23 fresh 0) cut=78436386 window=221
+78436608 FALSE nc=49 n=23 (vars 23 fresh 0) cut=78436343 window=265
+78436611 FALSE nc=49 n=23 (vars 23 fresh 0) cut=78436341 window=270
+78436613 FALSE nc=49 n=23 (vars 23 fresh 0) cut=78436343 window=270

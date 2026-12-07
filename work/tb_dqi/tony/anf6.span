@@ -1,0 +1,25 @@
+snap 53394904 q837 terms 15
+snap 53394904 q328 terms 12
+snap 53394904 q26 terms 0
+test at 53662234 excl q26: self-in-span 0
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 53394904 q26 in span: 1 via
+test at 55005918 excl q328: self-in-span 0
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 53394904 q26 in span: 1 via
+snap 60140003 q188 terms 4
+snap 60140003 q585 terms 2
+test at 60140097 excl q837: self-in-span 0
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 53394904 q26 in span: 1 via
+   snap 60140003 q188 in span: 0
+   snap 60140003 q585 in span: 1 via q585 ONE0
+test at 60915357 excl q78: self-in-span 0
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 53394904 q26 in span: 1 via
+   snap 60140003 q188 in span: 0
+   snap 60140003 q585 in span: 0

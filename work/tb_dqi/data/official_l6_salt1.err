@@ -1,0 +1,24 @@
+Command terminated by signal 9
+	Command being timed: "../../bin/kmpy dqi/verify_submission_dqi.py ../../work/tb_dqi/data/e1_l6.kmb --max-workers 1 --salt alt-salt-1"
+	User time (seconds): 218.15
+	System time (seconds): 8.47
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:44.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8852872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 232
+	Minor (reclaiming a frame) page faults: 3988253
+	Voluntary context switches: 725
+	Involuntary context switches: 3205
+	Swaps: 0
+	File system inputs: 1444272
+	File system outputs: 1354224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

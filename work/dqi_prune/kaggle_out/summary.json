@@ -1,0 +1,32 @@
+{
+ "kickmix_path": "A: notebook python + competition kickmix.so",
+ "verifier_sha256": "f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65",
+ "results": {
+  "dqi_e368_r0134.kmb:salt0": {
+   "status": "PASS",
+   "score": 305036624135.9854,
+   "value_errors": 0,
+   "phase_errors": 0,
+   "repetition_factor": 1.1912604648115832,
+   "toffoli_count": 316126.0160839844,
+   "max_toffoli_count": 318971,
+   "num_qubits": 900,
+   "circuit_sha256": "f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4",
+   "reaction_depth": 40915,
+   "error": null
+  },
+  "dqi_e368_r0134.kmb:alt-salt-1": {
+   "status": "PASS",
+   "score": 307632190716.525,
+   "value_errors": 2,
+   "phase_errors": 0,
+   "repetition_factor": 1.2013880602795501,
+   "toffoli_count": 316128.35236328124,
+   "max_toffoli_count": 318971,
+   "num_qubits": 900,
+   "circuit_sha256": "f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4",
+   "reaction_depth": 40915,
+   "error": null
+  }
+ }
+}

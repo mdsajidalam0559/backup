@@ -1,0 +1,14 @@
+r0134 salt=salt0 sha=f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.6113 fails: 0
+r0017 salt=salt0 sha=0f03a2d169cf9460c7592a9caa2a4cae13bfcae27e93b872c205fefd99860a47 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5947 fails: 0
+r0015 salt=salt0 sha=6ac365d4c2c729c11d6208e401e228b3b0b892985c72a16135836774b1608497 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5928 fails: 0
+r0076 salt=salt0 sha=00bb3a1d15d5ef999ad76de1d5bccb7602fc555b8421c7831d03f190dd93fe93 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5993 fails: 0
+r0044 salt=salt0 sha=9d3258fae7e0fd2f1983240febfb2e6aefb202b938873f422edf4dcc99e8db30 shots 102400 value_err 2 phase_err 0 mean_toffoli 316130.5876 fails: 2
+r0131 salt=salt0 (earlier run) value_err 2 fails: 2
+r0182 salt=salt0 sha=12016a8dbb2b3ab3d17d6029aaf7bf281375a62b8fc6380fbf860284b2cc6a1a shots 102400 value_err 1 phase_err 0 mean_toffoli 316130.6020 fails: 1
+r0181 salt=salt0 sha=cc1d1da663f6501472fde93a5aa7c0c0299cc1ac9a4983b574775499b045a459 shots 102400 value_err 2 phase_err 0 mean_toffoli 316130.6056 fails: 2
+r0027 salt=salt0 sha=b4975d0101fdc298422181e2721bbd5bca10625cf85c126cf0f1f57a94606625 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5651 fails: 0
+r0061 salt=salt0 sha=7f847366701e27f685f252f093b94a35be625d34c07cdf4ae7e6bd5a9bc4c1cc shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5934 fails: 0
+r0116 salt=salt0 sha=d1cbae14e06f5dfd801b18de19488d6a711c1d4b91a857491bf565fb42440306 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5936 fails: 0
+r0024 salt=salt0 sha=689b438c573b77b3e421677929f3661f916e210e50a42d3f5b451cfa53b49186 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5996 fails: 0
+r0149 salt=salt0 sha=ba79e748ff209b1bd2b3c15f8fffb0ea8b02923bf7ba48107d9dc6fbd6727060 shots 102400 value_err 1 phase_err 0 mean_toffoli 316130.5672 fails: 1
+r0021 salt=salt0 sha=49bf7817b24de6dc05164d18a00cbdab8522fb2859f710ec6c3c6e406373e777 shots 102400 value_err 0 phase_err 0 mean_toffoli 316130.5743 fails: 0

@@ -1,0 +1,4 @@
+- [Kaggle push rules](no-push-without-asking.md) — private compute OK; verified builds auto-submit (standing OK 2026-11-28); public stuff needs approval
+- [Quantum competition context](quantum-competition-context.md) — Kaggle quantum circuit comp: deadlines, scoring, current strategy and status, setup quirks (read KNOWLEDGE_BASE.md first)
+- [Agents use Opus](agents-use-opus.md) — Opus by default; Fable allowed but needs usage credits (stopped 2026-11-23)
+- [Heavy compute on Kaggle](heavy-compute-on-kaggle.md) — user's machine crashes under load; solvers/searches go to private Kaggle notebooks

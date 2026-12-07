@@ -1,0 +1,201 @@
+241
+1:     5 CCX [a0] * [0] -> q46  (deg 0 terms)
+2:     6 CCX [a3] * [a4] -> q47  (deg 1 terms)
+3:     7 CCX [a3] * [a5] -> q48  (deg 1 terms)
+4:     8 CCX [a3] * [a6] -> q49  (deg 1 terms)
+5:     9 CCX [a3] * [a7] -> q50  (deg 1 terms)
+6:    10 CCX [a3] * [a8] -> q51  (deg 1 terms)
+7:    11 CCX [a3] * [a9] -> q52  (deg 1 terms)
+8:    12 CCX [a3] * [a10] -> q53  (deg 1 terms)
+9:    13 CCX [a4] * [a5] -> q54  (deg 1 terms)
+10:    14 CCX [a4] * [a6] -> q55  (deg 1 terms)
+11:    15 CCX [a4] * [a7] -> q56  (deg 1 terms)
+12:    16 CCX [a4] * [a8] -> q57  (deg 1 terms)
+80:  5813 CCX [a3+a5+a4a5+a6+a3a6+a4a5a6+a7+a3a7+a4a7+a3a5a7+a4a5a7+a3a4a5a7+a3a6a7+a4a6a7+a3a5a6a7+a8+a4a8+a3a5a8+a4a5a8+a3a4a5a8+a4a6a8+a5a6a8+a4a5a6a8+a4a7a8+a3a4a7a8+
+81:  5965 CCX [a3+a4+a3a4+a5+a3a5+a4a5+a3a4a6+a5a6+a3a4a5a6+a7+a4a7+a5a7+a4a5a7+a4a6a7+a8+a3a8+a4a8+a3a4a8+a3a5a8+a3a6a8+a3a4a6a8+a5a6a8+a3a5a6a8+a4a5a6a8+a3a4a5a6a8+a7a8
+82:  6111 CCX [a3+a4+a3a5+a3a4a5+a4a6+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a7+a4a7+a6a7+a3a6a7+a5a6a7+a4a5a6a7+a3a4a5a6a7+a3a4a8+a3a4a5a8+a6a8+a3a6a8+a5a6a8+a3a5a6a8+a4a5a6a8+a4a7
+83:  7610 CCX [a0+a3+a4+a5+a3a5+a3a4a5+a4a6+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a3a4a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a5a6a7+a3a4a5a6a7+a8+a5a8+a3a5a8+a3a4a6a8+a3a5a6a8+a4a5a6a8+a
+84:  7827 CCX [a0+a3+a4+a5+a3a5+a3a4a5+a3a6+a4a6+a3a5a6+a4a5a6+a3a7+a4a7+a3a4a7+a3a5a7+a4a5a7+a4a6a7+a3a5a6a7+a4a5a6a7+a8+a4a8+a5a8+a4a5a8+a6a8+a4a6a8+a5a6a8+a3a5a6a8+a3a
+85:  8049 CCX [a0+a3+a4+a3a4+a5+a3a5+a3a4a5+a3a6+a3a4a6+a5a6+a3a5a6+a4a5a6+a3a7+a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a3a6a7+a5a6a7+a3a4a5a6a7+a8+a5a8+a3a5a8+a4a5a8+a6a8+a3a6a
+86:  8266 CCX [a0+a3+a4+a3a4+a3a4a5+a4a6+a3a5a6+a3a4a5a6+a5a7+a3a5a7+a6a7+a3a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a4a8+a3a4a8+a3a4a5a8+a6a8+a3a6a8+a3a4a6a8+a5a6a8+a4a5a6a8+a3a4a5
+87:  8476 CCX [a0+a4+a3a4+a6+a3a4a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a5a8+a4a5a8+a3a4a5a8+a3a6a8+a4a6a8+a4a5a
+88:  8669 CCX [a0+a3a4a5+a6+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a5a6a7+a8+a4a5a8+a3a4a5a8+a6a8+a3a4a6a8+a5a6a8+a3a5a6a8+a4a5a6a8+a3a4a5
+89:  8863 CCX [a0+a3+a5+a3a5+a6+a4a6+a4a5a6+a3a4a5a6+a5a7+a3a5a7+a3a4a5a7+a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a8+a3a8+a4a8+a4a5a8+a6a8+a3a6a8+a4a5a6a8+a4a7a8+a3a4a5a7a8+a6a7a
+90:  9069 CCX [a0+a5+a4a5+a6+a4a6+a5a6+a3a4a5a6+a4a7+a3a4a7+a3a5a7+a4a5a7+a3a4a5a7+a5a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a4a5a8+a3a6a8+a4a6a8+a3a5a6a8+a3a7a8+a3a4a7a8+
+91:  9270 CCX [a0+a3+a4a5+a3a4a5+a3a6+a3a5a6+a4a5a6+a3a4a5a6+a3a4a7+a4a5a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a3a8+a3a4a8+a5a8+a4a5a8+a3a4a6a8+a3a4a5a6a8+a7a8+a3a7a8+a4a7a8+a4a5a
+92:  9478 CCX [a0+a3+a3a4+a5+a3a5+a4a5+a3a4a5+a3a6+a4a6+a3a4a6+a5a6+a7+a4a7+a3a4a5a7+a6a7+a3a6a7+a3a5a6a7+a3a8+a6a8+a4a6a8+a5a6a8+a3a5a6a8+a4a5a6a8+a3a4a5a6a8+a3a4a7a8+a5
+93:  9701 CCX [a0+a3+a4+a3a4+a3a5+a6+a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a4a7+a5a7+a3a4a5a7+a3a6a7+a5a6a7+a4a5a6a7+a3a8+a4a8+a3a4a8+a3a6a8+a4a6a8+a5a6a8+a3a5a6a8+a4a5a6a8+a7a8+a
+94:  9928 CCX [a0+a5+a4a5+a3a6+a4a6+a3a4a6+a5a6+a3a5a6+a4a5a6+a3a7+a3a4a7+a3a4a5a7+a8+a6a8+a5a6a8+a4a5a6a8+a3a4a5a6a8+a7a8+a3a7a8+a4a7a8+a3a4a7a8+a5a7a8+a4a5a7a8+a4a6a7a8
+95: 10149 CCX [a0+a4+a3a4+a3a5+a4a5+a3a4a5+a6+a3a6+a5a6+a3a5a6+a3a7+a4a7+a3a4a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a8+a4a8+a5a8+a3a4a5a8+a4a6a8+a3a4a6a8
+96: 10366 CCX [a0+a6+a4a6+a3a4a6+a4a5a6+a7+a3a7+a3a4a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a4a8+a3a4a8+a3a5a8+a4a5a8+a4a6a8+a3a4a6a8+a7a8+a3a7a8+a
+97: 10588 CCX [a1+a3+a3a4+a4a5+a5a6+a3a5a6+a3a4a5a6+a7+a4a7+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a8+a3a8+a3a4a8+a3a5a8+a3a4a6a8+a4a5a6a8+a3a4a5a6a8+a
+98: 10823 CCX [a1+a3+a4+a3a4+a3a5+a6+a3a4a6+a3a4a5a6+a7+a3a7+a3a4a7+a3a5a7+a4a5a7+a6a7+a4a6a7+a5a6a7+a3a4a5a6a7+a8+a4a8+a3a4a8+a5a8+a3a6a8+a3a4a6a8+a3a5a6a8+a3a4a5a6a8+a5
+99: 11055 CCX [a1+a3+a4+a3a4+a5+a3a4a5+a6+a5a6+a4a5a6+a7+a4a7+a3a5a7+a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a5a8+a3a5a8+a4a5a8+a3a4a5a8+a3a5a6a8+a4a5
+100: 11290 CCX [a1+a3a4+a5+a3a5+a3a4a5+a4a6+a3a4a6+a4a5a6+a3a7+a3a4a7+a3a5a7+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a8+a3a8+a3a4a8+a3a6a8+a3a5a6a8+a3a4a5a
+101: 11517 CCX [a1+a3+a4+a5+a3a5+a3a4a5+a6+a4a6+a3a4a6+a4a5a6+a3a4a5a6+a3a4a7+a4a5a7+a6a7+a4a6a7+a5a6a7+a3a8+a4a8+a3a4a5a8+a4a6a8+a3a4a6a8+a4a5a6a8+a7a8+a3a7a8+a4a7a8+a3a
+102: 11730 CCX [a1+a4+a3a5+a4a5+a3a4a5+a6+a3a4a6+a4a5a6+a7+a3a4a5a7+a4a6a7+a5a6a7+a5a8+a4a5a8+a3a4a5a8+a3a6a8+a3a5a6a8+a4a5a6a8+a3a4a5a6a8+a3a7a8+a4a7a8+a3a4a7a8+a3a5a7a8
+103: 11944 CCX [a1+a4+a3a4+a6+a4a6+a3a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a3a4a5a7+a6a7+a3a4a6a7+a4a5a6a7+a3a4a5a6a7+a8+a4a8+a5a8+a3a4a5a8+a3a4a6a8+a4a5a6a8+a3a4
+104: 12160 CCX [a1+a3+a5+a4a5+a3a4a5+a3a4a6+a4a5a6+a3a4a5a6+a7+a4a7+a5a7+a3a5a7+a6a7+a5a6a7+a3a4a5a6a7+a4a8+a3a4a8+a3a4a5a8+a6a8+a3a4a6a8+a3a5a6a8+a4a5a6a8+a3a4a5a6a8+a3a
+105: 12382 CCX [a1+a3+a5+a4a5+a4a6+a3a5a6+a7+a3a7+a4a7+a3a5a7+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a5a6a7+a3a5a6a7+a8+a3a8+a3a4a8+a5a8+a3a5a8+a6a8+a4a6a8+a3a4a6a8+a5a6a8+a3a5a6a8+
+106: 12604 CCX [a1+a3+a3a5+a3a4a5+a6+a3a5a6+a3a4a5a6+a3a7+a3a4a7+a6a7+a3a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a8+a3a8+a3a6a8+a4a6a8+a3a4a6a8+a5a6a8+a4a5a6a8+a3a7a8+a4a7a8+a5a7a8+
+107: 12829 CCX [a3+a3a4+a5+a3a5+a3a4a5+a4a6+a3a5a6+a4a5a6+a7+a5a7+a3a5a7+a4a5a7+a3a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a5a8+a4a5a8+a4a6a8+a3a4a6a8+a3a4a5a6a8+a7a8+a3a7a
+108: 13044 CCX [a3+a5+a4a5+a3a4a5+a6+a3a4a6+a5a6+a4a5a6+a7+a3a4a7+a3a5a7+a3a4a5a7+a6a7+a3a4a6a7+a3a5a6a7+a8+a3a8+a5a8+a3a5a8+a6a8+a3a6a8+a3a4a6a8+a4a5a6a8+a7a8+a3a7a8+a4a
+109: 13253 CCX [a3+a3a4+a4a5+a3a4a5+a6+a3a6+a3a4a6+a7+a3a7+a4a7+a5a7+a4a5a7+a5a6a7+a4a5a6a7+a3a4a8+a5a8+a6a8+a3a4a6a8+a3a5a6a8+a3a4a5a6a8+a7a8+a3a7a8+a4a7a8+a5a7a8+a3a5a7
+110: 13402 HMR q125 holds [a3+a3a4+a3a5+a3a4a5+a6+a3a6+a5a6+a3a5a6+a3a7+a3a4a7+a6a7+a3a6a7+a3a5a6a7+a4a5a6a7+a3a8+a3a5a8+a4a5a8+a3a4a5a8+a6a8+a3a6a]
+230: 25985 HMR q127 holds [a3+a3a4a6+a3a4a5a6+a3a7+a3a5a7+a3a6a7+a3a4a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a3a5a8+a3a6a8+a3a4a5a6a8+a3a7a8+a3a4a7a8+a3a5a7a]
+231: 26049 CCX [a3] * [a3+a3a5+a4a5+a6+a4a6+a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a3a4a7+a5a7+a4a5a7+a6a7+a3a6a7+a4a5a6a7+a3a8+a4a8+a3a4a8+a5a8+a6a8+a3a6a8+a4a6a8+a4a5a6a8+a3a4a5a
+232: 26190 CCX [a5+a4a5+a3a4a5+a6+a5a6+a3a5a6+a3a4a5a6+a7+a3a7+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a5a6a7+a8+a3a8+a3a4a8+a5a8+a4a5a8+a3a4a6a8+a5a6a8+a3a5a6a8+a7a8+a3a
+233: 26329 HMR q123 holds [a3a5+a3a4a5+a3a4a6+a3a5a6+a3a7+a3a4a7+a3a4a5a7+a3a6a7+a3a4a6a7+a3a5a6a7+a3a4a5a6a7+a3a4a5a6a8+a3a4a7a8+a3a6a7a8+a3a4a6a7]
+234: 26386 CCX [a3] * [a4+a3a4+a3a5+a4a5+a3a4a5+a3a6+a4a6+a3a4a5a6+a7+a3a7+a4a7+a3a4a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a3a4a6a7+a4a8+a5a8+a3a5a8+a3a4a5a8+a3a4a6a8+a3a4
+235: 26469 HMR q127 holds [a3+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a4a7+a3a5a7+a3a4a5a7+a3a4a5a6a7+a3a8+a3a5a8+a3a4a6a8+a3a4a7a8+a3a5a7a8+a3a4a6a7a8+a3]
+236: 26535 CCX [a3] * [a4+a4a5+a6+a3a6+a5a6+a3a4a5a6+a4a7+a5a7+a3a4a5a7+a6a7+a3a6a7+a3a4a5a6a7+a4a8+a5a8+a3a4a5a8+a3a6a8+a4a6a8+a3a4a6a8+a3a4a5a6a8+a7a8+a3a7a8+a4a7a8+a3a
+237: 26690 CCX [a3+a4+a5+a4a5+a3a4a5+a3a4a6+a3a5a6+a4a5a6+a7+a3a7+a4a7+a3a4a7+a3a5a7+a3a4a5a7+a3a6a7+a5a6a7+a3a5a8+a6a8+a3a4a7a8+a4a5a7a8+a3a4a5a7a8+a6a7a8+a4a5a6a7a8+a3a
+238: 26831 HMR q123 holds [a3+a3a4a5+a3a5a6+a3a4a5a6+a3a4a7+a3a5a7+a3a4a5a7+a3a4a5a6a7+a3a8+a3a4a8+a3a5a8+a3a4a5a8+a3a4a5a6a8+a3a4a5a7a8+a3a4a6a7a8]
+239: 26898 CCX [a3] * [a3+a5+a3a5+a4a6+a5a6+a4a5a6+a5a7+a4a5a7+a3a4a5a7+a3a6a7+a3a4a5a6a7+a8+a3a8+a4a8+a3a4a8+a5a8+a3a5a8+a4a5a8+a6a8+a3a6a8+a4a6a8+a5a6a8+a7a8+a3a7a8+a4a
+240: 26983 HMR q125 holds [a3+a3a4+a3a4a5+a3a6a7+a3a4a6a7+a3a5a6a7+a3a8+a3a4a8+a3a5a8+a3a4a5a8+a3a6a8+a3a4a6a8+a3a5a6a8+a3a4a5a6a8+a3a7a8+a3a4a5a7a]
+241: 27053 CCX [a3] * [a4+a4a5+a6+a3a6+a3a4a6+a5a6+a3a4a5a6+a3a7+a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a8+a4a8+a3a4a8+a3a4a5a8+a6a8+a3a5a6a8+a4a5a6a
+242: 27200 CCX [a3+a4+a4a5+a3a6+a3a4a6+a3a5a6+a4a5a6+a3a7+a4a7+a5a7+a3a5a7+a4a5a7+a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a3a4a8+a3a5a8+a4a5a8+a6a8+a4a6a8+a3a5a6a8+a4a5a6a8+a7a8+a4
+243: 27336 HMR q126 holds [a3a4a5+a3a4a6+a3a4a5a6+a3a4a7+a3a5a7+a3a6a7+a3a4a6a7+a3a5a8+a3a4a5a8+a3a6a8+a3a7a8+a3a5a7a8+a3a4a6a7a8+a3a9+a3a4a9+a3a4a]
+244: 27408 CCX [a3] * [a3+a5+a3a5+a4a5+a6+a3a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a8+a3a8+a3a4a8+a5a8+a6a8+a4a6a8+a3a4a6a8+a
+245: 27502 HMR q124 holds [a3a4a5+a3a4a6+a3a7+a3a4a7+a3a6a7+a3a4a6a7+a3a5a6a7+a3a4a5a8+a3a6a8+a3a4a6a8+a3a4a5a6a8+a3a7a8+a3a5a7a8+a3a4a5a7a8+a3a9+a]
+246: 27567 CCX [a3] * [a3a4+a3a5+a3a4a5+a6+a3a6+a3a5a6+a3a4a5a6+a3a7+a4a7+a5a7+a3a5a7+a6a7+a3a4a5a6a7+a3a4a8+a4a5a8+a3a4a5a8+a5a6a8+a3a7a8+a4a7a8+a3a4a7a8+a3a5a7a8+a4a5a7
+247: 27712 CCX [a3+a3a4+a3a5+a4a5+a5a6+a3a4a5a6+a7+a4a7+a3a4a7+a4a5a7+a6a7+a3a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a8+a4a8+a3a4a8+a3a5a8+a4a5a8+a6a8+a5a6a8+a4a5a6a8+a3a4a5a6a8+
+248: 27845 HMR q127 holds [a3a4+a3a4a5+a3a5a6+a3a4a5a6+a3a4a7+a3a5a7+a3a4a5a7+a3a4a5a6a7+a3a4a8+a3a5a8+a3a4a5a8+a3a6a8+a3a4a5a6a8+a3a5a7a8+a3a4a5a7]
+249: 27912 CCX [a3] * [a3+a4+a3a4+a6+a3a6+a4a6+a3a5a6+a7+a3a7+a3a4a7+a5a7+a3a4a6a7+a3a5a6a7+a8+a4a8+a3a4a8+a4a5a8+a3a4a5a8+a6a8+a3a6a8+a3a4a6a8+a5a6a8+a3a5a6a8+a4a5a6a8+a
+250: 27987 HMR q127 holds [a3+a3a4a6+a3a5a6+a3a4a7+a3a5a7+a3a4a6a7+a3a5a6a7+a3a8+a3a4a6a8+a3a7a8+a3a5a7a8+a3a4a6a7a8+a3a5a6a7a8+a3a4a5a6a7a8+a3a4a6]
+251: 28045 CCX [a3] * [a3a4+a3a5+a3a4a6+a3a4a5a6+a7+a3a7+a3a4a7+a5a7+a3a5a7+a6a7+a4a6a7+a5a6a7+a3a5a6a7+a4a8+a3a4a8+a5a8+a3a5a8+a6a8+a3a6a8+a4a6a8+a3a4a6a8+a5a6a8+a3a5a6a
+252: 28202 CCX [a3+a4+a5+a3a5+a4a6+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a7+a4a7+a3a5a7+a6a7+a4a6a7+a3a4a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a4a8+a5a8+a3a5a8+a4a6a8+a3a4a6a8+a4a7a8+a3a4a7
+253: 28338 HMR q126 holds [a3a4a5+a3a4a6+a3a5a6+a3a4a7+a3a5a7+a3a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a3a4a8+a3a5a8+a3a6a8+a3a4a6a8+a3a4a5a6a8+a3a4a5a7a8+a]
+254: 28417 CCX [a3] * [a3+a4+a3a4+a4a5+a3a4a5+a4a6+a5a6+a3a5a6+a4a5a6+a7+a5a7+a3a5a7+a4a5a7+a6a7+a4a6a7+a3a4a5a6a7+a8+a3a8+a5a8+a4a6a8+a5a6a8+a3a4a5a6a8+a3a7a8+a4a7a8+a3a
+255: 28522 HMR q127 holds [a3a4+a3a5+a3a4a6+a3a4a5a6+a3a4a7+a3a6a7+a3a4a6a7+a3a4a5a6a8+a3a5a7a8+a3a4a5a7a8+a3a6a7a8+a3a9+a3a6a9+a3a4a6a9+a3a5a6a9+a]
+256: 28599 CCX [a3] * [a4+a3a4+a3a4a5+a3a6+a4a6+a3a4a6+a5a6+a3a4a5a6+a4a7+a3a4a7+a4a5a7+a3a4a5a7+a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a8+a3a4a8+a4a5a8+a3a4a5a8+a6a8+a4a6a8+a7a8+
+257: 28751 CCX [a5+a3a5+a4a6+a3a4a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a3a7+a4a7+a5a7+a4a5a7+a6a7+a3a6a7+a3a4a6a7+a3a8+a5a8+a3a5a8+a6a8+a4a6a8+a3a4a6a8+a5a6a8+a3a4a5a6a8+a3a7a8+
+258: 28897 HMR q127 holds [a3a4a5+a3a6+a3a5a6+a3a4a5a6+a3a6a7+a3a4a5a6a7+a3a8+a3a4a8+a3a6a8+a3a4a6a8+a3a7a8+a3a5a6a7a8+a3a4a9+a3a4a6a9+a3a4a5a6a9+a]
+259: 28961 CCX [a3] * [a3a5+a3a4a5+a6+a3a6+a4a6+a5a6+a3a5a6+a3a4a5a6+a3a7+a4a7+a3a5a7+a4a6a7+a3a5a6a7+a4a5a6a7+a4a8+a3a4a5a8+a3a4a6a8+a3a4a7a8+a3a4a5a7a8+a6a7a8+a3a5a6a7a
+260: 29045 HMR q127 holds [a3a5+a3a4a5+a3a4a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a3a4a6a7+a3a5a6a7+a3a4a5a6a7+a3a4a8+a3a4a5a8+a3a4a6a8+a3a4a7a8+a3a4a5a7a8]
+261: 29120 CCX [a3] * [a3+a4+a3a4+a3a5+a3a4a5+a3a6+a4a6+a3a5a6+a4a7+a3a4a7+a5a7+a6a7+a3a6a7+a4a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a4a8+a3a4a8+a5a8+a3a5a8+a4a5a8
+262: 29287 CCX [a3+a4+a3a4+a6+a5a6+a3a5a6+a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a3a4a6a7+a4a5a6a7+a8+a3a8+a4a8+a3a4a8+a5a8+a3a5a8+a4a5a8+a3a4a5a8+a3a6a8+a5a6a8+a4a5a6a8+a
+263: 29445 HMR q127 holds [a3+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a5a7+a3a5a6a7+a3a8+a3a4a5a8+a3a4a6a8+a3a5a6a8+a3a4a7a8+a3a5a7a8+a3a4a5a7a8+a3a5a6a7a]
+264: 29507 CCX [a3] * [a3a4+a5+a3a5+a4a5+a3a4a5+a6+a3a6+a3a4a6+a3a4a5a6+a3a7+a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a5a6a7+a8+a4a8+a6a8+a4a6a8+a3a4a6a8+a5a6a8+a
+265: 29648 CCX [a3a4+a3a5+a3a6+a4a6+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a3a6a7+a3a4a6a7+a8+a3a8+a4a8+a3a4a8+a3a5a8+a3a4a5a8+a6a8+a3a6a8+a3a4a6a8+a5a6
+266: 29781 HMR q127 holds [a3a4+a3a4a6+a3a4a5a6+a3a7+a3a4a7+a3a6a7+a3a4a6a7+a3a4a5a6a7+a3a8+a3a4a8+a3a6a8+a3a4a5a6a8+a3a7a8+a3a4a7a8+a3a6a7a8+a3a4a]
+267: 29852 CCX [a3] * [a3+a4+a5+a3a5+a4a5a6+a3a4a5a6+a3a7+a4a7+a5a7+a4a5a7+a6a7+a4a6a7+a5a6a7+a3a8+a4a8+a5a8+a3a5a8+a6a8+a4a6a8+a3a4a6a8+a4a5a6a8+a3a4a5a6a8+a7a8+a3a4a7a8
+268: 30018 CCX [a0+a1+a3+a4+a5+a3a5+a4a5+a3a4a5+a3a6+a4a6+a4a5a6+a3a4a5a6+a7+a3a7+a3a4a7+a3a5a7+a4a6a7+a3a4a6a7+a3a8+a4a5a8+a3a4a5a8+a3a6a8+a4a6a8+a7a8+a4a7a8+a3a4a7a8+a5
+269: 30246 CCX [a0+a1+a3+a5+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a3a7+a4a7+a4a5a7+a6a7+a3a6a7+a4a5a6a7+a3a4a8+a5a8+a3a5a8+a4a5a8+a3a4a5a8+a6a8+a4a6a8+a3a4a6a8+a3a5a6a8+a7a8+a3a7a8
+270: 30462 CCX [a0+a3+a3a4+a3a4a5+a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a3a7+a5a7+a4a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a4a8+a5a8+a3a4a5a8+a6a8+a3a6a8+a4a6
+271: 30670 CCX [a1+a5+a3a5+a3a4a5+a6+a3a6+a4a6+a3a4a6+a5a6+a4a5a6+a7+a5a7+a3a5a7+a4a5a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a8+a4a8+a3a4a8+a3a4a5a8+a6a8+a4a6a8+a3a5a6a8+a4a5a
+272: 30892 CCX [a1+a4+a3a4+a5+a3a5+a4a5+a3a4a5+a6+a3a6+a4a6+a5a6+a3a5a6+a5a7+a4a5a7+a3a6a7+a3a5a6a7+a3a4a5a6a7+a8+a3a8+a4a8+a3a4a8+a4a5a8+a3a4a5a8+a6a8+a3a6a8+a3a4a6a8+a5
+273: 31126 CCX [a0+a1+a4a5+a6+a4a6+a3a4a6+a3a5a6+a4a5a6+a7+a3a7+a4a5a7+a3a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a4a8+a5a8+a4a5a8+a6a8+a3a5a6a8+a4a5a6a8+a7a8+a3a7a8+a3a4a7a8+a5a7a8
+274: 31354 CCX [a1+a2+a3a4+a5+a4a5+a6+a3a6+a3a4a6+a5a6+a3a4a5a6+a3a7+a5a7+a4a5a7+a3a4a5a7+a3a6a7+a4a6a7+a3a4a5a6a7+a8+a3a8+a3a4a8+a4a5a8+a3a4a5a8+a6a8+a5a6a8+a4a5a6a8+a4a
+275: 31571 CCX [a1+a2+a3a4+a5+a3a5+a3a4a5+a3a6+a4a6+a3a4a5a6+a3a7+a4a7+a3a4a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a5a8+a4a5a8+a6a8+a3
+276: 31774 CCX [a0+a2+a3+a3a4+a6+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a7+a3a4a7+a3a5a7+a4a5a7+a6a7+a3a6a7+a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a8+a3a8+a4a8+a3a4a8+a5a8+a4a5a8+a3a4a5a8+
+277: 31991 CCX [a1+a2+a3+a4+a6+a3a6+a3a4a6+a3a5a6+a4a5a6+a3a4a5a6+a3a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a4a5a6a7+a3a8+a4a8+a3a5a8+a3a4a5a8+a3a4a6
+278: 32215 CCX [a1+a2+a3+a4+a3a4+a5+a4a5+a6+a3a5a6+a4a5a6+a3a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a8+a4a8+a3a4a8+a5a8+a3a5a8+a3a4a5a8+a3a6a8+a4a6a8+a5
+279: 32424 CCX [a0+a1+a2+a4+a5+a3a5+a4a6+a5a6+a3a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a4a8+a3a5a8+a4a5a8+a6a8
+280: 32623 CCX [a1+a4+a3a5+a4a5+a3a4a5+a6+a3a5a6+a7+a3a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a3a4a8+a3a5a8+a4a5a8+a4a6a8+a3a4a6a8+a3a5a6a
+281: 32848 CCX [a0+a1+a3+a4+a4a5+a3a4a5+a3a6+a3a4a6+a5a6+a4a5a6+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a3a4a5a7+a5a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a4a8+a5a8+a3a4a5a8+a3a6a8+a
+282: 33082 CCX [a0+a1+a3+a3a4+a5+a4a5+a3a6+a5a6+a4a5a6+a4a7+a3a4a7+a5a7+a3a6a7+a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a4a8+a3a5a8+a4a5a8+a6a8+a4a6a8+a3a4a6a8+a5a6a8+a4a
+283: 33275 CCX [a0+a1+a3+a4+a3a5+a6+a3a7+a4a7+a3a4a7+a4a5a7+a3a5a6a7+a3a4a5a6a7+a3a4a8+a3a4a5a8+a4a6a8+a3a4a6a8+a3a4a5a6a8+a7a8+a3a7a8+a4a7a8+a6a7a8+a4a6a7a8+a5a6a7a8+a3a
+284: 33456 CCX [a3+a3a4+a5+a3a5+a4a5+a3a4a5+a4a6+a3a4a5a6+a7+a3a7+a4a5a7+a6a7+a3a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a4a8+a5a8+a3a5a8+a3a4a5a8+a4a6a8+a3a5a6a8+a4
+285: 33656 CCX [a1+a3+a4a5+a4a6+a5a6+a3a5a6+a3a7+a5a7+a6a7+a3a4a6a7+a3a4a5a6a7+a8+a4a8+a3a4a8+a5a8+a6a8+a4a6a8+a3a4a6a8+a3a5a6a8+a7a8+a4a7a8+a3a4a7a8+a5a7a8+a6a7a8+a5a6a7
+286: 33870 CCX [a0+a1+a3+a4+a4a5+a3a4a5+a4a6+a4a5a6+a3a4a5a6+a7+a4a7+a3a4a7+a4a5a7+a6a7+a3a6a7+a5a6a7+a3a5a6a7+a3a8+a5a8+a4a5a8+a6a8+a3a6a8+a4a6a8+a3a4a6a8+a3a5a6a8+a4a5a
+287: 34094 CCX [a0+a1+a3+a3a4+a3a5+a4a5+a3a4a5+a4a6+a5a6+a4a5a6+a7+a3a4a7+a3a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a8+a3a8+a4a8+a5a8+a3a4a6a8+a5a6a8+a3a7a8+a4
+288: 34321 CCX [a0+a1+a4+a3a4+a6+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a8+a3a8+a5a8+a3a5a8+a4a5a8+a3a6a8+a4a6a
+289: 34545 CCX [a0+a1+a3+a4+a3a4+a3a4a5+a6+a3a6+a4a6+a5a6+a7+a3a7+a3a4a7+a5a7+a3a5a7+a6a7+a3a6a7+a5a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a3a4a8+a3a5a8+a4a6a8+a3a5a6a8+a3a4a5a6a8+
+290: 34766 CCX [a2+a4+a3a4+a3a5+a4a5+a3a4a5+a3a6+a3a4a6+a5a6+a3a4a5a6+a4a7+a3a4a7+a3a5a7+a4a5a7+a6a7+a3a5a6a7+a4a5a6a7+a8+a3a8+a4a8+a3a4a8+a3a6a8+a4a6a8+a3a4a6a8+a5a6a8+a
+291: 34968 CCX [a0+a2+a3+a5+a3a5+a4a5+a4a6+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a3a7+a4a7+a5a7+a6a7+a3a4a6a7+a3a5a6a7+a8+a3a4a8+a3a5a8+a4a5a8+a6a8+a3a6a8+a3a4a6a8+a3a7a8+a3a5a7a8+
+292: 35177 CCX [a0+a2+a3+a3a4+a5+a3a5+a6+a3a4a6+a4a5a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a3a5a6a7+a4a8+a3a4a8+a3a5a8+a4a5a8+a3a4a5a8+a6a8+a3a4a6a8
+293: 35404 CCX [a1+a2+a3a4+a5+a4a5+a3a4a5+a6+a3a6+a3a4a5a6+a3a7+a3a5a7+a4a5a7+a3a4a5a7+a4a6a7+a3a4a6a7+a3a8+a5a8+a4a5a8+a3a4a5a8+a3a6a8+a4a6a8+a5a6a8+a4a5a6a8+a3a4a5a6a8+
+294: 35628 CCX [a0+a1+a2+a3+a3a4+a4a5+a3a4a5+a6+a3a6+a4a6+a5a6+a3a5a6+a4a5a6+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a3a5a6a7+a8+a4a8+a3a4a8+a4a5a8+a3a4a5a8+a6a8+a3a4a6a8
+295: 35847 CCX [a0+a2+a3a5+a4a5+a3a4a6+a5a6+a7+a3a4a7+a3a5a7+a4a5a7+a4a6a7+a8+a5a8+a3a5a8+a3a4a5a8+a6a8+a3a6a8+a4a6a8+a3a4a6a8+a3a5a6a8+a7a8+a3a7a8+a4a7a8+a3a4a7a8+a3a6a7
+296: 36063 CCX [a0+a2+a3+a3a5+a6+a3a6+a5a6+a3a4a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a6a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a8+a4a8+a5a8+a4a5a8+a4a6a8
+297: 36271 CCX [a0+a2+a4+a5+a3a5+a3a4a5+a4a6+a3a4a6+a3a5a6+a3a7+a4a7+a3a4a7+a6a7+a3a6a7+a3a4a6a7+a5a6a7+a3a4a5a6a7+a4a8+a3a4a8+a4a5a8+a3a4a5a8+a6a8+a3a7a8+a4a7a8+a3a5a7a8
+298: 36479 CCX [a0+a2+a3a5+a4a5+a3a4a5+a3a6+a4a6+a5a6+a4a5a6+a3a4a5a6+a4a5a7+a6a7+a4a6a7+a3a5a6a7+a8+a5a8+a3a5a8+a4a5a8+a4a6a8+a3a4a6a8+a5a6a8+a3a4a5a6a8+a7a8+a4a5a7a8+a3
+299: 36696 CCX [a1+a2+a3+a3a4+a5+a3a4a5+a6+a3a6+a4a6+a3a4a6+a5a6+a3a7+a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a3a6a7+a4a6a7+a3a8+a3a4a8+a3a5a8+a3a4a5a8+a3a6a8+a4a6a8+a5a6a8+a3a5
+300: 36912 CCX [a1+a2+a3a4+a4a5+a3a6+a3a4a6+a3a5a6+a4a5a6+a3a4a5a6+a3a7+a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a4a5a6a7+a4a8+a3a4a8+a5a8+a4a5a8+a3a6a8+a4a6a8+a3a4a6a8+a5a6a8+
+301: 37124 CCX [a1+a2+a3+a4a5+a3a4a5+a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a4a7+a3a5a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a4a8+a3a5a8+a4a5a8+a3a4a5a8+a4a6a8+a3a4a6a8+a3a4a5a6
+302: 37342 CCX [a1+a2+a4+a5+a4a5+a6+a3a6+a4a6+a3a4a6+a3a5a6+a4a5a6+a7+a4a7+a5a7+a4a5a7+a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a4a8+a3a4a8+a5a8+a4a5a8+a3a4a5a8+a6a8+a4a6a8+a4a5a6
+303: 37554 CCX [a0+a1+a2+a3+a4+a3a5+a4a6+a3a4a6+a3a5a6+a3a7+a3a4a5a7+a3a6a7+a3a5a6a7+a4a5a6a7+a8+a4a8+a5a8+a4a5a8+a3a4a5a8+a3a6a8+a4a6a8+a5a6a8+a3a5a6a8+a3a4a5a6a8+a3a7a8
+304: 37756 CCX [a0+a1+a2+a3+a4+a3a4+a5+a3a5+a4a5+a3a6+a3a5a6+a4a5a6+a3a4a5a6+a4a7+a4a5a7+a3a4a6a7+a5a6a7+a3a5a6a7+a3a8+a4a5a8+a6a8+a3a6a8+a3a4a6a8+a4a5a6a8+a3a4a5a6a8+a7a
+305: 38195 HMR q127 holds [a3+a3a4+a3a7+a3a4a7+a3a5a7+a3a4a5a7+a3a6a7+a3a4a6a7+a3a5a6a7+a3a8+a3a4a8+a3a6a8+a3a7a8+a3a4a7a8+a3a4a5a7a8+a3a6a7a8+a3a5]
+306: 38264 HMR q126 holds [a3+a3a5+a3a6+a3a5a6+a3a4a5a6+a3a4a7+a3a5a7+a3a4a5a7+a3a5a6a7+a3a4a5a6a7+a3a8+a3a5a8+a3a4a5a8+a3a6a8+a3a4a6a8+a3a5a6a8+a3]
+307: 38340 HMR q125 holds [a3a4+a3a5+a3a5a6+a3a7+a3a5a6a7+a3a4a5a6a7+a3a5a8+a3a4a5a8+a3a4a6a8+a3a5a6a8+a3a4a5a6a8+a3a4a7a8+a3a5a7a8+a3a4a5a7a8+a3a4]
+308: 38417 HMR q124 holds [a3a4+a3a5+a3a6+a3a5a6+a3a4a5a6+a3a6a7+a3a4a6a7+a3a8+a3a4a5a8+a3a6a8+a3a7a8+a3a4a5a7a8+a3a6a7a8+a3a4a6a7a8+a3a5a6a7a8+a3a]
+309: 38480 HMR q123 holds [a3+a3a4+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a7+a3a6a7+a3a4a6a7+a3a4a5a8+a3a6a8+a3a4a5a7a8+a3a5a6a7a8+a3a9+a3a5a9+a3a4a5a9+a3a6a9]
+310: 38555 HMR q122 holds [a4+a3a4+a3a5+a3a6+a3a4a6+a3a5a6+a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a3a4a6a7+a4a5a6a7+a3a4a5a6a7+a3a4a6a8+a4a5a6a8+a7a8+a4a7a]
+311: 38634 HMR q121 holds [a3a5+a4a5+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a5a6a7+a4a5a6a7+a8+a3a8+a5a8+a4a5a8+a3a4a5]
+312: 38708 HMR q120 holds [a3+a3a4+a3a4a6+a4a5a6+a3a4a5a6+a3a7+a4a7+a3a5a7+a4a5a7+a6a7+a3a6a7+a4a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a4a8+a5a8+a6a8+a4a6a8]
+313: 38788 HMR q119 holds [a3a4+a3a5+a3a4a5+a3a6+a3a5a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a3a6a7+a3a4a6a7+a3a4a5a6a7+a3a8+a3a4a5a8+a3a6a8+a3a4a6a8+a3a7a8]
+314: 38868 HMR q118 holds [a3+a4+a5+a4a6+a3a4a6+a4a5a6+a3a4a5a6+a7+a4a7+a3a4a7+a5a7+a3a4a5a7+a3a6a7+a4a6a7+a4a5a6a7+a3a8+a5a8+a3a5a8+a4a5a8+a3a4a5a]
+315: 38938 HMR q117 holds [a3+a4+a4a5+a4a6+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a4a7+a3a4a7+a3a5a7+a3a4a5a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a8+a4a]
+316: 39016 HMR q116 holds [a3a4+a4a6+a3a4a6+a3a5a6+a4a5a6+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a4a8+a6a8+a4a6a8+a3a]
+317: 39100 HMR q115 holds [a3+a4+a3a5+a3a6+a4a6+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a4a5a7+a3a4a5a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a3a8]
+318: 39178 HMR q114 holds [a3+a4a5+a5a6+a3a4a5a6+a7+a3a7+a4a7+a5a7+a3a5a7+a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a4a5a6a7+a3a4a8+a5a8+a3a5a8+a4a5a8+a6a8+a3a]
+319: 39246 HMR q113 holds [a3+a3a4+a3a4a6+a4a5a6+a3a4a5a6+a5a7+a4a5a7+a3a6a7+a3a4a6a7+a5a6a7+a3a4a5a6a7+a4a8+a3a5a8+a4a5a8+a3a4a5a8+a4a6a8+a5a6a8+a]
+320: 39317 HMR q112 holds [a3a4+a3a5+a3a4a5+a3a6+a4a6+a3a4a6+a4a5a6+a3a4a5a6+a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a4a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a8+a5a8+a]
+321: 39388 HMR q111 holds [a4a5+a3a4a5+a6+a4a6+a3a4a6+a3a5a6+a4a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a8+a3a8+a4a8+a3a4a8+a5a8+a3a5a8+a4a5a8+a3a6a8+a3a4a6a8]
+322: 39464 HMR q110 holds [a3+a4+a3a4+a5+a4a5+a3a4a5+a3a6+a4a6+a3a4a6+a3a5a6+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a3a4a6a7+a3a5a6a7+a8+a3a8+a4a8+a3a]
+323: 39545 HMR q109 holds [a3+a4+a3a4a5+a6+a4a6+a3a4a6+a5a6+a3a4a5a6+a3a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a6a7+a5a6a7+a3a4a5a6a7+a8+a4a8+a3a4a8+a5a8+a3a5]
+324: 39618 HMR q108 holds [a3a4+a5+a3a5+a4a5+a3a6+a4a6+a4a5a6+a3a4a7+a5a7+a3a5a7+a3a6a7+a3a5a6a7+a3a4a5a6a7+a4a8+a3a4a8+a5a8+a3a5a8+a4a5a8+a3a4a5a8]
+325: 39700 HMR q107 holds [a3a5+a3a4a5+a6+a3a6+a5a6+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a3a6a7+a4a6a7+a5a6a7+a3a5a6a7+a3a8+a3a4a8+a3a5a8+a3a4a5a8+a3a5a6a8+]
+326: 39777 HMR q106 holds [a3+a3a4+a3a5+a3a4a5+a6+a3a6+a3a4a6+a5a6+a4a5a6+a7+a4a7+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a4a5a6a7+a8+a3a8+a]
+327: 39862 HMR q105 holds [a3a5+a4a5+a3a4a5+a6+a3a6+a4a6+a3a4a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a7+a4a7+a5a7+a4a5a7+a3a4a5a7+a3a5a6a7+a8+a5a8+a3a5a8+a4]
+328: 39944 HMR q104 holds [a3a5+a3a4a5+a3a6+a3a4a6+a4a5a6+a7+a4a7+a3a4a7+a5a7+a4a5a7+a6a7+a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a4a8+a5a8+a6a8]
+329: 40015 HMR q103 holds [a3+a4+a3a4+a4a5+a3a4a5+a6+a3a6+a4a6+a3a4a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7]
+330: 40100 HMR q102 holds [a3+a4+a5+a3a5+a3a4a5+a5a6+a3a5a6+a4a5a6+a7+a3a7+a4a7+a3a4a5a7+a3a6a7+a5a6a7+a3a4a5a6a7+a3a8+a4a8+a3a4a8+a5a8+a6a8+a5a6a8]
+331: 40174 HMR q101 holds [a3a4+a4a5+a3a4a5+a6+a3a5a6+a4a5a6+a7+a3a4a7+a4a5a7+a6a7+a4a6a7+a3a5a6a7+a4a8+a5a8+a3a4a5a8+a3a4a6a8+a4a5a6a8+a7a8+a3a4a7]
+332: 40247 HMR q100 holds [a3+a3a5+a4a5+a6+a3a4a5a6+a4a7+a3a4a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a4a8+a3a5a8+a4]
+333: 40319 HMR q99 holds [a3+a3a4+a4a5+a6+a3a6+a4a6+a3a5a6+a4a7+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a4a5a6a7+a8+a4a8+a3a4a8+a5a8+a3a4]
+334: 40403 HMR q98 holds [a3a5+a3a6+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a5a7+a3a5a7+a3a4a5a7+a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a4a8+a3a4a8+a5a8+a3a5a8+a4a]
+335: 40477 HMR q97 holds [a3+a3a4+a5+a4a6+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a3a4a7+a5a7+a3a5a7+a3a6a7+a4a6a7+a5a6a7+a3a4a5a6a7+a8+a4a8+a6a8+a3a6a8+a3a5a]
+336: 40549 HMR q96 holds [a3a4+a3a5+a4a5+a3a4a5+a6+a3a6+a4a6+a3a4a6+a3a5a6+a3a4a7+a3a5a7+a3a6a7+a4a6a7+a3a5a6a7+a3a4a5a6a7+a8+a4a8+a5a8+a3a5a8+a3a]
+337: 40634 HMR q95 holds [a3a4+a3a5+a3a4a5+a6+a3a6+a4a6+a3a4a6+a4a5a6+a3a4a7+a3a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a3a5a8+a6a8+a4a6a8+a5a6a8+a3a5a6a8+a4]
+338: 40704 HMR q94 holds [a3a4a5+a5a6+a3a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a3a4a7+a5a7+a3a5a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a8+a4a8+]
+339: 40778 HMR q93 holds [a4a5+a3a4a5+a3a6+a4a6+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a3a4a8+a3a5a8+]
+340: 40860 HMR q92 holds [a3a4+a3a5+a3a4a6+a3a5a6+a3a4a5a6+a3a7+a4a7+a3a4a7+a5a7+a4a5a7+a6a7+a4a6a7+a5a6a7+a3a4a5a6a7+a8+a4a8+a5a8+a6a8+a3a6a8+a3a]
+341: 40940 HMR q91 holds [a3+a3a5+a4a5+a3a4a5+a6+a4a6+a3a4a6+a4a7+a5a7+a4a5a7+a3a4a5a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a3a4a8+a5a8+a6a8+a4a6a8+a5a]
+342: 41022 HMR q90 holds [a3+a3a4+a3a6+a4a6+a3a4a6+a5a6+a4a5a6+a3a7+a5a7+a3a4a5a7+a6a7+a3a4a6a7+a4a5a6a7+a8+a3a8+a4a8+a5a8+a6a8+a4a6a8+a5a6a8+a3a5]
+343: 41094 HMR q89 holds [a3+a4+a3a4+a3a5+a4a5+a3a4a5+a3a6+a4a6+a3a4a6+a5a6+a3a4a5a6+a3a7+a4a7+a3a4a7+a5a7+a6a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5]
+344: 41173 HMR q88 holds [a3+a3a4+a4a5+a3a4a5+a6+a3a6+a3a4a6+a3a5a6+a4a5a6+a3a4a5a6+a3a7+a5a7+a3a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a4a5a6a7+a3a4a5a6a7+]
+345: 41252 HMR q87 holds [a3+a3a4+a3a5+a3a6+a3a4a5a6+a3a4a7+a3a5a7+a3a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a4a5a6a7+a3a4a8+a3a5a8+a4a5a8+a3a4a5a8+a3a6a8+a]
+346: 41333 HMR q86 holds [a5+a3a5+a3a4a5+a6+a4a6+a3a4a6+a5a6+a7+a4a7+a4a5a7+a3a4a5a7+a5a6a7+a4a5a6a7+a8+a3a5a8+a3a4a6a8+a5a6a8+a3a4a5a6a8+a7a8+a4a]
+347: 41411 HMR q85 holds [a3a4a6+a5a6+a3a5a6+a4a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a3a5a8+a4a5a8+a3a4a5a]
+348: 41492 HMR q84 holds [a3a4+a5+a6+a3a4a6+a7+a3a4a7+a5a7+a3a6a7+a4a6a7+a3a5a6a7+a4a5a6a7+a8+a4a8+a4a5a8+a3a4a5a8+a6a8+a3a6a8+a4a6a8+a3a4a6a8+a5a]
+349: 41570 HMR q83 holds [a3+a3a4+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a4a5a6+a7+a3a7+a5a7+a3a5a7+a3a4a5a7+a4a6a7+a3a4a6a7+a5a6a7+a3a8+a4a8+a3a4a8+a3a6a]
+350: 41655 HMR q82 holds [a4a5+a3a4a5+a3a6+a4a6+a3a4a6+a5a6+a4a5a6+a3a4a5a6+a7+a3a4a7+a4a5a7+a3a4a5a7+a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a3a8+a4a]
+351: 41741 HMR q81 holds [a3a4+a3a4a5+a3a4a6+a5a6+a3a5a6+a3a4a5a6+a7+a4a7+a3a4a7+a5a7+a3a5a7+a3a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a4a8+a3a4a]
+352: 41812 HMR q80 holds [a4+a3a5+a4a5+a3a6+a3a4a6+a5a6+a4a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a6a7+a3a6a7+a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a3a4a5a8+a3]
+353: 41900 HMR q79 holds [a3+a3a4a5+a6+a4a6+a3a4a6+a3a5a6+a4a5a6+a7+a4a7+a5a7+a3a5a7+a4a5a7+a4a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a8+a3a8+a5a8+a3a4a5a8+]
+354: 41962 HMR q78 holds [a3+a3a4+a3a5+a3a4a5+a6+a3a6+a5a6+a3a5a6+a4a5a6+a3a7+a4a7+a3a4a7+a3a5a7+a4a5a7+a3a6a7+a4a6a7+a5a6a7+a3a8+a4a8+a3a4a8+a3a5]
+355: 42037 HMR q77 holds [a4+a3a5+a4a5+a6+a4a6+a3a5a6+a4a5a6+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a3a5a6a7+a4a5a6a7+a8+a5a8+a3a4a5a8+a6a]
+356: 42110 HMR q76 holds [a3+a4a5+a3a4a5+a3a6+a3a4a6+a3a7+a4a7+a5a7+a3a5a7+a3a4a5a7+a3a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a5a8+a3a4a5a8+a4a6a8+a3a5a6a]
+357: 42177 HMR q75 holds [a3+a4+a3a4+a3a6+a3a5a6+a3a4a5a6+a3a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a3a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a3a5a8+a3a4a5a8+a6a]
+358: 42244 HMR q74 holds [a3a4+a5+a3a6+a3a4a6+a3a5a6+a4a5a6+a3a4a5a6+a4a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a5a8+a3a5a8+a3a4a5a]
+359: 42315 HMR q73 holds [a3+a4+a3a4+a3a5+a6+a3a6+a4a6+a5a6+a4a5a6+a3a4a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a4a6a7+a3a4a6a7+a5a6a7+a]
+360: 42395 HMR q72 holds [a3+a3a4+a3a5+a4a5+a6+a3a6+a5a6+a3a5a6+a3a4a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a4a5a7+a6a7+a4a6a7+a3a4a6a7+a3a5a6a7+a3a4a5a6a7+]
+361: 42485 HMR q71 holds [a3+a3a4+a4a5+a3a6+a4a6+a5a6+a3a5a6+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a4a6a7+a4a5a6a7+a3a4a5a6a7+a8+a5a8+a3a5a]
+362: 42570 HMR q70 holds [a3a4+a3a5+a4a5+a3a4a5+a3a6+a4a6+a3a5a6+a4a5a6+a7+a4a7+a3a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a4a6a7+a4a5a6a7+a8+a4a8+]
+363: 42656 HMR q69 holds [a6+a3a6+a4a6+a3a4a6+a4a5a6+a3a4a5a6+a7+a3a7+a3a4a7+a3a5a7+a4a5a7+a4a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7+a8+a3a8+a5]
+364: 42728 HMR q68 holds [a3+a3a5+a3a4a5+a4a6+a5a6+a3a4a5a6+a7+a4a7+a3a4a7+a5a7+a4a5a7+a3a4a5a7+a6a7+a3a6a7+a4a6a7+a5a6a7+a4a5a6a7+a8+a3a4a8+a5a8+]
+365: 42804 HMR q67 holds [a4a5+a3a4a5+a4a6+a3a7+a3a5a7+a4a5a7+a6a7+a3a6a7+a4a6a7+a4a5a6a7+a3a8+a4a8+a4a5a8+a3a4a5a8+a3a6a8+a4a6a8+a3a4a6a8+a5a6a8+]
+366: 42878 HMR q66 holds [a3+a3a4+a3a5+a4a5+a6+a4a6+a4a5a6+a3a4a5a6+a7+a3a7+a4a7+a3a4a7+a5a7+a3a5a7+a4a6a7+a3a4a6a7+a5a6a7+a4a5a6a7+a8+a4a8+a5a8+a]
+367: 42954 HMR q65 holds [a3a4+a3a5+a3a6+a4a6+a3a4a6+a3a5a6+a3a7+a3a4a7+a3a5a7+a4a5a7+a6a7+a3a5a6a7+a8+a3a8+a4a8+a3a4a8+a5a8+a3a5a8+a3a4a5a8+a6a8+]
+368: 43024 HMR q64 holds [a3+a3a4+a3a4a5+a3a4a6+a5a6+a3a4a5a6+a7+a3a4a7+a4a5a7+a3a4a5a7+a8+a3a8+a5a8+a3a5a8+a3a6a8+a4a6a8+a3a4a6a8+a4a5a6a8+a3a4a5]
+369: 43095 HMR q63 holds [a3+a4a5+a3a4a5+a3a6+a3a5a6+a4a5a6+a3a4a5a6+a3a4a7+a3a5a7+a4a5a7+a3a6a7+a4a5a6a7+a4a8+a3a6a8+a3a4a6a8+a3a5a6a8+a4a5a6a8+a]
+370: 43165 HMR q62 holds [a3+a6+a3a6+a4a6+a3a4a6+a4a5a6+a4a5a7+a3a6a7+a5a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a5a8+a4a5a8+a6a8+a3a6a8+a4a6a8+a3a4a6a8+a3a5]
+371: 43235 HMR q61 holds [a4a5+a6+a3a6+a5a6+a4a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+a3a8+a4a8+a3a4a8+a3a5a8+a6a8+a3a6a8]
+372: 43314 HMR q60 holds [a3+a3a5+a6+a3a4a6+a3a5a6+a4a5a6+a3a4a5a6+a3a4a7+a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a8+a3a8+a4a8+a5a8+a3a6a8]
+373: 43384 HMR q59 holds [a3+a3a4+a3a5+a4a5+a6+a3a6+a4a6+a3a4a5a6+a7+a3a7+a4a7+a5a7+a3a5a7+a4a5a7+a3a4a5a7+a6a7+a3a4a6a7+a5a6a7+a3a5a6a7+a4a5a6a7+]
+374: 43452 HMR q58 holds [a3a4+a4a5+a3a6+a4a6+a3a4a6+a3a5a6+a4a5a6+a3a7+a4a7+a3a4a7+a5a7+a4a5a7+a6a7+a3a6a7+a4a6a7+a5a6a7+a4a8+a4a6a8+a4a5a6a8+a3a]
+375: 43538 HMR q57 holds [a3a4+a4a5+a6+a3a6+a4a6+a5a6+a3a5a6+a4a5a6+a7+a3a7+a6a7+a4a6a7+a5a6a7+a4a5a6a7+a4a8+a3a4a8+a4a6a8+a5a6a8+a3a5a6a8+a7a8+a4]
+376: 43620 HMR q56 holds [a3+a3a4+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a3a4a5a7+a3a6a7+a3a4a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a3a]
+377: 43680 HMR q55 holds [a3+a3a4+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a3a4a5a7+a3a6a7+a3a4a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a3a]
+378: 43749 HMR q54 holds [a3+a3a4+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a3a4a5a7+a3a6a7+a3a4a6a7+a3a5a6a7+a3a4a5a6a7+a3a8+a3a]
+379: 43805 HMR q53 holds [a3+a3a4+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a4a5a6+a3a7+a3a4a7+a3a5a7+a3a4a5a7+a3a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a3a4a5a6a7]
+380: 43845 HMR q52 holds [a3+a3a4+a3a5+a3a4a5+a3a6+a3a4a6+a3a5a6+a3a4a5a6+a3a7+a3a4a7+a5a7+a3a4a5a7+a3a6a7+a4a6a7+a3a4a6a7+a3a5a6a7+a4a5a6a7+a3a8+]
+381: 43892 HMR q51 holds [a3a5+a3a6+a4a6+a3a7+a5a7+a6a7+a3a8+a4a8+a5a8+a3a9+a4a9+a6a9+a7a9+a8a9+a6a10]
+382: 43908 HMR q50 holds [a3a4+a3a5+a3a6+a5a6+a3a7+a4a7+a5a7+a6a7+a3a8+a4a8+a6a8+a7a8+a3a9+a5a9+a6a9+a7a9+a5a10+a6a10]
+383: 43927 HMR q49 holds [a3a4+a4a6+a5a6+a3a7+a4a7+a6a7+a5a8+a7a8+a6a9+a3a10+a4a10+a5a10+a6a10]
+384: 43941 HMR q48 holds [a3a5+a4a5+a3a6+a4a6+a3a7+a4a7+a3a8+a5a8+a4a9+a5a9+a6a9+a4a10+a7a10]
+385: 43955 HMR q47 holds [a4a5+a5a6+a6a7+a5a8+a6a8+a3a9+a4a9+a5a9+a6a9+a4a10+a5a10+a7a10]
+386: 43968 HMR q46 holds [0]

@@ -1,0 +1,44 @@
+label 2 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8946
+label 1 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8577
+label 2 salt alt-salt-1 : shots 102400 value_err 2 phase_err 0 mean_toffoli 343992.8799
+label 2 FAIL at alt-salt-1
+label 1 salt alt-salt-1 : shots 102400 value_err 0 phase_err 1 mean_toffoli 343992.9255
+label 1 FAIL at alt-salt-1
+label 3 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8796
+label 4 salt salt0 : shots 102400 value_err 1 phase_err 0 mean_toffoli 343992.8976
+label 4 FAIL at salt0
+label 3 salt alt-salt-1 : shots 102400 value_err 1 phase_err 1 mean_toffoli 343992.8630
+label 3 FAIL at alt-salt-1
+label 5 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9266
+label 6 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9297
+label 5 salt alt-salt-1 : shots 102400 value_err 1 phase_err 0 mean_toffoli 343992.9201
+label 5 FAIL at alt-salt-1
+label 6 salt alt-salt-1 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8951
+label 6 CLEAN BOTH
+label 7 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9136
+label 8 salt salt0 : shots 102400 value_err 1 phase_err 0 mean_toffoli 343992.8457
+label 8 FAIL at salt0
+label 7 salt alt-salt-1 : shots 102400 value_err 1 phase_err 0 mean_toffoli 343992.8985
+label 7 FAIL at alt-salt-1
+label 9 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8911
+label 10 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9143
+label 9 salt alt-salt-1 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9124
+label 9 CLEAN BOTH
+label 10 salt alt-salt-1 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9185
+label 10 CLEAN BOTH
+label 11 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8891
+label 12 salt salt0 : shots 102400 value_err 2 phase_err 0 mean_toffoli 343992.9142
+label 12 FAIL at salt0
+label 11 salt alt-salt-1 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9262
+label 11 CLEAN BOTH
+label 13 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8988
+label 14 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9283
+label 13 salt alt-salt-1 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9151
+label 13 CLEAN BOTH
+label 14 salt alt-salt-1 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9056
+label 14 CLEAN BOTH
+label 15 salt salt0 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.9258
+label 16 salt salt0 : shots 102400 value_err 1 phase_err 0 mean_toffoli 343992.8998
+label 16 FAIL at salt0
+label 15 salt alt-salt-1 : shots 102400 value_err 0 phase_err 0 mean_toffoli 343992.8965
+label 15 CLEAN BOTH

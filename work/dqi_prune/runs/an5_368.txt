@@ -1,0 +1,244 @@
+29780000 depth 0 anomalies 36: q57+ q67+ q72+ q100+ q103+ q111+ q121+ q126+ q128+ q131+ q179+ q199+ q247+ q256+ q276+ q338+ q354+ q385+ q411+ q429+ q472+ q479+ q489+ q550+ q572+ q583+ q625+ q702+ q746+ q767+ q804+ q805+ q856+ q873+ q881+ q896+
+29800000 depth 0 anomalies 34: q7+ q40+ q44+ q48+ q54+ q72+ q78+ q97+ q100+ q115+ q123+ q126+ q151+ q162+ q163+ q199+ q210+ q212+ q261+ q276+ q279+ q293+ q307+ q308+ q338+ q354+ q359+ q385+ q426+ q472+ q550+ q583+ q746+ q856+
+29820000 depth 0 anomalies 27: q10+ q46+ q54+ q60+ q76+ q87+ q113+ q142+ q172+ q223+ q239+ q266+ q290+ q355+ q391+ q446+ q531+ q554+ q595+ q620+ q657+ q731+ q736+ q748+ q757+ q798+ q846+
+29840000 depth 0 anomalies 27: q10+ q46+ q54+ q60+ q76+ q87+ q113+ q142+ q172+ q223+ q239+ q266+ q290+ q355+ q391+ q446+ q531+ q554+ q595+ q620+ q657+ q731+ q736+ q748+ q757+ q798+ q846+
+29860000 depth 0 anomalies 40: q10+ q31+ q46+ q60+ q70+ q113+ q116+ q142+ q172+ q226+ q302+ q312+ q330+ q339+ q363+ q395+ q438- q446+ q470+ q496+ q506+ q531+ q564+ q595+ q639+ q648+ q663+ q676+ q731+ q734+ q757+ q812+ q821+ q826+ q846+ q850+ q860+ q868+ q885+ q890+
+29880000 depth 0 anomalies 5: q12+ q142+ q223+ q302+ q438-
+29900000 depth 0 anomalies 10: q32+ q42+ q43+ q53+ q376+ q438- q629+ q667+ q701+ q713+
+29920000 depth 0 anomalies 7: q25+ q184+ q301+ q438- q508+ q569+ q754+
+29940000 depth 0 anomalies 9: q27+ q41+ q283+ q310+ q393+ q438- q456+ q476+ q595+
+29960000 depth 0 anomalies 12: q127+ q138+ q242+ q303+ q431+ q437+ q438- q471+ q595+ q621+ q706+ q755+
+29980000 depth 0 anomalies 9: q127+ q279+ q346+ q411+ q438- q457+ q471+ q515+ q865+
+30000000 depth 0 anomalies 7: q59+ q411+ q438- q457+ q495+ q515+ q550+
+30020000 depth 0 anomalies 13: q3+ q187+ q200+ q212+ q317+ q438- q482+ q497+ q562+ q652+ q674+ q680+ q695+
+30040000 depth 0 anomalies 7: q134+ q209+ q438- q674+ q725+ q745+ q798+
+30060000 depth 0 anomalies 17: q23+ q24+ q49+ q65+ q66+ q92+ q120+ q208+ q224+ q225+ q269+ q438- q473+ q513+ q801+ q810+ q814+
+30080000 depth 0 anomalies 9: q24+ q49+ q120+ q224+ q269+ q382+ q438- q551+ q814+
+30100000 depth 0 anomalies 6: q171+ q382+ q438- q451+ q644+ q699+
+30120000 depth 0 anomalies 8: q171+ q257+ q382+ q438- q451+ q644+ q671+ q699+
+30140000 depth 0 anomalies 5: q110+ q257+ q417+ q438- q480+
+30160000 depth 0 anomalies 9: q147+ q176+ q196+ q324+ q372+ q438- q467+ q659+ q683+
+30180000 depth 0 anomalies 10: q147+ q176+ q196+ q324+ q372+ q438- q467+ q659+ q683+ q705+
+30200000 depth 0 anomalies 7: q235+ q438- q460+ q472+ q532+ q607+ q783+
+30220000 depth 0 anomalies 8: q235+ q387+ q438- q450+ q625+ q634+ q708+ q783+
+30240000 depth 0 anomalies 9: q6+ q387+ q438- q450+ q625+ q634+ q708+ q709+ q777+
+30260000 depth 0 anomalies 10: q39+ q199+ q340+ q400+ q438- q447+ q475+ q509+ q661+ q827+
+30280000 depth 0 anomalies 13: q39+ q199+ q340+ q400+ q438- q447+ q475+ q509+ q598+ q661+ q747+ q800+ q827+
+30300000 depth 0 anomalies 6: q340+ q438- q598+ q747+ q800+ q816+
+30320000 depth 0 anomalies 7: q340+ q438- q598+ q747+ q783+ q800+ q816+
+30340000 depth 0 anomalies 9: q13+ q62+ q194+ q438- q574+ q614+ q621+ q783+ q831+
+30360000 depth 0 anomalies 20: q13+ q62+ q86+ q139+ q194+ q350+ q438- q466+ q524+ q574+ q614+ q621+ q649+ q735+ q742+ q783+ q791+ q831+ q839+ q847+
+30380000 depth 0 anomalies 9: q62+ q139+ q281+ q350+ q438- q466+ q649+ q791+ q839+
+30400000 depth 0 anomalies 10: q176+ q438- q463+ q498+ q524+ q622+ q735+ q742+ q761+ q815+
+30420000 depth 0 anomalies 10: q176+ q438- q463+ q498+ q524+ q622+ q735+ q742+ q761+ q815+
+30440000 depth 0 anomalies 6: q101+ q176+ q319+ q438- q463+ q793+
+30460000 depth 0 anomalies 7: q101+ q176+ q319+ q409+ q438- q463+ q793+
+30480000 depth 0 anomalies 12: q101+ q217+ q235+ q409+ q438- q463+ q509+ q717+ q758+ q760+ q790+ q840+
+30500000 depth 0 anomalies 11: q278+ q409+ q438- q509+ q717+ q758+ q760+ q778+ q790+ q832+ q840+
+30520000 depth 0 anomalies 14: q278+ q288+ q409+ q438- q509+ q717+ q726+ q758+ q760+ q778+ q790+ q825+ q832+ q840+
+30540000 depth 0 anomalies 12: q185+ q217+ q235+ q280+ q288+ q356+ q401+ q438- q509+ q567+ q726+ q787+
+30560000 depth 0 anomalies 12: q185+ q217+ q235+ q280+ q288+ q356+ q401+ q438- q509+ q567+ q726+ q787+
+30580000 depth 0 anomalies 11: q7+ q210+ q280+ q328+ q438- q453+ q478+ q688+ q795+ q817+ q819+
+30600000 depth 0 anomalies 14: q7+ q210+ q280+ q328+ q368+ q438- q453+ q478+ q654+ q688+ q724+ q795+ q817+ q819+
+30620000 depth 0 anomalies 16: q7+ q146+ q210+ q280+ q328+ q368+ q438- q453+ q478+ q654+ q688+ q724+ q795+ q817+ q819+ q839+
+30640000 depth 0 anomalies 16: q190+ q232+ q251+ q328+ q338+ q368+ q429+ q438- q478+ q546+ q596+ q632+ q732+ q804+ q839+ q883+
+30660000 depth 0 anomalies 16: q190+ q232+ q251+ q328+ q338+ q368+ q429+ q438- q478+ q546+ q596+ q632+ q732+ q804+ q839+ q883+
+30680000 depth 0 anomalies 5: q438- q632+ q732+ q804+ q883+
+30700000 depth 0 anomalies 5: q438- q632+ q732+ q804+ q883+
+30720000 depth 0 anomalies 12: q339+ q383+ q413+ q438- q542+ q632+ q732+ q760+ q804+ q854+ q881+ q883+
+30740000 depth 0 anomalies 3: q339+ q383+ q542+
+36120000 depth 0 anomalies 8: q82+ q313+ q391+ q421+ q477+ q545+ q551+ q656+
+36140000 depth 0 anomalies 13: q394+ q491+ q549+ q582+ q597+ q670+ q731+ q762+ q766+ q773+ q800+ q802+ q815+
+36160000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q491+ q567+ q582+ q670+ q762+ q766+ q802+ q815+ q834+
+36180000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q554+ q567+ q657+ q706+ q787+ q819+ q834+ q849+ q871+
+36200000 depth 0 anomalies 13: q62+ q91+ q96+ q132+ q152+ q167+ q182+ q313+ q382+ q383+ q484+ q567+ q834+
+36220000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36240000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36260000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36280000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36300000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36320000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36340000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36360000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36380000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36400000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36420000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36440000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36460000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36480000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36500000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36520000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36540000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36560000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36580000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36600000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36620000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36640000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36660000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36680000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36700000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36720000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36740000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36760000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36780000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36800000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36820000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36840000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36860000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36880000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36900000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36920000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36940000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36960000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+36980000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37000000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37020000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37040000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37060000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37080000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37100000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37120000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37140000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37160000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37180000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37200000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37220000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37240000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37260000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37280000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37300000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37320000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37340000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37360000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37380000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37400000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37420000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37440000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37460000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+37480000 depth 0 anomalies 13: q96+ q313+ q383+ q484+ q567+ q727+ q812+ q821+ q834+ q844+ q868+ q885+ q890+
+42400000 depth 0 anomalies 7: q727+ q812+ q821+ q844+ q868+ q885+ q890+
+42420000 depth 0 anomalies 7: q727+ q812+ q821+ q844+ q868+ q885+ q890+
+42440000 depth 0 anomalies 7: q727+ q812+ q821+ q844+ q868+ q885+ q890+
+42460000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42480000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42500000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42520000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42540000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42560000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42580000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42600000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42620000 depth 1 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42640000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42660000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42680000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42700000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42720000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42740000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42760000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42780000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+42800000 depth 0 anomalies 6: q727+ q812+ q821+ q868+ q885+ q890+
+50840000 depth 0 anomalies 1: q79-
+50860000 depth 0 anomalies 3: q79- q146- q169-
+50880000 depth 0 anomalies 4: q79- q146- q169- q307-
+50900000 depth 0 anomalies 5: q79- q146- q169- q307- q311-
+50920000 depth 0 anomalies 5: q79- q146- q169- q307- q311-
+50940000 depth 0 anomalies 12: q3+ q146- q169- q300- q307- q311- q567+ q679- q696+ q768- q830+ q864-
+50960000 depth 0 anomalies 12: q3+ q138+ q163- q217- q347- q477- q478- q494+ q567+ q651- q696+ q866-
+50980000 depth 0 anomalies 5: q16+ q19+ q258+ q317+ q517+
+51000000 depth 0 anomalies 5: q16+ q19+ q258+ q317+ q517+
+51020000 depth 0 anomalies 7: q50+ q150+ q262+ q600+ q636+ q650+ q717+
+51040000 depth 1 anomalies 7: q50+ q150+ q262+ q600+ q636+ q650+ q717+
+51060000 depth 1 anomalies 7: q50+ q150+ q262+ q600+ q636+ q650+ q717+
+51080000 depth 0 anomalies 12: q16+ q19+ q50+ q150+ q258+ q262+ q317+ q517+ q600+ q636+ q650+ q717+
+51100000 depth 0 anomalies 12: q16+ q19+ q50+ q150+ q258+ q262+ q317+ q517+ q600+ q636+ q650+ q717+
+51120000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51140000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51160000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51180000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51200000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51220000 depth 0 anomalies 7: q50+ q262+ q302+ q359- q636+ q650+ q749+
+51240000 depth 0 anomalies 7: q50+ q262+ q302+ q359- q636+ q650+ q749+
+51260000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51280000 depth 1 anomalies 6: q16+ q19+ q258+ q317+ q359- q517+
+51300000 depth 1 anomalies 6: q16+ q19+ q258+ q317+ q359- q517+
+51320000 depth 1 anomalies 6: q16+ q19+ q258+ q317+ q359- q517+
+51340000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51360000 depth 0 anomalies 12: q16+ q19+ q50+ q258+ q262+ q302+ q317+ q359- q517+ q636+ q650+ q749+
+51380000 depth 0 anomalies 13: q50+ q141+ q258+ q262+ q302+ q317+ q359- q636+ q650+ q677+ q749+ q752+ q818+
+51400000 depth 0 anomalies 13: q50+ q141+ q258+ q262+ q302+ q317+ q359- q636+ q650+ q677+ q749+ q752+ q818+
+51420000 depth 0 anomalies 13: q50+ q141+ q258+ q262+ q302+ q317+ q359- q636+ q650+ q677+ q749+ q752+ q818+
+51440000 depth 0 anomalies 13: q50+ q141+ q258+ q262+ q302+ q317+ q359- q636+ q650+ q677+ q749+ q752+ q818+
+51460000 depth 0 anomalies 13: q50+ q141+ q258+ q262+ q302+ q317+ q359- q636+ q650+ q677+ q749+ q752+ q818+
+51480000 depth 0 anomalies 13: q50+ q141+ q258+ q262+ q302+ q317+ q359- q636+ q650+ q677+ q749+ q752+ q818+
+51500000 depth 0 anomalies 13: q50+ q141+ q258+ q262+ q302+ q317+ q359- q636+ q650+ q677+ q749+ q752+ q818+
+51520000 depth 0 anomalies 12: q52+ q61+ q70+ q84+ q143+ q298+ q343+ q359- q447+ q506+ q621+ q695+
+51540000 depth 0 anomalies 12: q152+ q174+ q193+ q242+ q318+ q336+ q344+ q359- q468+ q506+ q621+ q695+
+51560000 depth 0 anomalies 12: q152+ q174+ q193+ q242+ q318+ q344+ q506+ q621+ q695+ q876- q887+ q891+
+51580000 depth 0 anomalies 10: q237+ q242+ q318+ q506+ q621+ q655+ q716+ q799+ q876- q887+
+51600000 depth 0 anomalies 10: q237+ q242+ q318+ q506+ q621+ q655+ q716+ q799+ q876- q887+
+51620000 depth 0 anomalies 13: q152+ q174+ q225+ q318+ q344+ q475+ q506+ q621+ q695+ q788+ q864+ q876- q891+
+51640000 depth 0 anomalies 12: q152+ q174+ q225+ q318+ q475+ q506+ q621+ q695+ q788+ q864+ q876- q891+
+51660000 depth 0 anomalies 11: q152+ q174+ q237+ q481+ q621+ q655+ q695+ q811+ q876- q887+ q891+
+51680000 depth 0 anomalies 11: q152+ q174+ q237+ q481+ q621+ q655+ q695+ q811+ q876- q887+ q891+
+51700000 depth 0 anomalies 14: q75+ q152+ q193+ q225+ q237+ q242+ q475+ q481+ q621+ q716+ q823+ q876- q887+ q891+
+51720000 depth 0 anomalies 15: q75+ q152+ q193+ q225+ q237+ q242+ q475+ q481+ q506+ q621+ q716+ q823+ q876- q887+ q891+
+51740000 depth 0 anomalies 14: q75+ q174+ q225+ q237+ q318+ q475+ q621+ q716+ q788+ q799+ q811+ q823+ q876- q891+
+51760000 depth 0 anomalies 14: q75+ q174+ q225+ q237+ q318+ q475+ q621+ q716+ q788+ q799+ q811+ q823+ q876- q891+
+51780000 depth 0 anomalies 14: q75+ q174+ q225+ q237+ q318+ q475+ q621+ q716+ q788+ q799+ q811+ q823+ q876- q891+
+51800000 depth 0 anomalies 12: q152+ q174+ q193+ q237+ q475+ q481+ q491+ q621+ q788+ q864+ q876- q887+
+51820000 depth 0 anomalies 12: q101+ q174+ q242+ q318+ q475+ q481+ q655+ q665+ q716+ q864+ q876- q891+
+51840000 depth 0 anomalies 12: q101+ q174+ q242+ q318+ q475+ q481+ q655+ q665+ q716+ q864+ q876- q891+
+51860000 depth 0 anomalies 13: q90+ q101+ q225+ q237+ q398+ q475+ q655+ q665+ q788+ q864+ q876- q887+ q891+
+51880000 depth 0 anomalies 13: q90+ q101+ q225+ q237+ q398+ q475+ q655+ q665+ q788+ q864+ q876- q887+ q891+
+51900000 depth 0 anomalies 11: q101+ q152+ q174+ q225+ q237+ q318+ q475+ q491+ q665+ q823+ q876-
+51920000 depth 0 anomalies 10: q101+ q152+ q225+ q237+ q318+ q475+ q491+ q665+ q823+ q876-
+51940000 depth 0 anomalies 15: q193+ q225+ q237+ q285+ q318+ q481+ q491+ q621+ q655+ q716+ q788+ q799+ q823+ q876- q891+
+51960000 depth 0 anomalies 15: q193+ q225+ q237+ q285+ q318+ q481+ q491+ q621+ q655+ q716+ q788+ q799+ q823+ q876- q891+
+51980000 depth 0 anomalies 15: q152+ q171+ q174+ q193+ q225+ q242+ q318+ q491+ q621+ q665+ q716+ q799+ q864+ q876- q891+
+52000000 depth 0 anomalies 15: q152+ q171+ q174+ q193+ q225+ q242+ q318+ q491+ q621+ q665+ q716+ q799+ q864+ q876- q891+
+52020000 depth 0 anomalies 11: q75+ q101+ q242+ q285+ q318+ q475+ q481+ q491+ q876- q887+ q891+
+52040000 depth 0 anomalies 14: q75+ q152+ q174+ q193+ q225+ q237+ q242+ q285+ q318+ q716+ q788+ q823+ q864+ q876-
+52060000 depth 0 anomalies 14: q75+ q152+ q174+ q193+ q225+ q237+ q242+ q285+ q318+ q716+ q788+ q823+ q864+ q876-
+52080000 depth 0 anomalies 10: q101+ q152+ q171+ q285+ q318+ q655+ q716+ q788+ q876- q887+
+52100000 depth 0 anomalies 6: q152+ q171+ q285+ q318+ q788+ q876-
+52120000 depth 0 anomalies 7: q152+ q171+ q193+ q318+ q475+ q491+ q876-
+52140000 depth 0 anomalies 7: q152+ q171+ q193+ q318+ q475+ q491+ q876-
+52160000 depth 0 anomalies 7: q75+ q133+ q152+ q193+ q318+ q788+ q876-
+52180000 depth 0 anomalies 7: q75+ q133+ q152+ q193+ q318+ q788+ q876-
+52200000 depth 0 anomalies 8: q21+ q386+ q394+ q424+ q482+ q657+ q876- q891+
+52220000 depth 0 anomalies 14: q21+ q134+ q174+ q281+ q386+ q394+ q424+ q482+ q561+ q601+ q609+ q657+ q876- q891+
+52240000 depth 0 anomalies 12: q134+ q174+ q281+ q386+ q394+ q424+ q482+ q561+ q601+ q609+ q657+ q876-
+52260000 depth 0 anomalies 12: q134+ q174+ q281+ q386+ q394+ q424+ q482+ q561+ q601+ q609+ q657+ q876-
+52280000 depth 0 anomalies 6: q386+ q394+ q424+ q482+ q657+ q876-
+52300000 depth 0 anomalies 10: q162+ q275+ q318+ q342+ q530+ q555+ q589+ q639+ q802+ q876-
+52320000 depth 0 anomalies 11: q162+ q275+ q318+ q342+ q456+ q530+ q555+ q589+ q639+ q802+ q876-
+52340000 depth 0 anomalies 10: q162+ q275+ q318+ q342+ q530+ q555+ q589+ q639+ q802+ q876-
+52360000 depth 0 anomalies 8: q152+ q354+ q436+ q452+ q461+ q602+ q657+ q876-
+52380000 depth 0 anomalies 8: q152+ q354+ q436+ q452+ q461+ q657+ q678+ q876-
+52400000 depth 3 anomalies 7: q354+ q436+ q452+ q461+ q626+ q657+ q876-
+52420000 depth 0 anomalies 5: q444+ q460+ q484+ q626+ q876-
+52440000 depth 0 anomalies 5: q444+ q460+ q484+ q626+ q876-
+52460000 depth 0 anomalies 5: q433+ q435+ q690+ q696+ q876-
+52480000 depth 0 anomalies 10: q101+ q293+ q312+ q435+ q484+ q626+ q690+ q696+ q789+ q876-
+52500000 depth 0 anomalies 4: q435+ q690+ q696+ q876-
+52520000 depth 0 anomalies 6: q368+ q437+ q497+ q530+ q780+ q876-
+52540000 depth 0 anomalies 6: q368+ q437+ q497+ q530+ q780+ q876-
+52560000 depth 0 anomalies 10: q15+ q157+ q211+ q368+ q408+ q530+ q558+ q645+ q876- q887+
+52580000 depth 0 anomalies 10: q15+ q157+ q211+ q368+ q408+ q530+ q558+ q645+ q876- q887+
+52600000 depth 0 anomalies 7: q92+ q645+ q646+ q693+ q751+ q876- q887+
+52620000 depth 0 anomalies 6: q251+ q415+ q476+ q679+ q693+ q876-
+52640000 depth 0 anomalies 11: q112+ q241+ q357+ q529+ q602+ q646+ q661+ q679+ q693+ q696+ q876-
+52660000 depth 0 anomalies 3: q661+ q696+ q876-
+52680000 depth 0 anomalies 8: q319+ q451+ q491+ q660+ q751+ q823+ q838+ q876-
+52700000 depth 0 anomalies 8: q319+ q451+ q491+ q660+ q751+ q823+ q838+ q876-
+52720000 depth 0 anomalies 8: q275+ q334+ q354+ q544+ q645+ q671+ q876- q884+
+52740000 depth 0 anomalies 12: q13+ q81+ q157+ q208+ q211+ q266+ q326+ q334+ q420+ q679+ q770+ q876-
+52760000 depth 0 anomalies 12: q171+ q252+ q420+ q476+ q537+ q552+ q645+ q648+ q671+ q717+ q876- q884+
+52780000 depth 0 anomalies 11: q36+ q85+ q171+ q187+ q208+ q305+ q314+ q492+ q648+ q678+ q876-
+52800000 depth 0 anomalies 49: q13+ q24+ q36+ q52+ q73+ q112+ q171+ q187+ q197+ q209+ q229+ q244+ q245+ q251+ q252+ q267+ q271+ q278+ q284+ q290+ q302+ q305+ q314+ q334+ q338+ q354+ q369+ q400+ q419+ q420+ q423+ q484+ q544+ q552+ q562+ q575+ q610+ q643+ q644+ q645+ q650+ q678+ q690+ q712+ q717+ q718+ q770+ q775+ q876-
+52820000 depth 1 anomalies 45: q2+ q13+ q24+ q36+ q66+ q76+ q81+ q85+ q86+ q109+ q155+ q157+ q171+ q208+ q222+ q245+ q252+ q267+ q271+ q278+ q289+ q290+ q295+ q302+ q305+ q334+ q338+ q343+ q382+ q397+ q411+ q419+ q476+ q552+ q602+ q609+ q613+ q644+ q645+ q648+ q678+ q705+ q751+ q760+ q887+
+52840000 depth 0 anomalies 24: q17+ q36+ q83+ q157+ q171+ q208+ q267+ q284+ q334+ q338+ q397+ q400+ q411+ q423+ q484+ q492+ q633+ q648+ q671+ q690+ q705+ q717+ q891+ q893+
+52860000 depth 0 anomalies 24: q17+ q36+ q83+ q157+ q171+ q208+ q267+ q284+ q334+ q338+ q397+ q400+ q411+ q423+ q484+ q492+ q633+ q648+ q671+ q690+ q705+ q717+ q891+ q893+
+52880000 depth 0 anomalies 42: q2+ q9+ q15+ q44+ q63+ q69+ q81+ q97+ q98+ q100+ q103+ q115+ q123+ q126+ q146+ q162+ q168+ q189+ q190+ q199+ q205+ q210+ q212+ q215+ q217+ q261+ q276+ q279+ q287+ q293+ q308+ q354+ q359+ q429+ q472+ q479+ q583+ q746+ q767+ q856+ q873+ q881+
+52900000 depth 0 anomalies 54: q1+ q2+ q9+ q30+ q48+ q54+ q69+ q78+ q81+ q83+ q97+ q103+ q115+ q121+ q126+ q131+ q156+ q162+ q188+ q189+ q190+ q199+ q210+ q215+ q219+ q232+ q245+ q247+ q253+ q255+ q277+ q279+ q293+ q296+ q307+ q347+ q385+ q411+ q426+ q429+ q453+ q472+ q479+ q489+ q572+ q583+ q608+ q625+ q678+ q702+ q746+ q767+ q859+ q881+
+52920000 depth 1 anomalies 48: q30+ q48+ q57+ q63+ q67+ q72+ q81+ q98+ q100+ q111+ q123+ q126+ q128+ q131+ q151+ q162+ q163+ q199+ q215+ q219+ q243+ q247+ q256+ q276+ q291+ q338+ q347+ q354+ q359+ q379+ q411+ q429+ q472+ q479+ q489+ q550+ q572+ q583+ q625+ q702+ q746+ q767+ q804+ q805+ q856+ q873+ q881+ q896+

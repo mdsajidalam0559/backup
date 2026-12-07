@@ -1,0 +1,2579 @@
+snap 51217935 q475 terms 10
+snap 53394904 q837 terms 15
+snap 53394904 q328 terms 12
+test at 53680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 53930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 53955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 53980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 54555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q806
+test at 54580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q806
+test at 54605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 54980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q188
+test at 55080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q162
+test at 55105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q162
+test at 55130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q162
+test at 55155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 55505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 55530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 55555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 55755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 55780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 55805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 55980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 56805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 56980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 57980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 58980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 59980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 60455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 60480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q112
+test at 60505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q804
+test at 60530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q804
+test at 60555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 1 via q863
+test at 60955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 60980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 61980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 62980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 63980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 64980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 65980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 66980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 67980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68780000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68805000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68830000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68855000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68880000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68905000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68930000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68955000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 68980000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69005000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69030000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69055000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69080000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69105000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69130000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69155000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69180000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69205000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69230000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69255000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69280000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69305000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69330000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69355000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69380000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69405000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69430000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69455000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69480000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69505000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69530000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69555000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69580000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69605000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69630000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69655000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69680000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69705000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69730000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0
+test at 69755000 excl q100000: self-in-span 1
+   snap 53394904 q837 in span: 0
+   snap 53394904 q328 in span: 0
+   snap 51217935 q475 in span: 0

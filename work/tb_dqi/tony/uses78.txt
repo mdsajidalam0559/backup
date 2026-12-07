@@ -1,0 +1,11 @@
+60315746 CX q78 q26  depth 0 | v78@q78
+60316047 CX q78 q10  depth 0 | v78@q78
+60775431 CX q78 q6  depth 0 | v78@q78
+60785710 CX q78 q6  depth 0 | v78@q78
+60809704 CX q78 q6  depth 0 | v78@q78
+60821992 CX q78 q6  depth 0 | v78@q78
+60849887 CX q78 q6  depth 0 | v78@q78
+60862351 CX q78 q6  depth 0 | v78@q78
+60894199 CX q78 q6  depth 0 | v78@q78
+60906623 CX q78 q6  depth 0 | v78@q78
+60915357 HMR q78  depth 0 | v78@q78

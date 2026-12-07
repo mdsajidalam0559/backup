@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/sajid/Work/google_quantum_ai/work/tbchem_w39/step_safe.py", line 7, in <module>
+    import opt
+  File "/home/sajid/Work/google_quantum_ai/work/tbchem_w39/opt.py", line 15, in <module>
+    m = Model()
+        ^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/tbchem_w39/model.py", line 16, in __init__
+    z = np.load(src)
+        ^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/.venv/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 454, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sajid/Work/google_quantum_ai/external/r53_goodpjw/unz/dfthcsos/submission.npz'

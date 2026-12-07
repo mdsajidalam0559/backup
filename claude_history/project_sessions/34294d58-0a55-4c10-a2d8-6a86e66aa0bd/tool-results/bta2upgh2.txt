@@ -1,0 +1,403 @@
+# Handoff: Kaggle "Google Quantum AI – Verifiable Quantum Circuit Compilation"
+
+Status as of **2026-11-21, evening IST**. This is a self-contained summary for an independent agent picking up the work:
+what the competition is, where the frontier stands, what we tried, what worked (with numbers), what failed (with
+numbers), what tools exist, and what is still open. Measured numbers come from the official verifiers unless marked as
+estimates. File paths are relative to the project root.
+
+---
+
+## 1. The competition
+
+- **Task:** submit three quantum circuits in Google's `kickmix` format. Each is classically verifiable:
+  1. **invsqrt.** Apply the phase e^{2πi/√x} to a 22-bit input x ∈ [1, 3,133,452].
+     Cost = Q × (mean executed Toffolis per shot + T/4 + rotation T-cost/4).
+  2. **DQI.** A reversible Reed–Solomon syndrome decoder over GF(2¹²): [4095, 4025, 71], 70 syndromes, 840 qubits, up
+     to 35 errors. It applies the phase (−1)^{mask·e} and restores everything.
+     Cost = R(failures) × Q² × T, where R is a Clopper–Pearson factor at 2⁻¹²⁸ over 102,400 shots.
+  3. **Chemistry (dfthcsos).** Block-encoding of the FeMoCo Hamiltonian (N = 76 orbitals) via a DF-THC factorization,
+     with angle-loader circuits. Cost = λ_eff × T_total × Q_total. The limits are error_1 and error_2 ≤ 20 mHa and
+     E_gap > 3.914898; the angle circuits are capped at 128 qubits.
+- **Score** = geometric mean over the three tasks of (reference cost / cost).
+- **Draws:** verification is seeded by the SHA-256 of the circuit file plus a salt. The leaderboard uses secret salts,
+  and the final private leaderboard uses a different one. Only DQI (failures) and the measurement-dependent Toffoli
+  means vary with the draw.
+- **Dates (23:59 UTC):**
+  - milestone prize: 2026-11-20 (passed);
+  - longest-leader cutoff: **2027-01-04**, when leaders' notebooks must be public;
+  - team merger deadline: 2027-01-13;
+  - **final: 2027-01-20.**
+- **Limits:** 5 submissions/day, 2 final picks, teams of up to 5. Winners must release code under Apache-2.0.
+- **Submission format:** a zip that **must be named exactly `submission.zip`**, containing `invsqrt.kmb`, `dqi.kmb`,
+  `dfthcsos/angle_k_0..14.kmb` and `dfthcsos/submission.npz`. **Only one submission can be pending at a time.**
+  The leaderboard shows the team's best submission.
+- **Rejections the local verifiers don't catch:**
+  - qubit or bit id ≥ 699,050;
+  - duplicate files in the zip;
+  - `angle_k` numbering with gaps;
+  - non-little-endian or non-float npz arrays (`tree_edges` must be an int type);
+  - `.kmx` text files (Kaggle needs binary `.kmb`).
+
+## 2. Where we stand
+
+- **Our submissions:**
+
+  | Version | Score | Rank | Contents |
+  |---|---|---|---|
+  | v1 | 31.68005 | 34 | ThemBones set + our chemistry refit |
+  | v2 | 31.68986 | 15 | v1 + our invsqrt cut |
+  | **v3** | **31.70034** | **14** at the time, inside gold | Almond Labs set + our invsqrt cut stacked on it |
+
+- **Then the frontier jumped (2026-11-21 morning).** The top teams published after the milestone. The best public set
+  now scores **33.1019** (boristown) / 33.10186 (goodpjw2008), and about 250 teams copied it.
+  - Plateau: 33.10018 (136 teams) / 33.1002 (112 teams).
+  - Gold line at last check: **33.10534** (rank 17 of ~3,500). #1: 33.348 (not public).
+  - **v3 is now around rank 436.**
+- **Best public components** (all Apache-2.0; downloaded to `external/pub33102/unz/`):
+
+  | Task | File | Author | Qubits | Cost |
+  |---|---|---|---|---|
+  | invsqrt | `d2148a7c` | rithvikredrouthu ("Shut up and Calculate") | **37** | 60,955.33 (1,553 Toffoli-like, 13 T-like, 33 rotations) |
+  | DQI | `4b572141` | tonylica ("Quantum AI 32.85306 Ready") | **900** | 3.050416e11, 0 failures |
+  | chemistry | loader chain (rithvikredrouthu + rupam2020 + boristown's k6) + table `fc4b4c01` (ozertuu) | — | 405 | 252,534,924.82 (13,290 Toffolis/shot, 3,395/pass, λ_eff 46.918211) |
+
+## 3. What worked: our three verified gains
+
+All three were accepted by the official verifiers on two salts and scored exactly as predicted on the leaderboard.
+
+1. **Chemistry weight refit at fixed angle words** (on ThemBones' (9,127,46) 7-bit table):
+   - λ_eff 46.932071 → 46.928463; cost 255,384,620.97 → 255,364,983.46 (−7.7e-5).
+   - Method: an augmented Lagrangian with L-BFGS-B over (w, H2_I), splitting |·| variables into ± parts, then a
+     Gauss–Newton projection onto the three active gates (error_1, error_2, E_gap), with a 3e-9 Ha safety margin.
+   - Only W and H2_I change; the loaders stay byte-identical.
+   - Code: `work/tbchem/` (`model.py` is a torch float64 model matching the official metrics to ~1e-16).
+2. **invsqrt exact cut** (on ThemBones' 39-qubit circuit; −1 Toffoli, −2 T):
+   - A controlled-S gadget at ops 9440–9451 (CCX into a temp, T/T†, HMR + conditional CZ) was rebuilt as early
+     Clifford phases on indicators [x<16] and [x∈{2,3}] that the circuit already held, plus a −1/4 half-turn shift of
+     one rotation. The phase is bit-identical.
+   - Cost 63,055.04 → 62,996.54.
+   - Code: `work/tb_invsqrt/` (`edit1.py`, `sim.py` = an exact all-x checker over 5 measurement modes).
+3. **Stacking our invsqrt cut onto Almond Labs' improved set:**
+   - The two edits were independent (theirs, "LEND29", was at op ~17512).
+   - The all-x check passed; the official cost was 62,977.03; the score was 31.70034.
+   - Code: `work/stack/edit_almond.py`.
+
+**What made these work:** fast stacking on each new public release, exact all-input checking, the official verifier
+on two salts before every submission, and keeping DQI byte-identical to a ticket known to be clean on the leaderboard
+salt.
+
+## 4. What failed, with numbers (don't repeat these)
+
+### Chemistry
+- **λ_eff floor:**
+  - Proven: λ_eff ≥ √(3.914898 × 559.132) = 46.787 for any submission.
+  - Optimizing the W offsets alone converges back to the public W.
+  - The refit on the newest public table (λ 46.918211) gives **no gain** within a 3e-9 Ha margin: the best feasible
+    point is 46.918218. The table sits closer to the limits than that.
+- **The 8-bit era (8,143,44):**
+  - Cheaper shapes from scratch stall at 30–47 mHa.
+  - Merge-then-prune from the public table reaches (8,129,44) at 17.1 mHa continuous.
+  - **But 8-bit coded rounding loses about 110 mHa** (continuous 14.15 → coded 127). The public table is a strict
+    discrete local minimum, so the trim route is dead.
+  - The Givens sign gauges are fully used up by the codes (each vector has a unique representation).
+- **7-bit regime (the ThemBones / current frontier lineage):**
+  - The real pipeline is a continuous fit parent (~12.2 mHa), then a **GPU rounding race** (~7 attempts per parent,
+    each up to 15 h on multi-GPU machines), adding about +249 mHa² (→ 19.93 mHa).
+  - A cheaper shape needs a continuous parent ≤ ~12.2 mHa:
+    - ThemBones (9,127,46) polished on GPU: 12.084;
+    - (10,108,42) via a 10th zero group + OBS pruning: **16.29**, a no-go;
+    - (9,115,46): 20.9.
+  - Every vector counts: removing one costs 330–1,600 mHa².
+  - Cost-model caution: loader cost tracks 16-row blocks, not rows.
+- **Loaders:**
+  - An exact shortest-path search over all six public loader families reproduces the public optimum (3,395/pass).
+  - rupam2020's 220-Toffoli k6 clashes with its neighbours at live cells.
+  - ThemBones' own tools can't reach the public counts (k0 247 vs 263; 242 vs 250; 219–221 vs 221; 214 vs 216).
+  - Beating them needs a better loader compiler.
+- **Earlier dead ends:** brot 7 on the 8-bit shape (142 mHa), vector truncation (341), group compression (663),
+  B ≤ 128 at brot 8 (Q ≈ 700).
+  - Note: **B ≤ 128 is fine at brot 7**. We wrongly closed that region at first, so sweep (R, B, C, brot) jointly with
+    the official `heuristic_costs`.
+
+### invsqrt
+- **Rotation-angle LP** (exact; the verifier's ε = π·min_margin/2⁶⁴/n_rot): **already optimal** on ThemBones' 39 q
+  (51,917,278) and rithvik's 37 q (36,584,657). Tools: `work/tb_rot/extract.py`, `lp.py`, `work/rot37/lp37.py`.
+- **Exact edit searches:** quadratic-span moved phases, single-gate deletions, measure-first, dead writes, LEND/lent
+  wires, CCZ/CSWAP and relays.
+  - On the 39-q circuit: only our one cut (and Almond Labs' LEND29) exist.
+  - On the 37-q circuit: **nothing**. None of its 13 T gadgets is rewritable (the needed indicators are never held);
+    the conditional CS gadgets are already cheaper than a Toffoli.
+- **Flag packing** (older 46-q circuit): infeasible, since no bitwise slack survives the square-root stage.
+- **36-qubit push (2 sessions):**
+  - The 37th wire is needed by ~35 long-lived wires across ops 7k–57k.
+  - None of 4 levers works: one fewer digit gives margin −62.6M; recomputing s9 needs all 22 quotient bits; the k≥8
+    wire covers ≤ 10% of peaks; recomputing the remainder is too expensive.
+  - **Needs a from-scratch narrower generator.** Notes: `work/inv36/NOTES.md`.
+
+### DQI
+- **ThemBones' 901 q:**
+  - One exact saving, E1 (−5 Toffolis/shot): a fix-up block replaced by a Z on a wire holding the same value. File
+    `work/tb_dqi/data/e1_l6.kmb`; not submitted.
+  - The five other candidate blocks are false or unprovable.
+  - The Chien/Forney loop and the GF(64) fix-ups are already tight.
+- **tonylica's 900 q (current):** **nothing**.
+  - An exact ANF value-numbering pass finds only never-executed gates.
+  - No E1-type rewrites.
+  - Product holding is impossible: full 900-wire width occurs inside every candidate span.
+- **Textbook decoder algorithms** (BM, Euclid, FFT/modular) need 5k–10k field multiplications vs the circuit's ~1.6k:
+  no rewrite.
+- **Risk:** one DQI failure costs ~0.15% overall. Changing the DQI file re-draws the shots. The leaderboard keeps the
+  best score, so a bad draw only wastes a slot publicly, but for the final private ranking every file is re-drawn
+  anyway.
+
+## 5. Tools and assets on disk
+
+**Verification**
+- Official verifiers: `data/verifiers/{invsqrt,dqi,dfthcsos}/`. Python 3.13 with the competition `kickmix.so`:
+  `bin/kmpy` / `bin/py313`.
+  - invsqrt: `invsqrt/verify_submission_invsqrt.py FILE --max-workers 4 [--salt alt-salt-1]` (~7 min);
+  - chemistry: `dfthcsos/verify.py DIR` (~30 s);
+  - DQI needs > 9 GB RAM (OOMs locally in `reaction_depth()`). A Kaggle CPU notebook is prepared at
+    `kaggle/dqi_verify/`; it bundles a Python 3.13 runtime.
+
+**invsqrt**
+- `work/inv37/sim.py` (37 q) and `work/tb_invsqrt/sim.py` (39 q): exact all-x checkers.
+- Search scripts in `work/inv37/`, `work/stack/lend/` and `work/inv36/` (`widthmap.py`, `lpdrop.py`, `budget.py`, …).
+- Rotation LP: `work/tb_rot/`, `work/rot37/`.
+
+**Chemistry**
+- `work/tbchem*/`: refit (model, opt, write_sub).
+- `work/chem7/`: ThemBones' tools rewired (`qroot/`), `scripts/check_loader.py`, `scripts/assemble.py`,
+  `chain/dp.py` (loader chain search).
+- `work/optlab_grow/grow_prune.py`: GPU/CPU continuous fitting with OBS pruning and fp32/fp64.
+- `work/loaderlab_10bit/`: 8-bit-era loader compiler, any row count.
+
+**DQI**
+- `work/tb_dqi/sim/`: bit-sliced kmb simulator, value numbering, exact ANF passes.
+- `work/tb_bundle/make_ticket.py`: rebuilds ThemBones-style reroll tickets byte-exact.
+
+**Public sets downloaded** (all Apache-2.0): `external/pub33102/`, `external/almondlabs_31690/`,
+`external/thembones_milestone-*`, `external/ds_rupam2020_*`, `external/ds_rithvikredrouthu_*`.
+
+**Compute:** Kaggle GPU (T4×2), 30 h/week per account, 2 accounts in the team. Local machine: 12 cores, 15 GB RAM
+(~7 GB used by other apps). fp32 on a T4 is ~4.4× faster than fp64 for the fits.
+
+**Full history:** `KNOWLEDGE_BASE.md` (§0 status and the dated log entries).
+
+## 6. Open leads and recommendations
+
+1. **Highest value, low odds: a 36-qubit invsqrt** (+0.9% overall). It needs a from-scratch generator for the divider,
+   phase and table stages, one wire narrower. Break-even A < 1,693 Toffoli-eq (base A ≈ 1,647.8). Start by
+   reverse-engineering rithvik's divider recurrence into an exact integer model.
+2. **DQI design-level:** about 1,064 executed Toffolis/shot pay for measurement fix-ups, most of it in four blocks
+   (q837 at op 60140097: 406/shot; q26: 208; q328: 208; q78: 206). A cheaper payment scheme for those blocks is the
+   only DQI lever left.
+3. **A better chemistry loader compiler** (rithvik's or rupam's methods), to beat 3,395/pass. Each Toffoli per pass is
+   worth ~+0.0016.
+4. **Release watching:** the next big public wave is expected around **2027-01-04** (longest-leader notebooks). The
+   proven pattern is: download within hours, re-run the exact searches, the rotation LP and the chemistry refit on the
+   new circuits, stack any independent gains, verify on two salts, and submit.
+5. **Final picks (2):** the best verified stack, plus one safety variant. For the private ranking, exact DQI savings
+   are risk-neutral, because every file is re-drawn.
+
+## 7. Rules we followed (keep them)
+
+- Use only clearly licensed (Apache-2.0 / CC0) public components, with credits. Note: rupam2020's Kaggle metadata
+  says "Unknown", but the dataset ships an Apache-2.0 LICENSE file.
+- Exactness first: an all-input check (identical phase, x restored, clean wires, all measurement modes), then the
+  official verifier on two salts, before any submission.
+- Never trust a modified verifier. Keep DQI byte-identical to a known-clean ticket for public submissions.
+- Private compute notebooks and datasets only. Submissions need the team owner's explicit approval each time.
+# loader_attack: beating 3,375 Toffolis/pass on the chemistry loaders
+
+Sandbox started 2026-11-22. Base = our staged v6 (`work/v6/stage/dfthcsos`, maoxin123's 15 loaders + our refit,
+cost 251,773,622.0, lambda_eff 46.917982203, T 13,250, Q 405).
+
+## Verifier accounting (official `dfthcsos/verify.py`, checked)
+- Q = heuristic persistent 83 + angle persistent 35 (J*brot) + max(heuristic temp 287, angle temp 82) = 405.
+  The loader width (128) only matters through the 128 cap; Q is fixed by the table shape (R,B,C,brot). No qubit lever
+  in the loaders.
+- T = 6,500 heuristic (fixed by shape) + loader Toffolis (mean executed CCX/CCZ/CSWAP over forward+reverse; a
+  classically-conditioned gate counts only on shots whose bit is set). Only the loaders are open.
+- A loader may read its word registers as inputs where they are invariant between the two traversal directions:
+  for k >= 1, bit5 XOR bit6 of every word is constant along the chain (the "carriers"); they are the pure low
+  functions a0a1, a0a2, a1a2, a0a3, a1a3 (l = a mod 16).
+
+## Per-loader breakdown (maoxin123 3,375 set; analysed with lib.py / dump2.py / lstruct.py / mixrank.py)
+| k | T | kind | structure |
+|---|---|---|---|
+| 0 | 246 | unwired (restart) | low = a0..a2, high = a3..a10 (153 blocks); ~150 cache + 96 leaf products into words |
+| 1,5,7,11 | 241 | unwired (restart) | 145 cache (high functions, recycled under the 82-wire cap) + 96 leaf products |
+| 2,3,4,6,9,10,12 | 218 | wired, 24 outputs | 68 high-cache ANDs + 6 low ANDs + 8 mixed (low-pair x high) = 82 wires; 131 middle; 5 tail |
+| 8,13,14 | 213 | wired, 23 outputs | same, 126 middle |
+- Mixed tensor per loader (outputs x 15 low x 75 high, mixed part): wired out-rank 23/24 (bit0 pure, bit6 = bit5),
+  restart out-rank 30. Every slice full rank 15.
+- Wired middle products: operands = arbitrary elements of V = span(1, address bits, carriers, 82 cache items), each
+  operand of mixed rank 2, product mixed rank 4. Unwired leaf products: mixed rank 5.
+- Dead cells (exact don't-cares, r62 dead_mask) per batch: 5 67 56 214 191 60 110 131 190 222 187 240 195 247 285.
+  maoxin's loaders load exactly the table value at every dead cell (they did NOT use dead freedom).
+  Only batch 14's dead words (285) are free without touching a neighbour loader.
+
+## Counting model (rank-2 product model, all low/high functions available)
+Wired loader, r generic outputs: middle >= ~1140 r/(r+178): r=23 -> 130.4, r=24 -> 135.4. maoxin's middle+tail
+(131 / 136) sit right at it. Unwired 3-bit split: leaf >= ~93 (maoxin 96). So local search on maoxin's
+decomposition is hopeless (rigid: every linear move set is overdetermined); gains need a solver that either
+exploits more freedom (dead / near-dead cells, the full 99-dim operand space) or different words.
+
+## Tests (measured)
+- k14 span test with all 285 dead words free: every one of the 213 products is essential (no single deletion, any
+  fan-out re-solve). Agrees with goodpjw2008's negative results.
+
+## 2026-11-22: the public -3/pass set (ozertuu/google-quantum-ai-vqcc-33-138, output downloaded to external/ozertuu_33138/out)
+- Loaders 3,372/pass: maoxin's except k9 217 (-1), k10 218 (recompiled, same count), k13 212 (-1), k14 212 (-1).
+  Same structure as maoxin's (74+8 cache, 130/126 middle); the saving is in the tail (5 -> 4 ANDs).
+- They CHANGED LIVE WORDS: batch 9: 37 live (+26 dead) cells, batch 13: 19 live (+32 dead), batch 14: 10 live (+34 dead).
+  Deltas up to +-46 units. Checked (neardead.py): the changed live cells are NEAR-DEAD: parent amplitude at the
+  rotation 5e-4 .. 5e-3 (mostly < 1% quantile of live cells). So the lever is "dead + near-dead cells as don't-cares in a
+  maoxin-class compiler, then refit the weights". Near-dead supply is large: live cells with parent amp < 0.01:
+  300-1,900 per batch (vs exact dead 5-285).
+- Their table: lambda 46.924354435 (margins 1e-9), official PASS, cost 251,693,790.80 (T 13,244).
+- Refit on their words (refit_oz/istep.py, iterated tangent step + GN restore, margins 5e-12/5e-12/2.7e-12):
+  lambda 46.924353358 -> cost 251,693,785.03, official PASS on default salt and alt-salt-1 (cand_ozstep/, staged in best/).
+  Tiny gain (their weights are near a local optimum in their basin, KKT multiplier on e2 = 8.1).
+- Our v6 weights evaluated on their words (refit_hyb/hybrid.npz): lambda 46.919348, e1 slack 2.2e-5, gap slack 2.3e-4,
+  e2 OVER by 1.19e-5 Ha. A different basin (linear interpolation between the two weight sets goes through lambda 47.03).
+  KKT linear estimate after fixing e2: lambda ~46.920 (cost ~251.67M). Restores: plain GN min-norm (restore.py) and
+  active-set GN both fail (e2 barely moves, e1/gap get sacrificed); AL (opt.py, mu 1e4) moves e2 slowly. Running.
+- AL from the hybrid point: outer 1 at lambda 46.92339 with e2 still 4.6e-4 (normalized) over and multiplier y2 -> 10.7,
+  i.e. projected > 46.926: our basin is NOT better once e2 is restored. fix_e2.py (L-BFGS on the 38 touched vectors'
+  weights only) restores e2 with |dw| 4e-4 but drives the gap/e1 off (lambda 47.015): w and the one-body part are
+  tightly coupled. Conclusion: ozertuu's word changes cost ~1.3e-4 in lambda intrinsically; their table is near the
+  best for their words. Stopped.
+- Subsets of ozertuu's changes (e.g. only k13/k14, -2/pass) cannot win: would need lambda < 46.91732, below the
+  optimum at maoxin's words (46.917982).
+- Trade measured from their set: ~66 near-dead live cell changes bought -3 Toffolis/pass for +1.3e-4 lambda
+  (net cost -3.2e-4). Picking even lower-amplitude cells should lower the lambda price per Toffoli.
+- best/ (2026-11-22): ozertuu's 15 loaders (3,372/pass) + our iterated-step weights (refit_oz/istep.py, 42 steps):
+  lambda 46.924353129, official PASS default salt and alt-salt-1, cost 251,693,783.80 (ozertuu as published
+  251,693,790.80; our v6 251,773,622.0). npz sha 8948332b. Coordinator now owns the refit (work/tbchem_oz*); stopped here.
+- Coordinator note "158 words differ = low-bit chain continued through a restart": NOT what the diff shows. The 158 =
+  63 + 51 + 44 cells in batches 9, 13, 14 (wired batches, not restarts 0/1/5/7/11); 66 are live and all near-dead;
+  restart loaders are byte-identical to maoxin's. Saving = tail 5 -> 4 ANDs.
+- Why no cheap "more of the same": with the decomposition fixed, deleting any product and repairing by coefficient
+  re-solve + operand (y) perturbations + allowed cell changes is a linear system that is generically solvable only
+  when ~690 of the 1219 cells per word are allowed (amp up to ~0.05) -> hundreds of live changes. ozertuu's 10-37
+  changes per loader come from a full recompile with don't-cares, not from local repair.
+
+## 2026-11-22 task: copy ozertuu's 5->4 tail onto k2,3,4,6,8,10,12 -- reverse-engineering result
+- cmpprod.py (products as truth tables, maoxin vs ozertuu, on each family's own words): for k9, k10, k13, k14 ONLY the
+  first 74 products (68 high cache + 6 low cache, a fixed recipe) coincide. The 8 mixed cache items, every middle
+  product and every tail product differ. ozertuu recompiled the whole loader from the cache on; k10 (same count 218)
+  is likewise a full recompile against the new batch-9 words. There is no "tail patch" to copy.
+- maoxin's middle operands (opstruct.py, k14): the mixed part of every operand lies in span{d7, d14} (point indicators of
+  low points l=7 and l=14, i.e. the 8 mixed cache items are (l==7)*H and (l==14)*H). So a middle product is the plain
+  rank-2 product (A1+y2)(A2+y1) plus freely shaped corrections on the two low rows 7 and 14.
+- Tail: the 5 (4) tail products come after the 8 mixed items are released; they are plain rank-2 products.
+- Why a tail-only or local re-solve cannot reproduce it (argument + measurement):
+  * With cache and middle fixed and all fan-outs free, the 30 output residuals span the 5-dim space of the tail
+    products modulo U = span(base, middle) (dim ~230 of 1219). Going to 4 needs, for some outputs, a residual
+    representative supported on allowed cells only: a minimum-weight coset problem in a [1219, ~230] code; random
+    cosets have weight in the hundreds.
+  * Measured (nddelete.py, k14, maoxin words, dead + near-dead cells free, fan-outs re-solved per output): no word
+    product is deletable at tau = 0.01 (1,699 free live cells) or tau = 0.03 (3,391); first deletable at tau = 0.1 with
+    4,811 of 6,095 cells free, i.e. hundreds-to-thousands of live word changes -> lambda cost far above break-even.
+  * Count model: one product of a full wired compile is worth ~200 free bits; ozertuu's 44-63 changed cells x ~5 bits
+    ~ 220-300 bits match exactly ONE product. That only pays inside a GLOBAL count-bound re-solve (all 130 products
+    free): a local re-solve of m products also has to drop the high-mode rank (2m -> 2m-2), costing ~900 bits.
+- Condition (precise): a wired loader drops from 218 to 217 iff the mixed tensor T + E (outputs x 15 low x 75 high,
+  E = mixed part of the chosen cell changes) admits a decomposition into 82-cache-compatible products with one fewer
+  middle/tail product; with a compiler that sits at the count bound this needs ~200 free bits (dead or near-dead
+  cells) per Toffoli. No closed-form tail condition exists; it is a property of the whole decomposition.
+- Arithmetic check for the coordinator: -1 Toffoli/pass = -2/13,244 = 1.51e-4 of chemistry cost, so break-even is
+  lambda +1.51e-4 relative (+0.0071 absolute) per converted loader (4.5e-4 is the -3/pass figure).
+- Status: no conversion possible without a maoxin-class compiler (count-bound bilinear solver); none is public
+  (checked maoxin123's and ozertuu's notebooks and datasets).
+
+## Compiler push (started 2026-11-22, resumable)
+- Base for any staged result: work/v8/stage (ozertuu loaders + Mizero table + our step, lambda 46.923688832,
+  cost 251,690,220.63; npz work/tbchem_mz/submission.npz). Refit future word changes from that npz.
+- Plan: (1) extract maoxin's wired decomposition in the (fan-out s, low y, high A) model and learn its structure;
+  (2) solver: choose (s, y) for each product, solve the high factors A linearly (condition colspace(T_(3)) in span K);
+  rows l=7/14 handled linearly through the 8 mixed items; (3) reproduce 218 on k2 / 213 on k8; (4) free cells.
+
+### Session 1 findings (extract.py -> dec_k.npz: fan-out of every product over the 30 output bits, verified exact)
+- maoxin k2/k8: low vectors all distinct (263 of 272), fan-outs all distinct, mean weight 8.7 bits.
+- WORD STAIRCASE (k2, k8): fan-out word supports are 11111 (34), 01111 (33), 00111 (30), 00011 (26) + 13 misc
+  (11011, 11110, 01101, ...). I.e. ~34 products build word 0 (and spray words 1-4), ~33 more finish word 1 (and spray
+  2-4), ~30 finish word 2, ~26 finish words 3+4; the misc + 5 tail close the rest. k14 is NOT staircase in the
+  physical bit basis (89 products touch all 5 words) -- maybe staircase in another output basis; check later.
+- Staged count model explains maoxin's numbers (estimate): per word, 5 outputs x 13 low rows (rows l=7,14 handled by
+  the 8 mixed items) x 75 high = 4875 entries; a new product has ~177 free bits; earlier products enter a later word
+  with 5 free fan-out bits each. Stage sizes: word0 = 33 (dimension bound 65/2), then (4875 - 5*N_prev)/177:
+  26.6, 25.8, 25.1, 24.4 -> total ~135 = maoxin's 136 (131 middle + 5 tail). Global count bound would be ~120-124.
+- With the low vectors y of new products FIXED, each stage is LINEAR (unknowns: fan-out bits of all earlier products
+  on this word + the high factors A of the new products): stage sizes (4875 - 5 N_prev)/150 -> ~152 total, 16 worse
+  than maoxin. maoxin's extra ~16 comes from choosing (fan-out within the word, y) of the new products well: a
+  bilinear search with ~750 unknown bits per stage against ~650 extra equations -- small enough for local search.
+- Plain 15-row model (no mixed items) staged count ~153 vs maoxin-equivalent 144: the l=7/14 mixed-item trick is worth
+  ~9 and must be replicated (each middle operand may carry (l==7)*H_a + (l==14)*H_b with H in a 4-dim span; rows 7/14
+  of the product are then linear in the H choices -> solved linearly per stage).
+
+### NEXT STEP (resume here)
+1. stage_solver.py for k2 (maoxin words), 13-row reduced tensor first (rows 7/14 assumed free) to validate the staged
+   linear solve: word order 0..4, y's random, solve [beta | A_new] by GF(2) elimination; measure stage sizes vs the
+   (4875-5N)/150 prediction.
+2. Add local search over (fan-out-in-word, y) of each stage's new products minimising the inconsistency dimension of
+   the stage system; target stage sizes ~26.
+3. Add rows 7/14 via the mixed-item model, the partial block h=76 / V-set, pure parts, then emit a circuit (reuse
+   maoxin's 74-product cache section verbatim) and check exactly (lib.simulate + official recover_words).
+
+### Session 1 result: stage_solver.py (verified run, k2, maoxin words, 13-row reduced model)
+- Linear staircase (word order 0..4, new products' low vectors and in-word fan-outs random, solve earlier products'
+  fan-out bits + new high factors by GF(2) elimination): stages 35 / 33 / 31 / 30 / 29 = 158 products (20 s).
+  Matches the linear count (4875 - 5 N_prev)/150. maoxin's equivalent on this model is 136 -> gap 22.
+- Reformulation (estimate): stage w is a MinRank problem: choose earlier fan-out bits beta (D = 5 N_prev bits) to
+  lower the rank of the 65 x 75 high-mode unfolding of word w's residual to 65 - q; then n_w = ceil((65-q)/2) and, as
+  long as q <= 12, the colspace is automatically spanned by Kronecker pairs (every in-word fan-out e has a >= 1-dim
+  y-space), so the high factors follow linearly. MinRank count q(10+q) <= D gives q = 9, 13, 16, 19, 22 for stages
+  1..5 -> stage sizes 28, 26, 25, 23, 22 -> ~135 total = maoxin. The linear solve only reaches q = floor(D/75).
+  So reproducing maoxin = solving these MinRank instances near their count boundary (k = 175..700 parameters, 65x75,
+  target rank 56..43). Generic MinRank at that size is hard; need either slack (accept q a bit below the boundary)
+  plus a good heuristic (kernel-vector local search with linear beta solves), or extra freedom (carry each stage's
+  linear slack forward; joint solve of words 3+4 as maoxin's 00011 block suggests: combined unfolding 130 x 75 has
+  rank <= 75 so the dimension bound alone gives 38 products for both words).
+- maoxin's per-word supports in emission order (k2): 11111 x34, 01111 x33, 00111 x30, 00011 x26, misc 13: the big
+  savings are in the last block (words 3+4 jointly: ~39 vs 57 linear).
+
+### NEXT STEP (resume here)
+1. Final-block experiment: solve words 3+4 jointly after a linear staircase on words 0..2 (99 products): MinRank on the
+   130 x 75 unfolding with D = 10*99 = 990 beta bits; try kernel-vector local search (choose q functionals X_i on
+   F^10 (x) F^13, solve beta linearly for each candidate set, grow q greedily with restarts). Target: words 3+4 in
+   <= 45 products (linear needs 59). If that works, apply the same to every stage.
+2. Then add rows 7/14 via the mixed items (linear per stage), partial block 76, pure parts, circuit emission (reuse
+   maoxin's 74-product cache verbatim), exact check.
+
+### Session 2 (2026-11-22)
+- block34.py (k2, 13-row model): linear staircase words 0-2 = 33+33+31 = 97; joint words 3+4 by local search over the
+  Kronecker pairs K (objective: largest consistent prefix of the K^perp functionals, beta solved linearly).
+  n=58 (q=14: 1050 equations vs 970 beta unknowns): stuck at 13/14 after 2,047 moves / 300 s. Linear needs 59, so the
+  search did not beat linear even by one product. MEASURED: this naive MinRank local search does not work.
+- Count for the words 3+4 block in isolation (estimate): (130-2n)*75 <= 990 + 31n -> n >= 49. The target "<= 45" is
+  below the count; maoxin's ~39 for this block cannot come from an isolated block solve.
+- Side idea (k14 staircase in another basis): YES. Basis-free test (corank of the fan-out rows of the last m
+  products): k2, k8 and k14 all give corank 10 for the last 20-40 products, 5 for the last 60-90, ~0 beyond 100, and
+  the first 34 products span only 17 of 23-24 dims. k14 is the same staircase in a non-physical output basis.
+- Side idea (slack carry-forward / structure of earlier fan-outs on later words), k2 per block:
+  11111 x34: per-word ranks 5,5,4,5,5 but cumulative rank over words 0..j = 5, 7, 8, 13, 17 -> on words 1 and 2
+  the block-1 fan-outs are almost a linear function of their word-0 fan-out (only +2, +1 new dims): STRUCTURED, not
+  free. 01111 x33: cumulative 0,4,9,14,18; 00111 x30: 0,0,5,10,14; 00011 x26: 0,0,0,5,9.
+  So maoxin does not use "free beta" on later words; earlier blocks' contributions to later words live in small
+  subspaces. Consistent with an output-basis change (CX network on the words) plus a construction I have not decoded.
+
+## 2026-11-22: local-slack check of the public 3,357 loaders (v10 base, work/v10/stage; maoxin v3 loaders via goodpjw2008)
+- Counts: 245 240 217 217 217 240 217 240 211 217 217 240 217 211 211 = 3,357. Every loader recompiled vs maoxin's 3,375
+  (-1 each, k8 -2; k9 217 = same count as ozertuu's k9 but on the ORIGINAL words). Loaded words == table words (no live
+  change, same dead values as the table).
+- slack.py (measured, all 15 loaders): {base functions + all products} have FULL rank on the live rows in every loader
+  (no product is a GF(2) combination of others / address bits / carriers -> no duplicate, merged or CX-reproducible
+  product); no dead writes (every product either feeds an output or is an operand). k14 with all 285 dead words free and
+  k13 with its 6 chain-dead words free: no product deletable with fan-outs re-solved.
+- nddelete_v10.py k14, dead + near-dead free: no deletion at tau 0.003 / 0.01 / 0.03 / 0.06 (358 / 1,699 / 3,391 /
+  4,324 free live cells). Same rigidity as maoxin's v1 loaders.
+- Conclusion: no local -1 without recompiling. Note: one deleted CCX = -2 Toffolis = -1.51e-4 of chemistry cost, so
+  break-even is lambda +1.51e-4 relative (+0.0071 absolute), not +0.0035.

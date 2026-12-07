@@ -1,0 +1,321 @@
+## Session 3 (decode) -- 2026-11-22/23, v10 loaders (maoxin v3, 3,357/pass), tools s3_*.py
+All statements below MEASURED on k2 (217) and k8 (211) unless marked (estimate).
+Tools: s3_ext.py K.. -> s3_dec_K.npz (fan-out of every CCX on the 35 output bits, operand truth tables);
+s3_share.py K -> s3_parts_K.npz (per word-product operand parts Y (low), A (high), H7, H14, fan F);
+s3_dump.py, s3_ops.py, s3_stair.py, s3_q.py, s3_cls.py, s3_psi.py, s3_tab.py, s3_hits.py, s3_blocks.py.
+
+### Exact model of a wired loader (v10)
+- Address a = 16 h + l (l = a0..a3, h = 0..76, block 76 partial: l = 0..2). 217 CCX = 68 high cache + 6 low ANDs
+  + 8 mixed items + 135 word products (k8: 129). 82 ancillas all held by the cache; word products are written
+  straight into word bits, operands are loaded by CX onto ADDRESS qubits a0..a5 and unloaded afterwards.
+- Linear span available to operands and outputs: ALL 16 low monomials (a3a2, a3a2a0, a3a2a1, a3a2a1a0 computed,
+  carriers = the other pairs, carrier(w2)*a0 = a0a1a2, carrier(w4)*a0 = a0a1a3), 76 of the 77 high dimensions
+  (1, a4..a10, 68 cache), and 8 mixed items delta(l==7)*K7, delta(l==14)*K14 (K7, K14 4-dim high spaces).
+- Every word-product operand is x = y(l) + A(h) + d7(l) H(h) + d14(l) H'(h), H in K7, H' in K14 (s3_ops: mixed
+  part of all 270 operands lives on rows 7 and 14 only). All 270 A's distinct and generic; 262 y's distinct.
+- On the 14 normal rows (l not in {7,14}) a product is y1y2 + A1A2 + y1 (x) A2 + y2 (x) A1: pure low and pure high
+  parts are free, so the product contributes the PAIR VECTORS s (x) y1, s (x) y2 in F^24 (x) F^13 (s = fan-out over
+  the 24 independent outputs, y mod constants on 14 normal rows = 13 dims) with free high factors A2, A1.
+  The loader exists iff C := column space of the (24*13) x 76 unfolding of the table's mixed tensor (dim 75)
+  lies in span(pair vectors); the A's then follow linearly. 131 products have y != 0 -> 262 pair vectors, all
+  independent (rank 262 of 312); the last 4 products ("tail") have y1 = y2 = 0 (pure high x pure high on normal
+  rows; they only repair rows 7/14 / the missing 77th high dimension).
+- Annihilator Psi of the pair span: dim 50, generic-looking (every element has matrix rank 13), and every product
+  has rank(s^T Psi) = 11 exactly (its 2-dim Y is the kernel).
+
+### Normal rows = a pair-span problem (corrects the first draft of this section)
+- CAUTION: the "non-hits first, then an all-hit block" pattern of s3_hits.py is an ARTIFACT of ordering (with
+  independent pair vectors the last 75 are always hits). Not a construction. Real structure (k2):
+  levels of outputs G0 (5 outputs, a graph subspace over words 0/1) / G1 (5) / G2 (w2 bits 1-4) / E (w2 bit5,
+  words 3, 4: 10-dim); products per level 40 / 33 / 5 / 53 (+4 tail). G0 and G1 are SATURATED (pair vectors span
+  the whole 65-dim quotient; 8 surplus products), the conditions sit at G2 (26 annihilators) and E (24):
+  50 annihilators x 75 = 3,750 bilinear GF(2) equations in (s, y); count bound for the block structure ~124 vs
+  his 131. Fan-outs / y look random (no excess collinear triples, Y planes generic). HOW he solves these 3,750
+  equations is NOT decoded (a real nonlinear solver; every exactly-linear slice of the problem is isolated).
+- 131 non-tail products is the same in v1 (136 = 131 + 5 tail) and v3 (135 = 131 + 4 tail): the v1 -> v3 saving
+  and ozertuu's saving are BOTH in the tail.
+
+### Rows 7/14 + tail = a linear system / MinRank (DECODED, the lever)
+- The 8 mixed items are delta(l==7) * 1_{class j} and delta(l==14) * 1_{class' j}, j = 1..4: indicator functions of
+  4 DISJOINT sets of 15 high blocks (s3_K.py: weights 15,15,15,15, overlaps 0; span(1, K) is closed under
+  products). So on row rho in {7,14} the 76 high blocks are partitioned into 5 classes (15,15,15,15,16) and an
+  operand restricted to (rho, class j) is A(h) + c_j with a free bit c_j (5 bits per operand per row).
+- With A normalised so that y(l=0) = 0, the row equations are, for output o, h in class j of row rho:
+     D_o(rho,h) - D_o(0,h) = sum_n s_on [ c1_nj A2_n(h) + c2_nj A1_n(h) ] + const(o,rho,j).
+  LINEAR in the c bits (20 per product). 131 non-tail products (A fixed by the normal rows): 2,620 unknowns.
+  Equations: 24 outputs x 2 rows x (76 - 5) = 3,408. The tail products (y = 0, A free) supply
+  sum_t s_t (x) g_t with g_t an (almost) arbitrary function on the 2 x 76 special cells: so
+     #tail = min rank of the 24 x 142 matrix (d - E c) over the 2,620 c bits  (a MinRank instance).
+  Count: rank r has codim (24-r)(142-r): r=5 -> 2,603 <= 2,620 (v1: 5 tail, generic); r=4 -> 2,760 (maoxin v3
+  does it with NO word change: 140 over the count, so he uses further freedom, undecoded); r=3 -> 2,919.
+  Linear variant (fix the tail fan-out space S, dim r): (24-r) x 142 equations: r=4 -> 2,840 = 220 over
+  -> needs >= 44 freed words in rows 7/14; r=3 -> 2,982 = 362 over -> ~73 freed words.
+- CONFIRMED on ozertuu's -1 loaders (k9, k13, k14 of the 3,372 set): ALL their changed cells are at l = 7 or
+  l = 14 (63 = 32+31, 51 = 22+29, 44 = 22+22 words) = exactly the linear variant at r=4 (>= 44 freed words).
+- Dead words in rows 7/14 per batch: 0 12 8 35 33 6 21 21 22 33 23 24 22 32 37. A cell dead in batch k-1 or k is
+  a free (shared) variable of loader k's row system; loaders k and k+1 couple linearly through it.
+
+### NEXT STEP (resume here)
+1. rows.py: build the row system (E, d) for a v10 wired loader from s3_parts (A = operand at l=0), verify
+   maoxin's own solution satisfies it (c bits from the operands, tail g), report rank/nullity.
+2. Tail 4 -> 3 with don't-cares: fix S (3-dim; try sub-spaces of his 4-dim tail span and random), unknowns =
+   c bits + freed cells (dead in batch k-1/k at l in {7,14}, then near-dead by parent_amp), solve, minimise live
+   changes. Start with k14 (37 dead words free with no neighbour), then k13+k14 jointly.
+3. Emit circuit (reuse his gate list up to the last non-tail product; operands' c bits change -> re-emit the
+   mixed-item CXs), exact check, refit, verify.
+
+### Session 3 progress log (rows.py / rows_try.py / rows_try2.py) -- MEASURED
+- rows.py verify: the linear row model holds EXACTLY on k2, k8, k14 (operands constant per class on rows 7/14;
+  0 of 250 (output,row,class) equation groups violated by maoxin's own solution).
+- rows_try.py 14 4: with his 4 tail fan-outs fixed the system is consistent (0 cells rejected) -> model complete.
+- rows_try.py 14 3 (tail 4 -> 3, tail space = 3 of his tails or v + 2 tails): consistent after freeing the 37 dead
+  words of batch 14 at l in {7,14} plus 45-54 LIVE near-dead words (greedy: cells added by decreasing parent
+  amplitude, a cell whose 5 bit-equations are inconsistent is freed). Freed live amps <= ~0.006,
+  sum amp^2 = 5.5e-4. Calibration: ozertuu's 66 live changes have sum amp^2 = 8.9e-3 (amps up to 0.05) and cost
+  +1.36e-4 relative lambda for -3 -> our -1 on k14 should cost ~1e-5..3e-5 relative (ESTIMATE) vs break-even 1.51e-4.
+- Block 76 (l = 0,1,2 only): the available high space is 76 of 77 dims, loader-specific (missing functional lambda
+  differs per loader). Tail products carry a "defect" bit d_t = X1X2(76) - lambda(X1X2); the new tail space must
+  contain v = sum_t d_t s_t (k14: all four d_t = 1) and reproduce sum_t d'_t s'_t = v.
+- Local search over the tail space S (rows_try2.py) does not reduce the count (fixed-S count: (24-r)*142 eqs).
+- Per wired loader the 45 lowest-amplitude live words in rows 7/14 have sum amp^2 1e-4..7e-4 (k2: 3e-3).
+
+### NEXT STEP (resume here)
+1. Trade curve r = 3, 2, 1 per wired loader (live cells, sum amp^2).
+2. Emitter: take his circuit, change (a) c bits of non-tail operands = which mixed items / low delta are CXed onto
+   the operand qubits, (b) replace the 4 tail products by r new ones (x1 = X1(h) + [l==14]-type, x2 likewise),
+   (c) linear part re-solved. Exact check with recover_words + lib.simulate. Then refit (work/tbchem_g57), verify.
+
+### Session 3: first tail 4->3 attempt on k14 and its lambda cost (MEASURED)
+- chain.py OUT k:r ...: joint row-system solve for a run of wired loaders (shared unknowns for cells of batch b used
+  by loaders b and b+1), fixed tail space S = span(v, r-1 of his tails), bit-level greedy (constraints "bit stays"
+  added by decreasing amp*2^bit, dead cells never constrained). `chain.py ch14 14:3` -> ch14.pkl: 139 rejected bit
+  constraints, 139 changed words in batch 14 (34 dead, 105 live), max amp 0.025, sum amp^2 dtheta^2 = 1.6e-4
+  (ozertuu's whole -3 set: 1.8e-4). Syndrome picture: after the 37 dead words (185 free bits) 139 bits remain to be
+  paid by live bits; greedy = information-set (Prange) solution; a min-weight solution would need only ~30 bit flips
+  but is a hard decoding problem.
+- Why not cheaper: the fixed-S linear method re-pays the ~220 bits by which r=4 is overdetermined at a generic S
+  (maoxin's own r=4 solution sits at a special S); dead cells of batch 13 cannot help (loader 13's system is rigid).
+- refit_s3/evalw.py ch14.pkl (public weights, new words): g = [e1^2/T^2-1, e2^2/T^2-1, gap] = [+0.49, +0.036, -1e-3],
+  lambda already +1.3e-4 rel before restoring, GN restore DIVERGES. So amp-ordered selection is far too expensive:
+  e1 (one-body, addresses 0..75 = V1 vectors) is hit hard. parent_amp alone is NOT the right cost.
+- Conclusion so far: tail 4->3 is solvable by linear algebra with don't-cares (exact), but only pays if the changed
+  cells are chosen by true sensitivity (gradient of f + y.g w.r.t. each vector u_a, exact delta u per bit flip),
+  excluding the one-body addresses (a < 76: in rows 7/14 these are a = 7,14,23,30,39,46,55,62,71).
+
+### Session 3: sensitivity-weighted selection and verdict on tail 4 -> 3 (MEASURED unless marked)
+- refit_s3/sens.py -> sens.npz, grad_u.npy (first-order d(f, g1, g2, g3)/du . du for every single bit flip, at the
+  public weights, KKT y = [0.182, 5.865, 5.483]); refit_s3/sens2.py -> sens2.npz (second-order e1 term
+  q1 = a_rb^2 * 2(1-(u.u')^2)/T^2 with a_rb = sum_c W_rc w_rbc, and e2 term q2); costs.py (bitweight, predict);
+  refit_s3/g_at.py WORDS (metrics at public weights, no restore).
+- Cost model check: ch14 predicted g1 0.483 / g2 0.032 vs measured 0.491 / 0.036. ozertuu's words measured at
+  public weights: g = [-0.0022, +0.0012, -0.0002], df = +0.00137, df + y.g = 0.0067 abs = 1.4e-4 rel = their known
+  refit cost, so "df + y.g at public weights" is a reliable price tag. Break-even per -1 Toffoli/pass: 0.0071 abs.
+- The dominant price is SECOND order in e1: delta e1^2 ~ sum_a 2 a_rb^2 |du_a|^2 (e1 budget is only 4e-4).
+  ozertuu's changed vectors have small |a_rb| (0.09-0.28 on their largest changes; q1 total 0.044); parent
+  amplitude alone is the wrong ranking (my amp-ranked set: q1 = 0.52).
+- chain.py now ranks bit constraints by |first order| + y1 q1 + y2 q2 and never touches a < 76.
+  `chain.py ch14b 14:3`: still 139 live bit flips needed (114 live words), estimated price 0.040 abs
+  (q1 = 0.21) = 5.6x break-even. Cheap bits are scarce in rows 7/14 of batch 14: only 47 live bits cost < 1e-4,
+  378 cost < 1e-3, and 139 are needed.
+- VERDICT: tail 4 -> 3 by the linear fixed-S method is exact and feasible but NOT profitable (needs ~362 free
+  equation bits; batch 14 has 185 from dead words). Not staged; no emitter was built. No verified -1.
+- Other things checked: (a) the dependent outputs of wired loaders are parity relations on bit 1 of the five words
+  (k2,3,4,6,9,10,12: XOR of bit1 of all five words is pure; k8,13: two relations {w1,w2,w3},{w0,w2,w4}; k14:
+  {w0,w1,w2},{w0,w1,w3,w4}); restart loaders 1,5,7,11 have none (rank 25). One relation is worth ~6 products
+  (131 vs 125 non-tail). Adding a relation = flipping bit 1 of one word at ~half the addresses AND a full
+  recompile of loaders k and k+1 -> needs the normal-row solver. (b) Block 76: see above.
+
+### What is still NOT decoded
+How maoxin finds the 131 pair planes (s_n, Y_n) whose span contains C (3,750 bilinear equations; linear beta /
+relation freedom covers only ~1/3: e.g. at level G2 the linear unknowns are exactly 26 x 76 for 52 x 76
+equations), and how his v3 reaches tail rank 4 with no word change (140 bits beyond the MinRank count, so the tail
+is solved jointly with the normal rows). Everything else in the loader is linear algebra and is reproduced here.
+
+### NEXT STEP (resume here)
+1. The only blocker for every remaining lever (dead cells in normal rows, extra parity relation = -6, tail) is a
+   solver for: given C (75-dim subspace of F^24 (x) F^13), find N <= 131 planes s_n (x) Y_n spanning a space that
+   contains C. Ideas not yet tried: (i) SAT/XOR-SAT (cryptominisat) on ONE level only, e.g. the E level with his
+   phase-A fixed (unknowns: 53 x (10 + 26) bits + 24 annihilators x 130, equations bilinear) to see whether a
+   generic solver reproduces 53 and then reaches 52; (ii) the same with batch-14 dead cells as free bits of T_E.
+2. If such a solver exists: emitter plan above, then chain.py for the rows, costs.py for prices, refit_s3 for
+   lambda, official verifier (both salts), stage in best_v10/.
+
+### Session 3 (continued): last-level SAT instance -- BLOCKED on a solver (2026-11-23)
+- elevel.py K: exact last-level instance (unknowns: beta = fan-out of the earlier products on E, and (s, y1, y2,
+  a1, a2) of the last-level products; equations T_E = sum beta (x) P + sum s (x) (y1 a2 + y2 a1), cubic over GF(2)).
+  MEASURED: maoxin's solution satisfies it with residual 0. k2: dim E 10, 78 earlier + 53 last-level products,
+  9,750 equations. k14: dim E 9, 78 earlier + 47 last-level, 8,775 equations.
+- elevel.py K N out.cnf [dead]: writes CryptoMiniSat CNF + native XOR lines for N last-level products; 'dead' adds a
+  free bit for every bit of a batch-K dead word (normal rows, h in 1..75) whose word lies fully in E.
+  k14, N=46, dead: sizes printed by the command above (about 0.8M variables, 2.3M clauses, 8,775 XORs).
+- NOT RUN: `pip install pycryptosat` into .venv was refused by the permission system, and no SAT solver is installed
+  (pycryptosat, pysat, z3, ortools, cryptominisat5, kissat, cadical, minisat all absent). So "is 53/47 reproduced,
+  is 52/46 found" is UNANSWERED.
+- Counting caveats to keep in mind when it is run: (1) with the earlier products' beta FIXED the last level is
+  over-determined (k2: 1,643 parameters vs 1,800 conditions), so beta must stay free (done in elevel.py);
+  (2) any change of beta or of the main products breaks his special tail-rank-4 solution: the tail must then be
+  re-solved by chain.py (fixed S: rank 4 needs ~220 free bits; batch 14 has 185 from dead words, so ~35 bits of
+  cheap live changes, or rank 5 for free). Net -1 on k14 therefore needs N-1 at the last level AND that tail fix.
+- Greedy-with-enumeration estimate for the last level with beta fixed (random-like C_E): 59 products (ESTIMATE),
+  vs trivial 65 and his 53; pure linear beta tricks buy 6 of the 24 annihilators.
+
+### NEXT STEP (resume here)
+1. Get a SAT solver (user approval for `pip install pycryptosat`, or a system cryptominisat5/kissat), then:
+   `python elevel.py 14 47 /tmp/e14_47.cnf` (reproduce), `python elevel.py 14 46 /tmp/e14_46d.cnf dead` (push).
+   Start with a scaled-down random instance to see whether CDCL gets anywhere near the count bound at all.
+2. If 46 is found: chain.py for the tail (rank 4 with dead + a few cheap live bits, priced by costs.py), emitter,
+   exact check, refit, official verifier, stage in best_v10/.
+- Dead freedom at the last level (MEASURED): a dead word may only change along E ∩ (its 5 bits): k14 dims per word
+  [0,0,0,1,2] x usable dead words [43,55,50,26,54] = 134 free bits; k2: [0,0,1,4,4] -> 81 bits. One product fewer
+  costs ~150 equations by count, so k14's 134 bits are marginal on their own. elevel.py 'dead' uses exactly these.
+
+### Session 3: SAT runs (pycryptosat 5.18 installed by the coordinator) -- MEASURED so far (2026-11-23)
+Tools: satsmall.py e m d N seed tlimit (random scaled-down pair-span instance), esat.py K N tlimit [dead]
+[fix=beta,s,y,a] [fixn=M] [threads=T] (last-level instance through the Python API; saves esat_K_N.pkl on SAT).
+time_limit is CPU seconds summed over threads.
+- Small random 3x4x8 (trivial 6, count bound 4.4): N=6 0.1 s, N=5 0.1 s, N=4 no answer in 120 cpu-s.
+- Small random 4x6x10 (trivial 12, count bound 7.7): N=12 0.2 s, N=11 0.4 s, N=10 SAT after 626 s wall (4 threads),
+  N=9 and N=8 no answer in 200 cpu-s. So CDCL gets 2 below trivial on a toy instance and stalls 2 above the bound.
+- k14 last level, N=47 (maoxin), diagnostics with parts pinned to his solution:
+  beta+s+y pinned (only the high factors free, a LINEAR system): SAT in 27 s.
+  s+y pinned, beta free (still linear): NOT solved in 600 s wall (killed by timeout) -> CMS is poor even on the
+  linear part of this instance; linear algebra has to be done outside the solver.
+  everything pinned except 2 products: SAT in 10 s. (6 free products: run lost to a restart.)
+- From-scratch k14 N=47 and N=46+dead: runs lost to a session restart before their limits; rerun below.
+- From scratch, k14 last level N=47 (maoxin's own count), 845k vars, 4 threads: NO ANSWER in 2,400 cpu-s (892 s wall).
+  53/47 is NOT reproduced by generic CDCL. (log: sat_results.txt)
+- From scratch, k14 last level N=46 with the 134 dead bits free, 827k vars, 4 threads: NO ANSWER in 2,400 cpu-s
+  (878 s wall). 46 is neither found nor refuted.
+- VERDICT (SAT): generic CDCL (CryptoMiniSat with native XORs) is not viable here. It stalls 2 below the trivial
+  count on a 4x6x10 toy, cannot finish the purely LINEAR slice of the real instance (s, y pinned) in 10 minutes,
+  and gives no answer at maoxin's own count. Not a time-limit artefact: the real instance sits 11 below trivial.
+
+### NEXT STEP (resume here)
+The blocker is unchanged: a solver for "given C, find N planes s_n (x) Y_n whose span contains C". What it needs:
+1. Linear algebra outside the solver (eliminate the high factors and beta exactly; CDCL only sees (s, y)), i.e. the
+   condition as a rank / annihilator constraint: 24 annihilators Phi (9x13 each) with s_n^T Phi y_n = 0 and
+   Phi^T R_E(beta) = 0. That is a MinRank-type system; the right tools are algebraic (kernel / Kipnis-Shamir
+   modelling with a Groebner or XL solver, e.g. M4GB / magma-class), not CDCL.
+2. Or maoxin's actual method: ask / look for a write-up after the 2027-01-04 notebook-publication cutoff.
+3. Everything downstream is ready: rows.py + chain.py (tail), costs.py + refit_s3 (price), elevel.py (instance).
+
+## Session 4 (3,333 tails) -- 2026-11-25, base v15 (work/v15/stage/dfthcsos, 3,333/pass, lambda 46.91432090768)
+Tools in s4/: ext4.py (fan-outs, dec_k.npz), rows4.py (generalized rows model), K4.py, span4.py, lam4.py, dead4.py,
+words4.py (table_words15.npy), refit/ (refit_s3 copy, SRC = v15 npz via CHEM_SRC env, gap target 2e-11).
+### Decode of the 3,333 loaders (MEASURED)
+- Word changes vs 3,357 (v10/v12 words): ONLY batches 13 (82 cells, 8 dead, 74 live incl. 13 one-body a<76) and
+  14 (410 cells, 263 dead, 147 live), spread over ALL rows l (not just 7/14). Batches 0..12 unchanged: the -2 on
+  k2,3,4,6,9,10,12 (217->215) and k8 (211->209) came with NO word change = a better compiler.
+  Dead mask unchanged (same 5..285 per batch; rows 7/14 dead words 0 12 8 35 33 6 21 21 22 33 23 24 22 32 37).
+- Restart loaders 0,1,5,7,11 byte-identical to v10. Wired loaders fully recompiled.
+- New wired structure: 68 high cache + 6 low + 8 mixed (k2: 9 mixed, 5 on row 7, one emitted mid-stream) items;
+  word products k2..k12: 132 (ALL non-tail, tail 0!), k8/k13: 127 = 125 + 2 tail, k14: 123 = 122 + 1 tail.
+- Mixed items are no longer disjoint class indicators: delta(l==rho)*K_i with K_i generic overlapping high
+  functions (weights 17..40); span(1,K) dim 5 (6), closure under products dim 11 (16). Every operand's row-rho
+  deviation lies in span(1,K_rho) (checked all operands k2,8,13,14). So rows 7/14 are BILINEAR in the operand
+  coefficient vectors (alpha, beta in F^5): term (alpha.K)(beta.K) leaves span(K) only through K_iK_j, i<j.
+- Tails: k8/k13 tails = one defect tail (supplies the missing 77th high dimension lambda, block-76 trick) + one
+  pure rows-7/14 tail (same fan-out vector in k8 and k13). k14: one tail, defect 1.
+### Tail cut on the 3,333 loaders: rows-only re-solve (chain4.py) -- MEASURED 2026-11-25
+- Remaining tails: only k8 (2), k13 (2), k14 (1); k2,3,4,6,9,10,12 have tail 0 (the compiler already removed them).
+- chain4.py OUT seed k[:tail|nd|i,j] ...: linear rows-7/14 system for a run of loaders, bilinear operand model
+  linearized (per (product,row) one side's full coefficient vector free, other side constant only; cross terms
+  then lie in span(1,K) and go to the free per-output mu), cell flips at rows 7/14 of batch k (if k==14 or k+1 in
+  run), dead cells free, live bits constrained by decreasing price (sens15/sens2_15 at v15 weights, KKT y =
+  [0.064, 4.285, 5.623]). Sanity: with nothing dropped the current solution is reproduced, 0 flips.
+- rank4.py: k14 rows system has NO slack: non-flip unknowns 1,726 = rank 1,726 vs 3,800 equations (the A's are
+  designed jointly with the rows). Dropping the tail: 927 equations become inconsistent (needs flips).
+- Results (Prange-type greedy):
+  k14 drop tail:        966 / 978 live bits (seeds 0/1), 472-486 live words, price 9.2 abs (break-even 0.0071).
+  k13 drop nd tail (+k14 re-solved): 945 live bits in batch 13 + 973 in batch 14, price 18.6.
+  k8 drop nd tail (+k9): INCONSISTENT even with all batch-8 rows-7/14 cells free (k9 rigid, batch 7 = restart).
+  Also needed for k14: the lambda defect (block-76 flips at l=0,1,2 for the 10 outputs of s_t).
+- Lower bound on price regardless of decoder (ESTIMATE): syndrome dim ~2,086 in 3,800 cells -> generic coset
+  leader ~475 bits; the 400 cheapest live bits of rows 7/14 of batch 14 already cost 0.097 (cheapest 100: 0.0049,
+  50: 0.0012). So rows-only tail cuts are >10x above break-even on every remaining tail. VERDICT: dead.
+- Price-model sanity on the 3,357->3,333 word change: v10 words at v15 weights: df = +5.2e-3, g = [+0.0496,
+  -0.0003, -0.0009], df + y.g = +0.0024 (reverting would cost; the 492 changes are worth ~0.002 in their basin).
+  Their full recompile bought -8 Toffolis (k13 -2, k14 -6) for ~221 live cells (~50 bits per Toffoli); rows-only
+  needs ~500-1,000 bits per Toffoli. The difference is the normal-row (pair-span) solver we do not have.
+### NEXT STEP (resume here)
+Rows-only lever is closed on v15. Remaining options (all need new machinery): (1) the normal-row pair-span solver
+(undecoded; SAT not viable, see Session 3); (2) restart loaders 0,1,5,7,11 (245/240, unchanged since maoxin v1,
+3-bit low split, 96 leaf products vs count bound ~93); (3) watch for the 2027-01-04 notebooks (method write-ups).
+
+## Session 5 (restart loaders k0,1,5,7,11) -- 2026-11-25, base v15 (3,333/pass), tools in s5/
+Tools: s5/ext5.py K (sim all 2048 addrs, CCX operand tables -> x_K.npz), s5/dec5.py K (fan-outs via s3_ext -> dec_K.npz),
+s5/an1.py (per-CCX ANF dump, an1_1.txt), an2.py (mixed ranks), an3.py (planes / pair-span / T ranks), an4.py, an5.py,
+s5/s5_common.py (T tensor, lowpart/highpart, rk).
+### Exact decode (MEASURED, k1/5/7/11 identical structure; k0 variant)
+- a = 8h + l, low l = a0..a2 (8 pts, 7 dims mod const), high h = a3..a10 (153 blocks, block 152 partial l=0..2).
+- k>=1: 240 = 1 (a0a1a2 = a0 * carrier(w2)) + 143 pure-high cache (26 degree-2 pairs, then 117 targeted products
+  with big operands) + 96 leaves. Low space complete for free otherwise: a0a1, a0a2, a1a2 = carriers w0,w1,w2.
+  Cache spans 152 of the 153 high dims (incl. const): one missing direction (block-152 / defect trick).
+- k0: 245 = 4 low (a0a1, a0a2, a1a2, a0a1a2; no carriers on a zero input) + 143 cache + 2 rank-1 leaves
+  (a0*a3, a1*a3: bit6 = bit5 ^ carrier for words 3,4, carriers a0a3/a1a3 are MIXED in the 3-bit split) + 96 leaves.
+- Every leaf operand is y(l) + A(h) (mixed rank 0, all 96 leaves all loaders); product mixed part y1(x)A2 + y2(x)A1.
+  So on the 30 effective outputs (bits 0..5 of each word; bit6 = bit5 + carrier):
+     T (30 x 7 x 151, full blocks) = sum_n s_n (x) (y1_n (x) A2_n + y2_n (x) A1_n),   n = 1..96.
+  T ranks: output 30, low 7, high 151 (all full). Pair vectors s_n(x)y_n: 192 independent in F^210, span V ⊇ C,
+  C = column space of the 210 x 151 high unfolding (dim 151). ann(V) = 18-dim subspace of Psi = ann(C) (dim 59).
+  Fan-outs generic (weight ~15, no word staircase), planes all distinct (92-94 of 96). A's then follow linearly.
+- Leaf problem given the cache: NOT linear. It is the pair-span problem (same as the wired normal rows) but with low
+  dim 7: find N products (s, plane Y in F^7) with C ⊆ span{s(x)Y}. Equivalently a w = 2N-151 dim W in Q = F^210/C
+  (dim 59) containing the images of N products. Cache is forced: high unfolding has full rank 151, so the A's span all
+  152 high dims -> 143 cache products minimal for this split.
+- 128-qubit cap: cache register is a sliding window (77 permanent + 5 recycled qubits; a transient is CX-folded into the
+  permanent qubits, then HMR + quadratic-form CZ/Z fix-up). Window feasibility for GENERIC A's only needs
+  drops(t) <= 143 - 2*future_leaves(t) (maoxin: 27 leaves, then ~2 transients per leaf, last 37 leaves after the cache);
+  so the cap does not constrain the decomposition. Uncompute of any pure-high function is Toffoli-free.
+### Count bound (ESTIMATE)
+- per product 30 (s) + log2(2667 planes) 11.38 + 302 (A1,A2) = 343.4 bits; equations 30*7*151 + 60 (block 152) + 30
+  (defect) = 31,800; + 151 (choice of missing hyperplane); minus log2 N!.  Slack: N=94 ~ +140 bits, N=95 ~ +485,
+  N=96 ~ +820. => best possible ~94-95 leaves, i.e. at most 1-2 Toffolis per restart loader (5-10/pass).
+- Random-W picture: W of dim w holds ~2667*2^(30-2(59-w)) products: w=43 -> 667 (N=97 trivial), w=41 -> 42
+  (N=96 needs a 2.3x-rich W = maoxin), w=39 -> 2.6 (N=95 needs a ~37x-rich W).
+- No free cells: dead cells of batch k affect D_k and D_{k+1}; suffix-dead (all batches k..14) = 0 cells for every
+  restart k, prefix-dead tiny (5 for k1, shared with k0). So any gain is a pure solver gain.
+### Session 5 solver progress (resumable)
+- s5/core.py (GF(2) rref/nullspace, Problem(k): C basis, Psi = ann(C) 59x210, PLANES = 2667 planes of F^7).
+- s5/greedy.py K seed: voting W-growth greedy. State G = functionals vanishing on C+lift(W); per step, for every y
+  the s-kernel of G_y, all (s, plane) near-solutions vote for the one missing direction d; add the d with the most
+  independent new products (st.gain); dw=0 products taken first; random seed products while nothing votes.
+  Runs detached: `nohup python -u greedy.py 1 0 > g1_0.log` (restarts kill foreground runs).
+### NEXT STEP
+1. Read s5/g1_*.log: N reached by the voting greedy (expect ~97-100). If >96, add lookahead / local search on W.
+- 2026-11-25 RULE (coordinator): heavy compute ONLY on private Kaggle kernels (local machine crashed). Local = edits,
+  <1 min 1-core tests, reading results, final official verifier.
+- s5/fastcand.py: vectorized candidate generation (excludes s in span of existing products' s for that y; older
+  version's top-300-by-count was flooded by degenerate candidates). Local partial runs (k1): seed products to m~33,
+  then voting: N=46, cov 54 at m=21 (need cov 151; N=95 <-> finish at m=20, N=96 <-> m=18).
+- s5/kg/build.py NAME K seeds.. -> self-contained Kaggle script (T embedded b64, multiprocessing over seeds, writes
+  log_K_seed.txt / res_K_seed.pkl with product list). Pushed gfw-k1-a (seeds 0-3), gfw-k1-b (4-7).
+  Poll: kaggle kernels status sajid0559/gfw-k1-a ; fetch: kaggle kernels output sajid0559/gfw-k1-a -p s5/kg/out_a
+- RESULT (Kaggle gfw-k1-a/b, MEASURED): voting greedy reproduces maoxin's 96 on k1 for all 8 seeds (cov 151 at m=18,
+  ~150 s each). Trajectory: m=21 N~45, m=20 N=54-61 (cov 69-83), m=19 N=79-84 (cov 118-128), m=18 N=96 done.
+  95 needs N=95 at m=20 (w=39). Poisson heuristic: random W at m=20 holds 2.6 products; greedy's W (60) is a
+  2^-193-rare W, 95 needs 2^-360 rarity (such W exist: ~2^420 of 2^780, i.e. N=95 is above the count bound).
+- Checked idea (estimate): free carriers a0a3/a1a3 give 60 free rank-1 terms U60 (x) a3: lowers needed coverage by
+  1 but raises dim Q by 1 -> same m for N=95. No gain.
+- greedy.py beam(k,seed,B,D,mstop=20,mstart=26): greedy to m=26, then beam over top-D directions, keep B by cov.
+  build.py supports MODE=beam BEAM=B,D env. Pushed gfw-k1-beam1 (B16 D8 seeds 0,1), gfw-k1-beam2 (B6 D6 seeds 2-5):
+  question = max N at m=20 (greedy 54-61; need 95).
+- RESULT (MEASURED, Kaggle): beam B6 D6 (4 seeds): best N at m=20 = 57/58/60/57 -> beam adds ~0-2 over greedy.
+  Greedy on k0, k5, k7, k11 (2 seeds each): N=96 every run (= maoxin's leaf count on every restart loader).
+  So the solver reproduces maoxin exactly but stalls ~35 products short of the 95-leaf W at m=20.
+- RESULT (MEASURED): beam B16 D8 (seeds 0,1): best N at m=20 = 61 / 60. The final greedy W at m=18 (k1 seed 0)
+  holds 157 products in all (Poisson for a random W: 42), so cutting it down to a codim-2 W' that keeps 95 is hopeless
+  (a random W' keeps ~10).
+### Session 5 VERDICT (2026-11-25)
+- Restart loaders are decoded exactly. Our own solver (s5/greedy.py, voting W-growth) reproduces 96 leaves on all 5
+  restart loaders (k0,1,5,7,11), i.e. we now have a working restart-leaf compiler equal to maoxin's.
+- 95 leaves is above the count bound (estimate) but needs a W at m=20 with 95 products; greedy and beam reach 57-61.
+  No local or greedy method closes a 35-product gap. No improvement found; nothing staged in best_restart/
+  (no circuit emitted: the emitter is only worth building once a 95 exists).
+- Levers that were checked and are closed: cache (143 is forced: high rank 151), dead cells (0 suffix-dead), carriers
+  a0a3/a1a3 (no change in the effective m), k0's +2 rank-1 leaves (a 32-output decomposition costs ~+5.6 by count),
+  k0's 4 low ANDs (forced: no carriers on a zero input).
+### NEXT STEP (only if reopened)
+A new idea is needed for the m=20 pair-span instance (an algebraic construction of a rich W, or a MinRank/XL attack
+on Phi (20 x 30 x 7 tensor, rank <= 5 on >= 95 points)). Infrastructure is ready: core.py, fastcand.py, greedy.py,
+kg/build.py (Kaggle: max 5 concurrent CPU sessions).

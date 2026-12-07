@@ -1,0 +1,80 @@
+[{"stream_name":"stdout","time":0.846705403,"data":"$ python -V; uname -a; free -g; nproc; ldd --version | head -1\n"}
+,{"stream_name":"stdout","time":0.851988801,"data":"Python 3.13.18\n"}
+,{"stream_name":"stdout","time":0.854878685,"data":"Linux 80a6f31cb944 6.18.55+ #1 SMP Thu Oct 22 16:37:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n"}
+,{"stream_name":"stdout","time":0.882361534,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":0.882385424,"data":"Mem:              31           0          26           0           4          30\n"}
+,{"stream_name":"stdout","time":0.882388504,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":0.885670049,"data":"4\n"}
+,{"stream_name":"stdout","time":0.890811576,"data":"ldd (Ubuntu GLIBC 2.39-0ubuntu8.9) 2.39\n"}
+,{"stream_name":"stdout","time":1.226124223,"data":"verifier /kaggle/input/competitions/google-verifiable-quantum-circuit-compilation/verifiers/dqi/verify_submission_dqi.py f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65 expected match: True\n"}
+,{"stream_name":"stdout","time":1.332430733,"data":"kickmix.so /kaggle/input/competitions/google-verifiable-quantum-circuit-compilation/kickmix c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e expected match: True\n"}
+,{"stream_name":"stdout","time":1.668583521,"data":"  try /usr/bin/python3 -\u003e 3.13.18 2.1.3 /kaggle/input/competitions/google-verifiable-quantum-circuit-compilation/kickmix/kickmix.so\n"}
+,{"stream_name":"stdout","time":1.668618921,"data":"USING A: notebook python + competition kickmix.so /usr/bin/python3\n"}
+,{"stream_name":"stdout","time":3.3039927159999998,"data":"dqi_e368_r0134.kmb f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4 expected match: True\n"}
+,{"stream_name":"stdout","time":112.303586325,"data":"dqi_e368_r0134.kmb salt '' workers 4: rc 0, 109 s\n"}
+,{"stream_name":"stdout","time":112.303830695,"data":"{\n"}
+,{"stream_name":"stdout","time":112.303839955,"data":" \"status\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":112.303845245,"data":" \"score\": 305036624135.9854,\n"}
+,{"stream_name":"stdout","time":112.303849745,"data":" \"value_errors\": 0,\n"}
+,{"stream_name":"stdout","time":112.303853765,"data":" \"phase_errors\": 0,\n"}
+,{"stream_name":"stdout","time":112.303857625,"data":" \"repetition_factor\": 1.1912604648115832,\n"}
+,{"stream_name":"stdout","time":112.303861705,"data":" \"toffoli_count\": 316126.0160839844,\n"}
+,{"stream_name":"stdout","time":112.303865775,"data":" \"max_toffoli_count\": 318971,\n"}
+,{"stream_name":"stdout","time":112.303869735,"data":" \"num_qubits\": 900,\n"}
+,{"stream_name":"stdout","time":112.303873745,"data":" \"circuit_sha256\": \"f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4\",\n"}
+,{"stream_name":"stdout","time":112.303877865,"data":" \"reaction_depth\": 40915,\n"}
+,{"stream_name":"stdout","time":112.303881805,"data":" \"error\": null\n"}
+,{"stream_name":"stdout","time":112.303885745,"data":"}\n"}
+,{"stream_name":"stdout","time":221.866666899,"data":"dqi_e368_r0134.kmb salt 'alt-salt-1' workers 4: rc 0, 110 s\n"}
+,{"stream_name":"stdout","time":221.86681237,"data":"{\n"}
+,{"stream_name":"stdout","time":221.866822139,"data":" \"status\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":221.86682749,"data":" \"score\": 307632190716.525,\n"}
+,{"stream_name":"stdout","time":221.86683253,"data":" \"value_errors\": 2,\n"}
+,{"stream_name":"stdout","time":221.866837379,"data":" \"phase_errors\": 0,\n"}
+,{"stream_name":"stdout","time":221.866841679,"data":" \"repetition_factor\": 1.2013880602795501,\n"}
+,{"stream_name":"stdout","time":221.866856549,"data":" \"toffoli_count\": 316128.35236328124,\n"}
+,{"stream_name":"stdout","time":221.866860049,"data":" \"max_toffoli_count\": 318971,\n"}
+,{"stream_name":"stdout","time":221.866863299,"data":" \"num_qubits\": 900,\n"}
+,{"stream_name":"stdout","time":221.866866509,"data":" \"circuit_sha256\": \"f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4\",\n"}
+,{"stream_name":"stdout","time":221.866869949,"data":" \"reaction_depth\": 40915,\n"}
+,{"stream_name":"stdout","time":221.866873279,"data":" \"error\": null\n"}
+,{"stream_name":"stdout","time":221.866876539,"data":"}\n"}
+,{"stream_name":"stdout","time":221.86709558,"data":"{\n"}
+,{"stream_name":"stdout","time":221.86710982,"data":" \"kickmix_path\": \"A: notebook python + competition kickmix.so\",\n"}
+,{"stream_name":"stdout","time":221.867113709,"data":" \"verifier_sha256\": \"f14274bc0943fb9769ddb01131be6063191a15009fe1caf1d4bdd9fd25194e65\",\n"}
+,{"stream_name":"stdout","time":221.867116649,"data":" \"results\": {\n"}
+,{"stream_name":"stdout","time":221.86711974,"data":"  \"dqi_e368_r0134.kmb:salt0\": {\n"}
+,{"stream_name":"stdout","time":221.86712328,"data":"   \"status\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":221.86712634,"data":"   \"score\": 305036624135.9854,\n"}
+,{"stream_name":"stdout","time":221.867129309,"data":"   \"value_errors\": 0,\n"}
+,{"stream_name":"stdout","time":221.867132789,"data":"   \"phase_errors\": 0,\n"}
+,{"stream_name":"stdout","time":221.86713578,"data":"   \"repetition_factor\": 1.1912604648115832,\n"}
+,{"stream_name":"stdout","time":221.867138709,"data":"   \"toffoli_count\": 316126.0160839844,\n"}
+,{"stream_name":"stdout","time":221.867141449,"data":"   \"max_toffoli_count\": 318971,\n"}
+,{"stream_name":"stdout","time":221.86714418,"data":"   \"num_qubits\": 900,\n"}
+,{"stream_name":"stdout","time":221.86714698,"data":"   \"circuit_sha256\": \"f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4\",\n"}
+,{"stream_name":"stdout","time":221.867150109,"data":"   \"reaction_depth\": 40915,\n"}
+,{"stream_name":"stdout","time":221.86715302,"data":"   \"error\": null\n"}
+,{"stream_name":"stdout","time":221.867155769,"data":"  },\n"}
+,{"stream_name":"stdout","time":221.867158329,"data":"  \"dqi_e368_r0134.kmb:alt-salt-1\": {\n"}
+,{"stream_name":"stdout","time":221.867161709,"data":"   \"status\": \"PASS\",\n"}
+,{"stream_name":"stdout","time":221.867187449,"data":"   \"score\": 307632190716.525,\n"}
+,{"stream_name":"stdout","time":221.867190309,"data":"   \"value_errors\": 2,\n"}
+,{"stream_name":"stdout","time":221.867192989,"data":"   \"phase_errors\": 0,\n"}
+,{"stream_name":"stdout","time":221.86719576,"data":"   \"repetition_factor\": 1.2013880602795501,\n"}
+,{"stream_name":"stdout","time":221.867199049,"data":"   \"toffoli_count\": 316128.35236328124,\n"}
+,{"stream_name":"stdout","time":221.867201789,"data":"   \"max_toffoli_count\": 318971,\n"}
+,{"stream_name":"stdout","time":221.86720456,"data":"   \"num_qubits\": 900,\n"}
+,{"stream_name":"stdout","time":221.867207269,"data":"   \"circuit_sha256\": \"f8b5352ec9b8eee7cb8558b54bb62fcd5eaaa1f8bd7b28e4f8e0ef459ef471f4\",\n"}
+,{"stream_name":"stdout","time":221.867210249,"data":"   \"reaction_depth\": 40915,\n"}
+,{"stream_name":"stdout","time":221.867212989,"data":"   \"error\": null\n"}
+,{"stream_name":"stdout","time":221.867215629,"data":"  }\n"}
+,{"stream_name":"stdout","time":221.867218089,"data":" }\n"}
+,{"stream_name":"stdout","time":221.86722066,"data":"}\n"}
+,{"stream_name":"stderr","time":224.216012363,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":224.216066963,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":224.516717627,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":224.516750557,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":226.274412164,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":227.349603794,"data":"[NbConvertApp] Writing 302848 bytes to __results__.html\n"}
+]
