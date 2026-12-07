@@ -1,0 +1,35 @@
+pair window 6081 CCX q4 q29 q33 -> 6302 CCX q29 q4 q33
+pair window 6081 CCX q4 q29 q33 -> 6448 CCX q30 q4 q33
+pair window 6302 CCX q29 q4 q33 -> 6448 CCX q30 q4 q33
+pair window 6820 CCX q38 q20 q37 -> 6831 CCX q21 q32 q37
+pair window 6847 CCX q32 q20 q36 -> 6858 CCX q37 q32 q36
+pair window 6989 CCX q18 q37 q38 -> 7002 CCX q20 q37 q38
+pair window 9356 CCX q23 q19 q21 -> 9357 CCX q35 q4 q21
+pair window 9383 CCX q23 q19 q21 -> 9386 CCX q34 q0 q21
+pair window 9893 CCX q29 q37 q18 -> 9905 CCX q17 q32 q18
+pair window 9893 CCX q29 q37 q18 -> 9920 CCX q17 q29 q18
+pair window 9905 CCX q17 q32 q18 -> 9920 CCX q17 q29 q18
+pair window 9994 CCX q18 q37 q19 -> 10007 CCX q18 q31 q19
+pair window 13594 CCX q20 q19 q38 -> 13604 CCX q20 q19 q38
+pair window 13594 CCX q20 q19 q38 -> 13621 CCX q21 q19 q38
+pair window 13604 CCX q20 q19 q38 -> 13621 CCX q21 q19 q38
+pair window 13821 CCX q32 q29 q31 if b462 -> 14044 CCX q32 q29 q31 if b461
+pair window 14292 CCX q17 q19 q37 -> 14308 CCX q17 q18 q37
+pair window 14473 CCX q32 q31 q38 if b414 -> 14556 CCX q32 q31 q38 if b415
+pair window 14473 CCX q32 q31 q38 if b414 -> 14701 CCX q32 q31 q38 if b434
+pair window 14473 CCX q32 q31 q38 if b414 -> 14799 CCX q32 q31 q38 if b435
+pair window 14556 CCX q32 q31 q38 if b415 -> 14701 CCX q32 q31 q38 if b434
+pair window 14556 CCX q32 q31 q38 if b415 -> 14799 CCX q32 q31 q38 if b435
+pair window 14701 CCX q32 q31 q38 if b434 -> 14799 CCX q32 q31 q38 if b435
+pair window 15128 CCX q21 q31 q38 if b362 -> 15212 CCX q21 q31 q38 if b363
+pair window 15128 CCX q21 q31 q38 if b362 -> 15358 CCX q21 q31 q38 if b382
+pair window 15128 CCX q21 q31 q38 if b362 -> 15457 CCX q21 q31 q38 if b383
+pair window 15212 CCX q21 q31 q38 if b363 -> 15358 CCX q21 q31 q38 if b382
+pair window 15212 CCX q21 q31 q38 if b363 -> 15457 CCX q21 q31 q38 if b383
+pair window 15358 CCX q21 q31 q38 if b382 -> 15457 CCX q21 q31 q38 if b383
+ccx-ccx same target window 29
+next read: CCX/ctl 94
+next read: CX/ctl 1113
+next read: CZ 15
+next read: Z 98
+next read: Z_POW 11

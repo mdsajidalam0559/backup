@@ -1,0 +1,300 @@
+w15 a 18289 b 25048 peaks  2082  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w14 a 18296 b 24540 peaks  1934  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w25 a 18366 b 24541 peaks  1934  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w18 a 21060 b 27186 peaks  1753  t1: S20 deg? nmon?         t2: S17 deg? nmon?
+w9  a 18385 b 23226 peaks  1619  t1: S19 deg? nmon?         t2: none
+w19 a 18185 b 23224 peaks  1617  t1: S18 deg? nmon?         t2: none
+w10 a 18384 b 22944 peaks  1505  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w28 a 18373 b 22948 peaks  1505  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w33 a 22137 b 27201 peaks  1377  t1: S21 deg? nmon?         t2: S20 deg? nmon?
+w23 a 18382 b 22145 peaks  1275  t1: S19 deg? nmon?         t2: none
+w31 a 22692 b 27228 peaks  1215  t1: S20 deg? nmon?         t2: S20 deg? nmon?
+w6  a 23216 b 27241 peaks  1035  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w3  a 23475 b 27264 peaks   992  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w5  a 18376 b 21265 peaks   944  t1: none                   t2: none
+w22 a 18325 b 21064 peaks   895  t1: S19 deg? nmon?         t2: none
+w30 a  6828 b 11504 peaks   809  t1: none                   t2: none
+w31 a  6827 b 11504 peaks   809  t1: none                   t2: none
+w29 a  6829 b 11505 peaks   809  t1: S16 deg? nmon?         t2: S15 deg? nmon?
+w22 a 24280 b 27297 peaks   759  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w7  a 18378 b 20751 peaks   754  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w24 a 18243 b 20752 peaks   754  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w13 a 40793 b 46618 peaks   745  t1: S15 deg? nmon?         t2: none
+w17 a 14073 b 16649 peaks   741  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w27 a 14200 b 16569 peaks   738  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w2  a 14241 b 16573 peaks   738  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w3  a 14203 b 16578 peaks   738  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w36 a 18389 b 20551 peaks   711  t1: S19 deg? nmon?         t2: none
+w4  a 24536 b 27326 peaks   711  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w36 a 45824 b 49468 peaks   647  t1: S17 deg? nmon?         t2: S16 deg? nmon?
+w18 a 41965 b 45250 peaks   584  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w7  a 41952 b 45363 peaks   584  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w31 a 41844 b 45617 peaks   584  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w26 a 41967 b 45628 peaks   584  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w3  a  8240 b 10185 peaks   538  t1: S8 deg7 nmon125        t2: S18 deg? nmon?
+w21 a 18389 b 19987 peaks   516  t1: S16 deg? nmon?         t2: none
+w35 a 18368 b 19986 peaks   515  t1: none                   t2: none
+w14 a  8352 b 10193 peaks   510  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w25 a  8464 b 10180 peaks   482  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w28 a 25316 b 27362 peaks   472  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w25 a 31449 b 34061 peaks   466  t1: S19 deg? nmon?         t2: none
+w20 a 31452 b 34024 peaks   461  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w8  a 31451 b 34043 peaks   461  t1: S18 deg? nmon?         t2: S20 deg? nmon?
+w4  a 31450 b 34056 peaks   461  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w12 a  7300 b  9255 peaks   454  t1: none                   t2: none
+w19 a  8576 b 10181 peaks   454  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w34 a  8128 b  9998 peaks   453  t1: S17 deg? nmon?         t2: S9 deg8 nmon167
+w26 a 56197 b 56762 peaks   451  t1: S14 deg14 nmon5848     t2: none
+w24 a 31441 b 33907 peaks   443  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w31 a 31440 b 33933 peaks   443  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w17 a 31420 b 33969 peaks   443  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w23 a  7439 b  9140 peaks   426  t1: none                   t2: none
+w7  a  8688 b 10183 peaks   426  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w20 a 14243 b 15419 peaks   403  t1: S19 deg? nmon?         t2: none
+w17 a  7438 b  9028 peaks   398  t1: none                   t2: none
+w16 a  8800 b 10186 peaks   398  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w7  a 56317 b 56727 peaks   382  t1: none                   t2: none
+w3  a 56268 b 56687 peaks   376  t1: S14 deg14 nmon8156     t2: S20 deg? nmon?
+w8  a  7433 b  8916 peaks   370  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w35 a  8912 b 10192 peaks   370  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w18 a  8017 b  9470 peaks   364  t1: none                   t2: none
+w35 a 56302 b 56689 peaks   358  t1: none                   t2: none
+w11 a 56317 b 56703 peaks   358  t1: none                   t2: none
+w13 a 56357 b 56740 peaks   358  t1: none                   t2: none
+w1  a  7434 b  8804 peaks   342  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w28 a  9024 b 10191 peaks   342  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w9  a 56234 b 56642 peaks   336  t1: S8 deg2 nmon7          t2: none
+w20 a 15419 b 16648 peaks   334  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w9  a 35489 b 36777 peaks   327  t1: S19 deg? nmon?         t2: none
+w12 a 35474 b 36775 peaks   325  t1: S20 deg? nmon?         t2: none
+w10 a 42366 b 43738 peaks   325  t1: S20 deg? nmon?         t2: none
+w18 a 15429 b 16636 peaks   324  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w35 a 42358 b 43725 peaks   320  t1: none                   t2: none
+w27 a 56256 b 56625 peaks   320  t1: S9 deg9 nmon41         t2: none
+w11 a  7435 b  8692 peaks   314  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w21 a  9136 b 10242 peaks   314  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w28 a 15483 b 16509 peaks   312  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w32 a 56357 b 56690 peaks   308  t1: none                   t2: none
+w24 a 20752 b 21558 peaks   307  t1: S19 deg? nmon?         t2: none
+w15 a 56257 b 56608 peaks   304  t1: none                   t2: none
+w22 a 56378 b 56706 peaks   304  t1: none                   t2: none
+w1  a 56378 b 56705 peaks   303  t1: none                   t2: none
+w33 a 31774 b 33718 peaks   301  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w14 a 31775 b 33723 peaks   301  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w32 a 31776 b 33728 peaks   301  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w8  a 42566 b 43908 peaks   295  t1: S20 deg? nmon?         t2: none
+w18 a 56236 b 56595 peaks   292  t1: none                   t2: none
+w31 a 56235 b 56595 peaks   292  t1: none                   t2: none
+w1  a 13318 b 14033 peaks   288  t1: S19 deg? nmon?         t2: none
+w13 a  7436 b  8580 peaks   286  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w5  a  9251 b 10175 peaks   286  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w2  a 17656 b 19255 peaks   282  t1: S17 deg? nmon?         t2: S15 deg? nmon?
+w31 a 37926 b 38798 peaks   279  t1: S20 deg? nmon?         t2: none
+w8  a 15486 b 16020 peaks   278  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w25 a 12737 b 13067 peaks   276  t1: S18 deg? nmon?         t2: S17 deg? nmon?
+w19 a 12739 b 13068 peaks   276  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w34 a 12741 b 13069 peaks   276  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w7  a 12743 b 13070 peaks   276  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w3  a 12745 b 13071 peaks   276  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w22 a 12747 b 13072 peaks   276  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w9  a 12747 b 13073 peaks   276  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w4  a 12682 b 13075 peaks   276  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w16 a 12686 b 13088 peaks   276  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w29 a 12689 b 13103 peaks   276  t1: S16 deg? nmon?         t2: S15 deg? nmon?
+w36 a 12687 b 13304 peaks   276  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w2  a 12770 b 13066 peaks   265  t1: S19 deg? nmon?         t2: S17 deg? nmon?
+w18 a 14061 b 14974 peaks   261  t1: S19 deg? nmon?         t2: none
+w10 a  7437 b  8468 peaks   258  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w33 a  9364 b 10174 peaks   258  t1: none                   t2: none
+w33 a 35524 b 36595 peaks   251  t1: S21 deg? nmon?         t2: S6 deg2 nmon8
+w11 a 42307 b 43082 peaks   251  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w35 a 43725 b 45362 peaks   243  t1: none                   t2: none
+w3  a 43769 b 46046 peaks   243  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w6  a 56225 b 56543 peaks   243  t1: none                   t2: none
+w23 a 56238 b 56543 peaks   243  t1: S20 deg? nmon?         t2: none
+w4  a 56470 b 56729 peaks   241  t1: none                   t2: none
+w28 a 22961 b 23735 peaks   238  t1: S18 deg? nmon?         t2: none
+w7  a 35395 b 36397 peaks   236  t1: S18 deg? nmon?         t2: none
+w18 a 31785 b 32857 peaks   235  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w2  a 56479 b 56730 peaks   234  t1: S21 deg? nmon?         t2: none
+w16 a 56259 b 56532 peaks   233  t1: S20 deg? nmon?         t2: none
+w19 a 56258 b 56532 peaks   233  t1: S19 deg? nmon?         t2: none
+w30 a 12559 b 13012 peaks   232  t1: none                   t2: none
+w26 a  7432 b  8356 peaks   230  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w24 a  9467 b 10316 peaks   230  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w10 a 43738 b 45375 peaks   230  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w11 a 15350 b 15724 peaks   227  t1: none                   t2: none
+w22 a 22613 b 23205 peaks   227  t1: S19 deg? nmon?         t2: none
+w25 a 24542 b 25304 peaks   226  t1: S19 deg? nmon?         t2: none
+w24 a 56504 b 56745 peaks   226  t1: none                   t2: none
+w13 a 28469 b 29286 peaks   223  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w21 a 28468 b 29287 peaks   223  t1: S16 deg? nmon?         t2: S16 deg? nmon?
+w4  a 28467 b 29288 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w22 a 28466 b 29289 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w28 a 28465 b 29290 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w20 a 28464 b 29291 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w19 a 28463 b 29292 peaks   223  t1: S17 deg? nmon?         t2: S18 deg? nmon?
+w3  a 28462 b 29293 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w17 a 28461 b 29294 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w33 a 28460 b 29295 peaks   223  t1: S20 deg? nmon?         t2: S20 deg? nmon?
+w31 a 28458 b 29297 peaks   223  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w8  a 28457 b 29298 peaks   223  t1: S12 deg11 nmon2172     t2: S18 deg? nmon?
+w6  a 28451 b 29305 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w18 a 28449 b 29307 peaks   223  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w25 a 28446 b 29310 peaks   223  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w15 a 28444 b 29312 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w0  a 28433 b 29323 peaks   223  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w14 a 28422 b 29334 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w32 a 28421 b 29335 peaks   223  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w1  a 28511 b 29385 peaks   223  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w9  a 28291 b 29465 peaks   223  t1: S17 deg? nmon?         t2: S18 deg? nmon?
+w12 a 28217 b 29540 peaks   223  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w35 a 28106 b 29667 peaks   223  t1: none                   t2: none
+w0  a 56470 b 56709 peaks   221  t1: none                   t2: none
+w7  a 31442 b 32314 peaks   220  t1: none                   t2: none
+w3  a 42175 b 42557 peaks   218  t1: S19 deg? nmon?         t2: none
+w8  a 35485 b 36261 peaks   216  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w11 a 35507 b 36261 peaks   216  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w20 a 35501 b 36265 peaks   216  t1: S2 deg2 nmon1          t2: S2 deg2 nmon1
+w28 a 56457 b 56691 peaks   215  t1: none                   t2: none
+w24 a 12725 b 12984 peaks   212  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w23 a 16989 b 17604 peaks   212  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w0  a 16914 b 17611 peaks   212  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w30 a 16987 b 17615 peaks   212  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w8  a 16920 b 17617 peaks   212  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w10 a 16997 b 17638 peaks   212  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w17 a 16829 b 17641 peaks   212  t1: S20 deg? nmon?         t2: S20 deg? nmon?
+w31 a 16924 b 17643 peaks   212  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w3  a 16939 b 17645 peaks   212  t1: S19 deg? nmon?         t2: S16 deg? nmon?
+w11 a 16940 b 17646 peaks   212  t1: none                   t2: none
+w2  a 16934 b 17656 peaks   212  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w11 a 43395 b 43918 peaks   212  t1: S19 deg? nmon?         t2: none
+w25 a 56479 b 56708 peaks   212  t1: none                   t2: none
+w0  a 12760 b 12992 peaks   211  t1: S9 deg8 nmon128        t2: S8 deg8 nmon58
+w0  a 32245 b 33573 peaks   211  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w17 a 43761 b 45364 peaks   207  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w24 a 56227 b 56504 peaks   207  t1: none                   t2: none
+w21 a 43762 b 45367 peaks   206  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w21 a 12766 b 12982 peaks   205  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w14 a 12768 b 12978 peaks   203  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w19 a 43765 b 45276 peaks   203  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w32 a  7287 b  8244 peaks   202  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w12 a 12673 b 12962 peaks   202  t1: S19 deg? nmon?         t2: none
+w0  a 35936 b 37102 peaks   202  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w20 a 12772 b 12976 peaks   199  t1: S19 deg? nmon?         t2: S9 deg8 nmon248
+w7  a 16999 b 17433 peaks   199  t1: S19 deg? nmon?         t2: none
+w35 a 20009 b 20586 peaks   197  t1: none                   t2: none
+w28 a 32028 b 32850 peaks   197  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w6  a 32029 b 32851 peaks   197  t1: S18 deg? nmon?         t2: S18 deg? nmon?
+w35 a 32035 b 32854 peaks   197  t1: none                   t2: none
+w13 a 32036 b 32856 peaks   197  t1: S16 deg? nmon?         t2: S15 deg? nmon?
+w31 a 12775 b 12973 peaks   196  t1: none                   t2: none
+w15 a 12775 b 12973 peaks   196  t1: S13 deg13 nmon1664     t2: S13 deg12 nmon1328
+w21 a 20010 b 20587 peaks   196  t1: S16 deg? nmon?         t2: S16 deg? nmon?
+w27 a 43774 b 45376 peaks   194  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w34 a 56261 b 56490 peaks   194  t1: none                   t2: none
+w10 a 56260 b 56490 peaks   194  t1: none                   t2: none
+w1  a 15406 b 15724 peaks   192  t1: S20 deg? nmon?         t2: S20 deg? nmon?
+w28 a 16916 b 17426 peaks   192  t1: S19 deg? nmon?         t2: none
+w13 a 35210 b 36137 peaks   192  t1: S15 deg? nmon?         t2: none
+w27 a 42367 b 42560 peaks   192  t1: S20 deg? nmon?         t2: none
+w35 a 35394 b 36136 peaks   191  t1: none                   t2: none
+w21 a 42361 b 42551 peaks   189  t1: S20 deg? nmon?         t2: none
+w19 a 42363 b 42552 peaks   188  t1: S20 deg? nmon?         t2: none
+w17 a 42360 b 42548 peaks   187  t1: S20 deg? nmon?         t2: none
+w20 a 43763 b 43951 peaks   187  t1: S20 deg? nmon?         t2: none
+w3  a 17645 b 18949 peaks   185  t1: S18 deg? nmon?         t2: S16 deg? nmon?
+w16 a 18516 b 18951 peaks   185  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w27 a 18372 b 18955 peaks   185  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w32 a 18268 b 18956 peaks   185  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w31 a 21888 b 22277 peaks   184  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w17 a 21837 b 22285 peaks   184  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w22 a 21092 b 21622 peaks   183  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w1  a 20814 b 21190 peaks   181  t1: S20 deg? nmon?         t2: S20 deg? nmon?
+w31 a 20762 b 21194 peaks   181  t1: S20 deg? nmon?         t2: S21 deg? nmon?
+w31 a 19769 b 20126 peaks   180  t1: S20 deg? nmon?         t2: none
+w25 a 43732 b 43911 peaks   178  t1: S18 deg? nmon?         t2: none
+w36 a 43777 b 43956 peaks   178  t1: S21 deg? nmon?         t2: none
+w10 a 56519 b 56711 peaks   178  t1: none                   t2: none
+w34 a 56519 b 56710 peaks   177  t1: none                   t2: none
+w24 a  7291 b  8132 peaks   174  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w3  a 19718 b 20096 peaks   172  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w11 a 19721 b 20103 peaks   172  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w16 a 14762 b 15131 peaks   171  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w11 a 14768 b 15218 peaks   171  t1: none                   t2: none
+w6  a 20345 b 20694 peaks   171  t1: S20 deg? nmon?         t2: none
+w1  a 21338 b 21717 peaks   171  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w33 a 21335 b 21717 peaks   171  t1: S21 deg? nmon?         t2: S20 deg? nmon?
+w6  a 21279 b 21725 peaks   171  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w21 a 21598 b 22143 peaks   171  t1: S16 deg? nmon?         t2: none
+w3  a 35508 b 36015 peaks   171  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w5  a 35468 b 36016 peaks   171  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w4  a 35500 b 36019 peaks   171  t1: S3 deg2 nmon3          t2: S2 deg2 nmon1
+w26 a  9688 b 10173 peaks   169  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w2  a  9712 b 10176 peaks   169  t1: S17 deg? nmon?         t2: S19 deg? nmon?
+w2  a 11481 b 12473 peaks   169  t1: S19 deg? nmon?         t2: S16 deg? nmon?
+w31 a 11507 b 12516 peaks   169  t1: S19 deg? nmon?         t2: none
+w30 a 11507 b 12559 peaks   169  t1: none                   t2: none
+w29 a 11505 b 12689 peaks   169  t1: S16 deg? nmon?         t2: S16 deg? nmon?
+w31 a 14864 b 15097 peaks   169  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w9  a 11712 b 12499 peaks   168  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w13 a 31040 b 32036 peaks   168  t1: S16 deg? nmon?         t2: S16 deg? nmon?
+w5  a 42342 b 42511 peaks   168  t1: S18 deg? nmon?         t2: none
+w18 a 20298 b 20669 peaks   167  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w16 a 20299 b 20672 peaks   167  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w1  a 20238 b 20674 peaks   167  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w11 a 56778 b 56945 peaks   166  t1: none                   t2: none
+w8  a 20004 b 20538 peaks   164  t1: S18 deg? nmon?         t2: none
+w23 a 56559 b 56734 peaks   164  t1: S21 deg? nmon?         t2: none
+w23 a 12687 b 12921 peaks   161  t1: none                   t2: none
+w8  a 12659 b 12920 peaks   160  t1: S20 deg? nmon?         t2: none
+w17 a 12656 b 12920 peaks   160  t1: none                   t2: none
+w36 a 20573 b 21063 peaks   160  t1: S20 deg? nmon?         t2: none
+w7  a 45363 b 46616 peaks   159  t1: S19 deg? nmon?         t2: none
+w17 a 20886 b 21212 peaks   158  t1: S19 deg? nmon?         t2: none
+w24 a 15460 b 15728 peaks   157  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w5  a 15484 b 15734 peaks   157  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w31 a 15441 b 15741 peaks   157  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w34 a 15488 b 15804 peaks   157  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w6  a 56580 b 56747 peaks   157  t1: none                   t2: none
+w21 a 21012 b 21489 peaks   156  t1: S16 deg? nmon?         t2: none
+w20 a 13008 b 13641 peaks   155  t1: S18 deg? nmon?         t2: none
+w22 a 16824 b 17389 peaks   155  t1: S19 deg? nmon?         t2: none
+w8  a 21602 b 22131 peaks   155  t1: S20 deg? nmon?         t2: none
+w11 a 31223 b 31932 peaks   155  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w1  a 31435 b 31933 peaks   155  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w22 a 31434 b 31969 peaks   155  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w2  a 31412 b 31973 peaks   155  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w9  a 31262 b 31975 peaks   155  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w12 a 31425 b 31977 peaks   155  t1: S18 deg? nmon?         t2: S17 deg? nmon?
+w3  a 31432 b 31993 peaks   155  t1: S17 deg? nmon?         t2: S17 deg? nmon?
+w1  a 16735 b 17388 peaks   154  t1: S19 deg? nmon?         t2: none
+w8  a 22706 b 23205 peaks   154  t1: S19 deg? nmon?         t2: none
+w36 a 11835 b 12198 peaks   153  t1: S19 deg? nmon?         t2: none
+w10 a 14882 b 15102 peaks   153  t1: S15 deg? nmon?         t2: S14 deg13 nmon8254
+w34 a 21962 b 22301 peaks   153  t1: S19 deg? nmon?         t2: none
+w10 a 33825 b 35414 peaks   153  t1: none                   t2: none
+w34 a 33820 b 35414 peaks   153  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w30 a 33822 b 35428 peaks   153  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w11 a 33841 b 35457 peaks   153  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w31 a 15745 b 16054 peaks   152  t1: S19 deg? nmon?         t2: none
+w26 a 20889 b 21208 peaks   151  t1: S19 deg? nmon?         t2: none
+w31 a 56838 b 56990 peaks   151  t1: none                   t2: none
+w19 a 23236 b 23786 peaks   150  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w4  a  9794 b 10195 peaks   149  t1: S11 deg11 nmon911      t2: S18 deg? nmon?
+w10 a  9772 b 10238 peaks   149  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w35 a 13780 b 14167 peaks   149  t1: S20 deg? nmon?         t2: S19 deg? nmon?
+w6  a 20898 b 21202 peaks   149  t1: S19 deg? nmon?         t2: S20 deg? nmon?
+w3  a 20897 b 21203 peaks   149  t1: S18 deg? nmon?         t2: S16 deg? nmon?
+w33 a 12887 b 13062 peaks   148  t1: none                   t2: none
+w8  a 20568 b 21046 peaks   148  t1: S20 deg? nmon?         t2: none
+w30 a 21967 b 22301 peaks   148  t1: S18 deg? nmon?         t2: none
+w6  a 22445 b 22827 peaks   148  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w5  a 22401 b 22834 peaks   148  t1: S19 deg? nmon?         t2: S19 deg? nmon?
+w9  a 23238 b 23788 peaks   148  t1: S19 deg? nmon?         t2: S15 deg? nmon?
+w31 a 35511 b 35931 peaks   148  t1: S21 deg? nmon?         t2: none
+w2  a 56242 b 56440 peaks   148  t1: S20 deg? nmon?         t2: none
+w5  a 21409 b 21743 peaks   147  t1: S19 deg? nmon?         t2: none
+w5  a 21975 b 22293 peaks   147  t1: S18 deg? nmon?         t2: S19 deg? nmon?
+w33 a  7299 b  8020 peaks   146  t1: S19 deg? nmon?         t2: S18 deg? nmon?
+w18 a 12772 b 12919 peaks   146  t1: S21 deg? nmon?         t2: none

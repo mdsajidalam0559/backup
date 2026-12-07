@@ -1,0 +1,44 @@
+sampled pair hits: 717 gates with a hit: 618 seconds 8.3
+exact recomputed pairs: 618
+2 ('final_layout', 45)
+616 ('final_layout', 46)
+5693 ['CCX', 'q10', 'q11', 'q13'] <- 5591 ['CCX', 'q10', 'q11', 'q13'] dist 102 maxlive 45 final_layout [] 0
+9851 ['CCX', 'q6', 'q10', 'q38'] <- 9146 ['CCX', 'q11', 'q6', 'q8'] dist 705 maxlive 45 final_layout [] 0
+16725 ['CCX', 'q32', 'q20', 'q43'] <- 16719 ['CCX', 'q32', 'q20', 'q43'] dist 6 maxlive 46 final_layout [] 0
+17033 ['CCX', 'q9', 'q20', 'q43'] <- 17027 ['CCX', 'q9', 'q20', 'q43'] dist 6 maxlive 46 final_layout [] 0
+16728 ['CCX', 'q28', 'q30', 'q20'] <- 16713 ['CCX', 'q28', 'q30', 'q20'] dist 15 maxlive 46 final_layout [] 0
+17036 ['CCX', 'q32', 'q19', 'q20'] <- 17021 ['CCX', 'q32', 'q19', 'q20'] dist 15 maxlive 46 final_layout [] 0
+17039 ['CCX', 'q28', 'q18', 'q19'] <- 17015 ['CCX', 'q28', 'q18', 'q19'] dist 24 maxlive 46 final_layout [] 0
+17042 ['CCX', 'q35', 'q17', 'q18'] <- 17009 ['CCX', 'q35', 'q17', 'q18'] dist 33 maxlive 46 final_layout [] 0
+17045 ['CCX', 'q33', 'q16', 'q17'] <- 17003 ['CCX', 'q33', 'q16', 'q17'] dist 42 maxlive 46 final_layout [] 0
+17048 ['CCX', 'q31', 'q42', 'q16'] <- 16997 ['CCX', 'q31', 'q42', 'q16'] dist 51 maxlive 46 final_layout [] 0
+21639 ['CCX', 'q35', 'q42', 'q43'] <- 21377 ['CCX', 'q35', 'q42', 'q43'] dist 262 maxlive 46 final_layout [] 0
+5585 ['CCX', 'q16', 'q20', 'q18'] <- 5260 ['CCX', 'q16', 'q20', 'q18'] dist 325 maxlive 46 final_layout [] 0
+10628 ['CSWAP', 'q23', 'q40', 'q9'] <- 9921 ['CSWAP', 'q23', 'q40', 'q9'] dist 707 maxlive 46 final_layout [] 0
+10629 ['CSWAP', 'q23', 'q39', 'q34'] <- 9922 ['CSWAP', 'q23', 'q39', 'q34'] dist 707 maxlive 46 final_layout [] 0
+10630 ['CSWAP', 'q23', 'q21', 'q36'] <- 9923 ['CSWAP', 'q23', 'q21', 'q36'] dist 707 maxlive 46 final_layout [] 0
+10631 ['CSWAP', 'q23', 'q45', 'q30'] <- 9924 ['CSWAP', 'q23', 'q45', 'q30'] dist 707 maxlive 46 final_layout [] 0
+10632 ['CSWAP', 'q23', 'q0', 'q32'] <- 9925 ['CSWAP', 'q23', 'q0', 'q32'] dist 707 maxlive 46 final_layout [] 0
+10633 ['CSWAP', 'q23', 'q1', 'q28'] <- 9926 ['CSWAP', 'q23', 'q1', 'q28'] dist 707 maxlive 46 final_layout [] 0
+10634 ['CSWAP', 'q23', 'q4', 'q31'] <- 9927 ['CSWAP', 'q23', 'q4', 'q31'] dist 707 maxlive 46 final_layout [] 0
+10635 ['CSWAP', 'q23', 'q5', 'q29'] <- 9928 ['CSWAP', 'q23', 'q5', 'q29'] dist 707 maxlive 46 final_layout [] 0
+10639 ['CSWAP', 'q25', 'q40', 'q2'] <- 9906 ['CSWAP', 'q25', 'q40', 'q2'] dist 733 maxlive 46 final_layout [] 0
+10640 ['CSWAP', 'q25', 'q39', 'q1'] <- 9907 ['CSWAP', 'q25', 'q39', 'q1'] dist 733 maxlive 46 final_layout [] 0
+10641 ['CSWAP', 'q25', 'q21', 'q0'] <- 9908 ['CSWAP', 'q25', 'q21', 'q0'] dist 733 maxlive 46 final_layout [] 0
+10642 ['CSWAP', 'q25', 'q3', 'q8'] <- 9909 ['CSWAP', 'q25', 'q3', 'q8'] dist 733 maxlive 46 final_layout [] 0
+10643 ['CSWAP', 'q25', 'q4', 'q9'] <- 9910 ['CSWAP', 'q25', 'q4', 'q9'] dist 733 maxlive 46 final_layout [] 0
+10644 ['CSWAP', 'q25', 'q5', 'q34'] <- 9911 ['CSWAP', 'q25', 'q5', 'q34'] dist 733 maxlive 46 final_layout [] 0
+10645 ['CSWAP', 'q25', 'q6', 'q36'] <- 9912 ['CSWAP', 'q25', 'q6', 'q36'] dist 733 maxlive 46 final_layout [] 0
+10646 ['CSWAP', 'q25', 'q38', 'q30'] <- 9913 ['CSWAP', 'q25', 'q38', 'q30'] dist 733 maxlive 46 final_layout [] 0
+10647 ['CSWAP', 'q25', 'q37', 'q32'] <- 9914 ['CSWAP', 'q25', 'q37', 'q32'] dist 733 maxlive 46 final_layout [] 0
+10648 ['CSWAP', 'q25', 'q27', 'q28'] <- 9915 ['CSWAP', 'q25', 'q27', 'q28'] dist 733 maxlive 46 final_layout [] 0
+10649 ['CSWAP', 'q25', 'q26', 'q35'] <- 9916 ['CSWAP', 'q25', 'q26', 'q35'] dist 733 maxlive 46 final_layout [] 0
+10650 ['CSWAP', 'q25', 'q29', 'q33'] <- 9917 ['CSWAP', 'q25', 'q29', 'q33'] dist 733 maxlive 46 final_layout [] 0
+10652 ['CSWAP', 'q24', 'q40', 'q21'] <- 9893 ['CSWAP', 'q24', 'q40', 'q21'] dist 759 maxlive 46 final_layout [] 0
+10654 ['CSWAP', 'q24', 'q0', 'q9'] <- 9895 ['CSWAP', 'q24', 'q0', 'q9'] dist 759 maxlive 46 final_layout [] 0
+10655 ['CSWAP', 'q24', 'q1', 'q34'] <- 9896 ['CSWAP', 'q24', 'q1', 'q34'] dist 759 maxlive 46 final_layout [] 0
+10656 ['CSWAP', 'q24', 'q2', 'q36'] <- 9897 ['CSWAP', 'q24', 'q2', 'q36'] dist 759 maxlive 46 final_layout [] 0
+10657 ['CSWAP', 'q24', 'q3', 'q30'] <- 9898 ['CSWAP', 'q24', 'q3', 'q30'] dist 759 maxlive 46 final_layout [] 0
+10658 ['CSWAP', 'q24', 'q4', 'q32'] <- 9899 ['CSWAP', 'q24', 'q4', 'q32'] dist 759 maxlive 46 final_layout [] 0
+10659 ['CSWAP', 'q24', 'q5', 'q28'] <- 9900 ['CSWAP', 'q24', 'q5', 'q28'] dist 759 maxlive 46 final_layout [] 0
+10660 ['CSWAP', 'q24', 'q6', 'q35'] <- 9901 ['CSWAP', 'q24', 'q6', 'q35'] dist 759 maxlive 46 final_layout [] 0

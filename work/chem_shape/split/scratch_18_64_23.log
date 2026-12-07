@@ -1,0 +1,22 @@
+[      7s] seed (18,64,23) after weight sweeps: 3790.316 mHa
+[      8s] STAGE grow_start shape (18,64,23) exact err 3790.316 mHa  (total evals 0)
+[      8s] STAGE grown shape (18,64,23) exact err 3790.316 mHa  (total evals 0)
+[     80s]   final [fp64/gram] evals=360 (5.1/s) err~225.266
+[    148s]   final [fp64/gram] evals=670 (4.8/s) err~156.922
+[    214s]   final [fp64/gram] evals=981 (4.8/s) err~135.432
+[    284s]   final [fp64/gram] evals=1343 (4.9/s) err~121.621
+[    347s]   final [fp64/gram] evals=1655 (4.9/s) err~114.223
+[    413s]   final [fp64/gram] evals=1966 (4.9/s) err~108.773
+[    473s]   final [fp64/gram] evals=2279 (4.9/s) err~104.758
+[    539s]   final [fp64/gram] evals=2594 (4.9/s) err~101.433
+[    603s]   final [fp64/gram] evals=2856 (4.8/s) err~99.062
+[    671s]   final [fp64/gram] evals=3217 (4.9/s) err~96.293
+[    741s]   final [fp64/gram] evals=3586 (4.9/s) err~94.099
+[    803s]   final [fp64/gram] evals=3900 (4.9/s) err~92.553
+[    871s]   final [fp64/gram] evals=4212 (4.9/s) err~91.201
+[    910s]   final [fp64/gram] done: 4418 evals in 901s = 4.90 evals/s
+[    910s] STAGE final shape (18,64,23) exact err 90.147 mHa  (total evals 4418)
+[    910s] FINAL (18, 64, 23) exact err 90.147 mHa, evals 4418, saved scratch_18_64_23/final_18_64_23.npz
+HIST {"stage": "grow_start", "shape": "(18,64,23)", "error_mHa": 3790.3158325994877, "evals": 0, "elapsed_s": 7.593729734420776}
+HIST {"stage": "grown", "shape": "(18,64,23)", "error_mHa": 3790.3158325994877, "evals": 0, "elapsed_s": 7.732361078262329}
+HIST {"stage": "final", "shape": "(18,64,23)", "error_mHa": 90.14721847456485, "evals": 4418, "elapsed_s": 910.1925678253174}

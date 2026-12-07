@@ -1,0 +1,27 @@
+sites 19, rewritten 19, skipped []
+  op 20 CCX c0 1 R [20, 21]
+  op 2281 CCX c0 0 R [15]
+  op 2393 CCX c0 0 R [15]
+  op 2505 CCX c0 0 R [15]
+  op 2617 CCX c0 0 R [15]
+  op 2728 CCX c0 0 R [15]
+  op 4642 CCX c0 0 R []
+  op 10051 CCX c0 1 R [21, 36]
+  op 18980 CCX c0 0 R []
+  op 21370 CCX c0 1 R [3, 5, 16, 17, 28]
+  op 21513 CCX c0 0 R [15]
+  op 21522 CCX c0 1 R [4, 6, 16, 17, 27]
+  op 21672 CCX c0 0 R [15]
+  op 21683 CCX c0 0 R [5, 7, 16, 17, 26]
+  op 21836 CCX c0 0 R [15]
+  op 21847 CCX c0 0 R [6, 8, 16, 17, 25]
+  op 22000 CCX c0 0 R [15]
+  op 22164 CCX c0 0 R [15]
+  op 23376 CCX c0 1 R [14, 31]
+expected Toffoli-class: 1427.000 -> 1408.000
+  seed 0 final state and Z-phase equal to the parent: True
+  seed 1 final state and Z-phase equal to the parent: True
+  seed 2 final state and Z-phase equal to the parent: True
+  seed 3 final state and Z-phase equal to the parent: True
+  every Z_POW sees the parent value: True
+CHECK PASS 9.0 s

@@ -1,0 +1,6 @@
+base b196lend: 3133452 inputs, 39 wires, x restored True, dirty wires [], Toffoli-like 1327.000 a shot (outcomes 0) [5 s]
+new, outcomes zero: x restored True, dirty wires [], phase differs from the base on 0 inputs, Toffoli-like 1327.000 a shot, 39 wires [5 s]
+new, outcomes one: x restored True, dirty wires [], phase differs from the base on 0 inputs, Toffoli-like 1425.000 a shot, 39 wires [6 s]
+new, outcomes rand seed 1: x restored True, dirty wires [], phase differs from the base on 0 inputs, Toffoli-like 1379.380 a shot, 39 wires [7 s]
+new, outcomes rand seed 2: x restored True, dirty wires [], phase differs from the base on 0 inputs, Toffoli-like 1379.374 a shot, 39 wires [7 s]
+CHECK PASS: Toffoli-like a shot with random outcomes = 1379.377 (mean of the two seeds; the exact expectation is the generator's toffolis_exp)

@@ -1,0 +1,6 @@
+fold T-type Z_POW op 9445 (wire 6) into rotation op 9440 (wire 6)
+  check seed 0: state, sign phase and rotation phase (global offset 0) equal: True
+  check seed 1: state, sign phase and rotation phase (global offset 0) equal: True
+  check seed 2: state, sign phase and rotation phase (global offset 0) equal: True
+  check seed 3: state, sign phase and rotation phase (global offset 0) equal: True
+T-type Z_POWs folded: 1 (T -1 per shot); CHECK against the input PASS

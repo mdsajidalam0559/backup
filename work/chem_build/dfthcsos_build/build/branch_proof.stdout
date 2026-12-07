@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "assumption": "Previous-batch ruling: each loader is required on its two legal endpoints.",
+  "method": "Exact Boolean truth tables and independent symbolic HMR phase coefficients.",
+  "circuits": 15,
+  "directions_per_circuit": 2,
+  "addresses": 1220,
+  "all_HMR_outcomes": true,
+  "angles_toffoli_per_pass": 4074
+}

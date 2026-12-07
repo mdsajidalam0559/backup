@@ -1,0 +1,7 @@
+ops 69782187 toffoli-like 318959 NQ 900 NB 691866
+batch 0 done (thread 0) verr 0 perr 0
+shots 2048 value_err 0 phase_err 0 mean_toffoli 316108.2891
+
+real	0m2.419s
+user	0m2.191s
+sys	0m0.199s

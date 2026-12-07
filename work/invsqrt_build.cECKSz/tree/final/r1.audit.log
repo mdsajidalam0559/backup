@@ -1,0 +1,22 @@
+{"op": 6667, "line": 6691, "kind": "CCX", "args": ["q38", "q7", "q8"], "condition": null, "depth": 0, "active": 1.0, "stage": "final_layout", "product": "ab", "relation_wires": ["q8"], "relation_constant": 0, "product_identically_zero": false}
+{"op": 10659, "line": 10683, "kind": "CSWAP", "args": ["q24", "q45", "q8"], "condition": null, "depth": 0, "active": 1.0, "stage": "final_layout", "product": "c(x^y)", "relation_wires": ["q8"], "relation_constant": 1, "product_identically_zero": false}
+{"op": 23896, "line": 23920, "kind": "CCX", "args": ["q27", "q0", "q34"], "condition": null, "depth": 0, "active": 1.0, "stage": "final_layout", "product": "ab", "relation_wires": ["q0", "q35", "q44"], "relation_constant": 0, "product_identically_zero": false}
+{"op": 24099, "line": 24123, "kind": "CCX", "args": ["q35", "q44", "q34"], "condition": null, "depth": 0, "active": 1.0, "stage": "final_layout", "product": "ab", "relation_wires": ["q33", "q39", "q41", "q43"], "relation_constant": 0, "product_identically_zero": false}
+{"op": 24107, "line": 24131, "kind": "CCX", "args": ["q43", "q41", "q40"], "condition": null, "depth": 0, "active": 1.0, "stage": "final_layout", "product": "ab", "relation_wires": ["q39", "q40"], "relation_constant": 0, "product_identically_zero": false}
+{
+ "status": "AUDIT_CANDIDATES_ONLY_NOT_PROVED",
+ "kmx": "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/final/s2.kmx",
+ "inputs": 3133452,
+ "seed": 0,
+ "operations": 34784,
+ "toffoli_like_static": 1605,
+ "toffoli_like_mean": 1517.5694936447087,
+ "input_restored": true,
+ "scratch_zero": true,
+ "products_tested": 1623,
+ "expected_saving": 5.0,
+ "live_peak": 46,
+ "sample_size": 4157,
+ "seconds": 6.609765451000385
+}
+peak runs: 486 [(2612, 2660, 'final_layout'), (2662, 2709, 'final_layout'), (2711, 2922, 'final_layout'), (2924, 2960, 'final_layout'), (2962, 2996, 'final_layout'), (2998, 3186, 'final_layout'), (3188, 3227, 'final_layout'), (3229, 3263, 'final_layout'), (3265, 3455, 'final_layout'), (3457, 3493, 'final_layout'), (3495, 3532, 'final_layout'), (3534, 3703, 'final_layout'), (3705, 3738, 'final_layout'), (3740, 3776, 'final_layout'), (3778, 3935, 'final_layout'), (3937, 3964, 'final_layout'), (3966, 3997, 'final_layout'), (3999, 4147, 'final_layout'), (4149, 4170, 'final_layout'), (4172, 4200, 'final_layout'), (4202, 4349, 'final_layout'), (4351, 4378, 'final_layout'), (4380, 4405, 'final_layout'), (4407, 4547, 'final_layout'), (4549, 4579, 'final_layout'), (4581, 4613, 'final_layout'), (4615, 4750, 'final_layout'), (4752, 4773, 'final_layout'), (4775, 4794, 'final_layout'), (4796, 5037, 'final_layout'), (5047, 5080, 'final_layout'), (5090, 5109, 'final_layout'), (5119, 5135, 'final_layout'), (5279, 5284, 'final_layout'), (5288, 5289, 'final_layout'), (5291, 5292, 'final_layout'), (5294, 5295, 'final_layout'), (5297, 5298, 'final_layout'), (5323, 5328, 'final_layout'), (5334, 5337, 'final_layout')]

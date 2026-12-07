@@ -1,0 +1,22 @@
+{
+ "name": "s15k7araw",
+ "kmb": "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/build/s15k7araw.kmb",
+ "kmb_sha256": "5bd8d9d39e577d7b7a009213325d29e44f44ae09a43cf0f8c30d37c4e926e085",
+ "cost_model": {
+  "Q": 46,
+  "toffoli_like": 1519.5703125,
+  "T": 4.0,
+  "generic_rotations": 33.0,
+  "rotation_charge": 230.84805946161188,
+  "per_shot": 1751.418371961612,
+  "modelled_cost": 80565.24511023414,
+  "label": "modelled from exact gate expectation; margin assumed unchanged; not measured"
+ },
+ "static": {
+  "toffoli_like": 1607,
+  "T": 4,
+  "generic_rotations": 33
+ },
+ "HMR": 1293,
+ "seconds": 11.81373566899947
+}

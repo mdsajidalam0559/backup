@@ -1,0 +1,23 @@
+fx xc applied: XC='DIV1' XT='MAIN' XTK=''
+INJPRINT: DIV1 Z alloc at op 1471, Z [33, 29, 27, 35, 31], F [22, 23, 24, 25], X [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+INJPRINT: DIV1 Z alloc at op 1471, Z [33, 29, 27, 35, 31], F [22, 23, 24, 25], X [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+INJPRINT: DIV1 Z alloc at op 1471, Z [33, 29, 27, 35, 31], F [22, 23, 24, 25], X [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+INJPRINT: MAIN start op 5247, U [29, 27, 35, 31, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 26], v [15, 16, 17, 18, 19, 20, 21], F [22, 23, 24, 25]
+S5LEND: lent q11; T5 q10 T7 q12 W3 q28 W4 q36 W5 q37; Cc 3; L 8; srcw [34, 32, 30, 28, 36, 37, None, None, None, None]; Rt [29, 27, 35, 31, 0, 1, 2, 3, 4, 1000000]
+S5LEND: un-add form game
+FC17 r24 undo: cap 39 live 37 C 2
+FC17 skipE row 24: undo kind mixed k=1 C 2 xccz 1
+INJPRINT: MAIN end op 9318, word [35, 31, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 26, 30, 34, 32, 28, 38, 36, 39, 37], rest [29, 27]
+INJPRINT: DIV1 Z alloc at op 1471, Z [33, 29, 27, 35, 31], F [22, 23, 24, 25], X [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+INJPRINT: MAIN start op 5247, U [29, 27, 35, 31, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 26], v [15, 16, 17, 18, 19, 20, 21], F [22, 23, 24, 25]
+S5LEND: lent q11; T5 q10 T7 q12 W3 q28 W4 q36 W5 q37; Cc 3; L 8; srcw [34, 32, 30, 28, 36, 37, None, None, None, None]; Rt [29, 27, 35, 31, 0, 1, 2, 3, 4, 1000000]
+S5LEND: un-add form game
+FC17 r24 undo: cap 39 live 37 C 2
+FC17 skipE row 24: undo kind mixed k=1 C 2 xccz 1
+INJPRINT: MAIN end op 9320, word [35, 31, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 26, 30, 34, 32, 28, 38, 36, 37, 39], rest [29, 27]
+INJPRINT: nfwd 9320
+m3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held
+m3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held
+R55 net: pairs 59, cap 3, model cost 99, held 19
+INJPRINT: tags [(0, 'NORM', 22), (586, 'ROOT', 26), (1282, 'CENTRE', 26), (1471, 'DIV1', 26), (3365, 'DIV2', 32), (5247, 'MAIN', 31), (5247, 'H1', 31), (6611, 'MAIN', 32), (9320, 'END', 40), (10116, 'UNDO', 40)] total 24694
+emit /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/inj0_p: sha 8358a08eecabd6ed3bc7 toffolis_exp 1401.88 static 1493 wires 40 peak 40 kmb qubits 40; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]

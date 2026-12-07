@@ -1,0 +1,3 @@
+src /home/sajid/Work/google_quantum_ai/work/v24/stage/dfthcsos/submission.npz batches [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] base {'leff': 46.91298672240682, 'e1': 0.019999999995000396, 'e2': 0.019999999995000003, 'gap': 3.914898000013636, 'Lam': 283.04118645741346} L0 28.757170713845
+round 0: dL round 0.0000e+00 total 0.0000e+00 accepted 0 leff@fixedW 46.912986722 104s
+FINAL total dL 0.000000e+00 words changed 0 (bit-0 flips; live 0)

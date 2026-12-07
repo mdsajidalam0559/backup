@@ -1,0 +1,97 @@
+{
+ "src": "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/qcc/ws/f9_i1/files/dq18c_w.r91/x.kmx",
+ "spec": [
+  {
+   "b": 270,
+   "h_op": 16589,
+   "t_op": 16764,
+   "g_terms": [
+    [
+     10
+    ],
+    [
+     10,
+     13
+    ],
+    [
+     10,
+     22
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     11,
+     22
+    ],
+    [
+     12,
+     36
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     13,
+     36
+    ]
+   ],
+   "h_terms": [
+    [
+     11
+    ],
+    [
+     31
+    ]
+   ]
+  }
+ ],
+ "report": [
+  {
+   "b": 270,
+   "deleted_ops": [
+    [
+     16624,
+     "CCX q12 q13 q29 if b270"
+    ],
+    [
+     16629,
+     "CZ q12 q14 if b270"
+    ],
+    [
+     16635,
+     "PUSH_CONDITION if b270"
+    ],
+    [
+     16636,
+     "CZ q12 q13 if b1001"
+    ],
+    [
+     16637,
+     "POP_CONDITION"
+    ]
+   ],
+   "inserted_at_H": [
+    "Z q10 if b270",
+    "CZ q10 q13 if b270",
+    "CZ q10 q22 if b270",
+    "CZ q11 q14 if b270",
+    "CZ q11 q22 if b270",
+    "CZ q12 q36 if b270",
+    "CZ q13 q14 if b270",
+    "CZ q13 q36 if b270"
+   ],
+   "inserted_at_t": [
+    "Z q11 if b270",
+    "Z q31 if b270"
+   ],
+   "h_op": 16589,
+   "t_op": 16764,
+   "t_gate": "CCX q11 q29 q33"
+  }
+ ],
+ "ops_before": 24616,
+ "ops_after": 24621
+}

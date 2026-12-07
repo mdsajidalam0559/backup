@@ -1,0 +1,13 @@
+== ../../runs/kaggle_trim_a/trim_8_129_44/stage_grown.npz (8,143,44) A=1220: continuous 14.1503 mHa; stages 12 order desc iters 120
+stage  0 (112 rows, 112/1144 fixed): rounded 99.319 -> re-opt 25.6113 mHa (128 evals, 56 s)
+stage  1 (96 rows, 208/1144 fixed): rounded 78.988 -> re-opt 31.4197 mHa (128 evals, 112 s)
+stage  2 (96 rows, 304/1144 fixed): rounded 71.584 -> re-opt 37.5106 mHa (127 evals, 166 s)
+stage  3 (84 rows, 388/1144 fixed): rounded 86.265 -> re-opt 42.7267 mHa (126 evals, 220 s)
+stage  4 (96 rows, 484/1144 fixed): rounded 89.341 -> re-opt 46.5616 mHa (124 evals, 272 s)
+stage  5 (96 rows, 580/1144 fixed): rounded 93.126 -> re-opt 53.7809 mHa (127 evals, 331 s)
+stage  6 (96 rows, 676/1144 fixed): rounded 95.718 -> re-opt 61.6148 mHa (126 evals, 386 s)
+stage  7 (96 rows, 772/1144 fixed): rounded 107.000 -> re-opt 74.6240 mHa (128 evals, 439 s)
+stage  8 (96 rows, 868/1144 fixed): rounded 110.505 -> re-opt 83.4627 mHa (126 evals, 491 s)
+stage  9 (96 rows, 964/1144 fixed): rounded 110.450 -> re-opt 87.3641 mHa (128 evals, 551 s)
+stage 10 (96 rows, 1060/1144 fixed): rounded 132.473 -> re-opt 108.4463 mHa (130 evals, 608 s)
+stage 11 (84 rows, 1144/1144 fixed): rounded 140.921 -> re-opt 127.0353 mHa (531 evals, 734 s)

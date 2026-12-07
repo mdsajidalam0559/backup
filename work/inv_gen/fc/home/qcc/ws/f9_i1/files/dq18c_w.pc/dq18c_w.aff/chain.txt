@@ -1,0 +1,2 @@
+dq18c_w.aff: fair-coin Toffoli-class 1408.000 -> 1405.000 (-3.000); CHECK against the input PASS
+T-type Z_POWs folded: 1 (T -1 per shot); CHECK against the input PASS

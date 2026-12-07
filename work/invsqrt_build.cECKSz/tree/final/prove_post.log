@@ -1,0 +1,121 @@
+{"progress": "exact_native_text50_ring26", "first": 1, "stop": 65537, "proved_inputs": 65536, "seconds": 0.49162662500020815}
+{"progress": "exact_native_text50_ring26", "first": 65537, "stop": 131073, "proved_inputs": 131072, "seconds": 0.9710666869996203}
+{"progress": "exact_native_text50_ring26", "first": 131073, "stop": 196609, "proved_inputs": 196608, "seconds": 1.4453455319999193}
+{"progress": "exact_native_text50_ring26", "first": 196609, "stop": 262145, "proved_inputs": 262144, "seconds": 1.9129316720000134}
+{"progress": "exact_native_text50_ring26", "first": 262145, "stop": 327681, "proved_inputs": 327680, "seconds": 2.329479099999844}
+{"progress": "exact_native_text50_ring26", "first": 327681, "stop": 393217, "proved_inputs": 393216, "seconds": 2.7552479089999906}
+{"progress": "exact_native_text50_ring26", "first": 393217, "stop": 458753, "proved_inputs": 458752, "seconds": 3.1759772570003406}
+{"progress": "exact_native_text50_ring26", "first": 458753, "stop": 524289, "proved_inputs": 524288, "seconds": 3.621123766999517}
+{"progress": "exact_native_text50_ring26", "first": 524289, "stop": 589825, "proved_inputs": 589824, "seconds": 4.07984251400012}
+{"progress": "exact_native_text50_ring26", "first": 589825, "stop": 655361, "proved_inputs": 655360, "seconds": 4.478287361000184}
+{"progress": "exact_native_text50_ring26", "first": 655361, "stop": 720897, "proved_inputs": 720896, "seconds": 4.97116565899978}
+{"progress": "exact_native_text50_ring26", "first": 720897, "stop": 786433, "proved_inputs": 786432, "seconds": 5.470546081000066}
+{"progress": "exact_native_text50_ring26", "first": 786433, "stop": 851969, "proved_inputs": 851968, "seconds": 5.89710303100037}
+{"progress": "exact_native_text50_ring26", "first": 851969, "stop": 917505, "proved_inputs": 917504, "seconds": 6.301974316999804}
+{"progress": "exact_native_text50_ring26", "first": 917505, "stop": 983041, "proved_inputs": 983040, "seconds": 6.742492997000227}
+{"progress": "exact_native_text50_ring26", "first": 983041, "stop": 1048577, "proved_inputs": 1048576, "seconds": 7.220077052000306}
+{"progress": "exact_native_text50_ring26", "first": 1048577, "stop": 1114113, "proved_inputs": 1114112, "seconds": 7.498940898999535}
+{"progress": "exact_native_text50_ring26", "first": 1114113, "stop": 1179649, "proved_inputs": 1179648, "seconds": 7.871916514000077}
+{"progress": "exact_native_text50_ring26", "first": 1179649, "stop": 1245185, "proved_inputs": 1245184, "seconds": 8.2639338580002}
+{"progress": "exact_native_text50_ring26", "first": 1245185, "stop": 1310721, "proved_inputs": 1310720, "seconds": 8.600357700999666}
+{"progress": "exact_native_text50_ring26", "first": 1310721, "stop": 1376257, "proved_inputs": 1376256, "seconds": 8.934200577999945}
+{"progress": "exact_native_text50_ring26", "first": 1376257, "stop": 1441793, "proved_inputs": 1441792, "seconds": 9.367704940999829}
+{"progress": "exact_native_text50_ring26", "first": 1441793, "stop": 1507329, "proved_inputs": 1507328, "seconds": 9.86677492400031}
+{"progress": "exact_native_text50_ring26", "first": 1507329, "stop": 1572865, "proved_inputs": 1572864, "seconds": 10.269070203999945}
+{"progress": "exact_native_text50_ring26", "first": 1572865, "stop": 1638401, "proved_inputs": 1638400, "seconds": 10.65636278599959}
+{"progress": "exact_native_text50_ring26", "first": 1638401, "stop": 1703937, "proved_inputs": 1703936, "seconds": 11.070541707000302}
+{"progress": "exact_native_text50_ring26", "first": 1703937, "stop": 1769473, "proved_inputs": 1769472, "seconds": 11.400675916999717}
+{"progress": "exact_native_text50_ring26", "first": 1769473, "stop": 1835009, "proved_inputs": 1835008, "seconds": 11.734120408000308}
+{"progress": "exact_native_text50_ring26", "first": 1835009, "stop": 1900545, "proved_inputs": 1900544, "seconds": 12.156908973999634}
+{"progress": "exact_native_text50_ring26", "first": 1900545, "stop": 1966081, "proved_inputs": 1966080, "seconds": 12.54393759100003}
+{"progress": "exact_native_text50_ring26", "first": 1966081, "stop": 2031617, "proved_inputs": 2031616, "seconds": 12.976049977999537}
+{"progress": "exact_native_text50_ring26", "first": 2031617, "stop": 2097153, "proved_inputs": 2097152, "seconds": 13.345906687000024}
+{"progress": "exact_native_text50_ring26", "first": 2097153, "stop": 2162689, "proved_inputs": 2162688, "seconds": 13.644362678999642}
+{"progress": "exact_native_text50_ring26", "first": 2162689, "stop": 2228225, "proved_inputs": 2228224, "seconds": 13.98525326500021}
+{"progress": "exact_native_text50_ring26", "first": 2228225, "stop": 2293761, "proved_inputs": 2293760, "seconds": 14.43441995000012}
+{"progress": "exact_native_text50_ring26", "first": 2293761, "stop": 2359297, "proved_inputs": 2359296, "seconds": 14.846471414999542}
+{"progress": "exact_native_text50_ring26", "first": 2359297, "stop": 2424833, "proved_inputs": 2424832, "seconds": 15.22399770300035}
+{"progress": "exact_native_text50_ring26", "first": 2424833, "stop": 2490369, "proved_inputs": 2490368, "seconds": 15.563103204000072}
+{"progress": "exact_native_text50_ring26", "first": 2490369, "stop": 2555905, "proved_inputs": 2555904, "seconds": 15.838758089999828}
+{"progress": "exact_native_text50_ring26", "first": 2555905, "stop": 2621441, "proved_inputs": 2621440, "seconds": 16.16562184200029}
+{"progress": "exact_native_text50_ring26", "first": 2621441, "stop": 2686977, "proved_inputs": 2686976, "seconds": 16.56102063399976}
+{"progress": "exact_native_text50_ring26", "first": 2686977, "stop": 2752513, "proved_inputs": 2752512, "seconds": 16.970590402000198}
+{"progress": "exact_native_text50_ring26", "first": 2752513, "stop": 2818049, "proved_inputs": 2818048, "seconds": 17.271908961999543}
+{"progress": "exact_native_text50_ring26", "first": 2818049, "stop": 2883585, "proved_inputs": 2883584, "seconds": 17.638267674999952}
+{"progress": "exact_native_text50_ring26", "first": 2883585, "stop": 2949121, "proved_inputs": 2949120, "seconds": 17.927052938999623}
+{"progress": "exact_native_text50_ring26", "first": 2949121, "stop": 3014657, "proved_inputs": 3014656, "seconds": 18.275265856999795}
+{"progress": "exact_native_text50_ring26", "first": 3014657, "stop": 3080193, "proved_inputs": 3080192, "seconds": 18.60445826799969}
+{"progress": "exact_native_text50_ring26", "first": 3080193, "stop": 3133453, "proved_inputs": 3133452, "seconds": 18.963890951000394}
+{
+ "status": "PASS_EXACT_NATIVE_TEXT_ALL_REQUESTED_INPUTS_ALL_HMR_TRANSCRIPTS",
+ "phase_modulus": 1125899906842624,
+ "phase_denominator": 562949953421312,
+ "input_interval": [
+  1,
+  3133453
+ ],
+ "input_interval_end_exclusive": true,
+ "proved_inputs": 3133452,
+ "whole_official_domain": true,
+ "original_input_register_restored": true,
+ "scratch_zero": true,
+ "all_resets_provably_zero": true,
+ "every_HMR_transcript_proved": true,
+ "all_phase_checks_enabled": true,
+ "phase_exactly_matches_quantized_integer50_model": true,
+ "phase_exactly_matches_frozen_integer_model": true,
+ "phase_units50_sha256": "8bd482a8957cd387a2b212afdaca656947b7f89c983d67ff4eea4e14c3b0a26a",
+ "independent_full_quantize50_digest_matched": true,
+ "independent_full_ring26_fit_digest_matched": true,
+ "independent_full_ring26_digest_matched": true,
+ "new_ring26_oracle_used": true,
+ "native_operations": 34789,
+ "independent_HMR_variables": 1297,
+ "native_text_sha256": "e5c8626cf408dc292ba62dfea8cd164fa6626d488222edcdfaec898557670aa8",
+ "checker_source_sha256": "5c8ac00c902d6d202bf2cb1cde47a8014047482876e356a0741c11c85e171220",
+ "representation_splits": [],
+ "seconds": 18.96483112199985,
+ "circuit_sha256": "321aff83636214196daa9cbc9dcc9c5e12a155bcff8d9989e98b8cee40935177",
+ "Q": 46,
+ "exact_native_expectation": {
+  "status": "EXACT_EXPECTATION_FROM_CLASSICAL_GUARDS",
+  "assumptions": [
+   "Every active HMR measures a computational-basis wire and has a fair independent outcome.",
+   "Conditional costs count instruction execution, independently of quantum control values."
+  ],
+  "accounting": "exact Boolean guards; GF2-rank enumeration of affine leaves",
+  "rank_cap": 12,
+  "maximum_rank_used": 7,
+  "syntactic_measurements": 1297,
+  "static": {
+   "toffoli_like": 1599,
+   "T": 1,
+   "generic_rotations": 33
+  },
+  "mean": {
+   "toffoli_like": "193481/128",
+   "T": "1",
+   "generic_rotations": "33"
+  },
+  "mean_numeric": {
+   "toffoli_like": 1511.5703125,
+   "T": 1.0,
+   "generic_rotations": 33.0
+  },
+  "mean_Toffoli_plus_T_quarter": "193513/128",
+  "independent_condition_depth_not_assumed": true,
+  "official_verified": false
+ },
+ "phase_basis": "ring26_global_zero33",
+ "accuracy_receipt_sha256": "c0eab1edd234e32d5baa1a51a0fec46abf82165d3973ffda825d2149f67f11e5",
+ "quantized_exact_minimum_margin_units64": 124370688,
+ "unchanged_original_tolerance": true,
+ "protected_phase_oracle_unchanged": true,
+ "original_candidate07_proof_source_sha256": "d079cefb01fa88581cf279e99590ad74610551861658f5fef65ff9071650216e",
+ "original_oracle_source_sha256": "df311f0844c7cf72c7dedeff891442ad9da6f88cb727a724c832a3611684e3ff",
+ "driver_source_sha256": "9340cb28089978fa966bf373de6d4e79af17f890c43d215a344fba8e5ac81f17",
+ "official_verifier": false,
+ "no_submission": true,
+ "elapsed_seconds": 20.07562627600055,
+ "peak_rss_kib": 77600
+}

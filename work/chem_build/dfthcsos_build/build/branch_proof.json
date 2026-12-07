@@ -1,0 +1,282 @@
+{
+  "status": "PASS",
+  "assumption": "Previous-batch ruling: each loader is required on its two legal endpoints.",
+  "method": "Exact Boolean truth tables and independent symbolic HMR phase coefficients.",
+  "circuits": 15,
+  "directions_per_circuit": 2,
+  "addresses": 1220,
+  "all_HMR_outcomes": true,
+  "angles_toffoli_per_pass": 4074,
+  "checks": [
+    {
+      "loader": 0,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 80,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 293,
+      "source_sha256": "4eead29aa83cd6d8d7814ddb091efdfbe328d70c5a92d385d320e064a5774651"
+    },
+    {
+      "loader": 0,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 80,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 293,
+      "source_sha256": "4eead29aa83cd6d8d7814ddb091efdfbe328d70c5a92d385d320e064a5774651"
+    },
+    {
+      "loader": 1,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 287,
+      "source_sha256": "6cd420705c856d0298981ee29c251dc8e5351125465d9bf55791a035686e7e61"
+    },
+    {
+      "loader": 1,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 287,
+      "source_sha256": "6cd420705c856d0298981ee29c251dc8e5351125465d9bf55791a035686e7e61"
+    },
+    {
+      "loader": 2,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 287,
+      "source_sha256": "919881d22d1de15faf7f586542d6f1f6ebdcbb0361d561e484ca94c39a207c7d"
+    },
+    {
+      "loader": 2,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 287,
+      "source_sha256": "919881d22d1de15faf7f586542d6f1f6ebdcbb0361d561e484ca94c39a207c7d"
+    },
+    {
+      "loader": 3,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 287,
+      "source_sha256": "f1c0064dd7a123f4057f8ef9ae3f5fb9f6dec0721eecaf3d1b1b3964f195f1b9"
+    },
+    {
+      "loader": 3,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 287,
+      "source_sha256": "f1c0064dd7a123f4057f8ef9ae3f5fb9f6dec0721eecaf3d1b1b3964f195f1b9"
+    },
+    {
+      "loader": 4,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 268,
+      "source_sha256": "988846b0061330b2fff04fa8e3865609f002811ac9705c2b7887d6dfced689fe"
+    },
+    {
+      "loader": 4,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 268,
+      "source_sha256": "988846b0061330b2fff04fa8e3865609f002811ac9705c2b7887d6dfced689fe"
+    },
+    {
+      "loader": 5,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 268,
+      "source_sha256": "4229282db8bdf8f89bb4746ec8c706f2fd572e55e647314f82cd9e958591c2d8"
+    },
+    {
+      "loader": 5,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 268,
+      "source_sha256": "4229282db8bdf8f89bb4746ec8c706f2fd572e55e647314f82cd9e958591c2d8"
+    },
+    {
+      "loader": 6,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 268,
+      "source_sha256": "a48db7cc1088f40fb2db7fdd3dcb5f8820c74d949c6463c5cc0a1a77a416c24f"
+    },
+    {
+      "loader": 6,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 268,
+      "source_sha256": "a48db7cc1088f40fb2db7fdd3dcb5f8820c74d949c6463c5cc0a1a77a416c24f"
+    },
+    {
+      "loader": 7,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 269,
+      "source_sha256": "a669125f9101f104a4e24a00747cbf95cb4192b2c1d43c2da543e1b250655c02"
+    },
+    {
+      "loader": 7,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 269,
+      "source_sha256": "a669125f9101f104a4e24a00747cbf95cb4192b2c1d43c2da543e1b250655c02"
+    },
+    {
+      "loader": 8,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "6f2256f49ba81f9fdf33f89d732b010ba63a877c2f48dd4f96db4bc565b0ac31"
+    },
+    {
+      "loader": 8,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 74,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 263,
+      "source_sha256": "6f2256f49ba81f9fdf33f89d732b010ba63a877c2f48dd4f96db4bc565b0ac31"
+    },
+    {
+      "loader": 9,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "816dd01cb40d017bd992e92dacc1d73153c05fd9ed64185a5f93edd539df0466"
+    },
+    {
+      "loader": 9,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "816dd01cb40d017bd992e92dacc1d73153c05fd9ed64185a5f93edd539df0466"
+    },
+    {
+      "loader": 10,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "71b56e46d97f1a787d9cfb3c315080ee126ab84098baa5bac077f8f11a30fc28"
+    },
+    {
+      "loader": 10,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "71b56e46d97f1a787d9cfb3c315080ee126ab84098baa5bac077f8f11a30fc28"
+    },
+    {
+      "loader": 11,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "eb057f469b76ec9a3726df5b9c33b04515e3d24e97aa4a00da1c13c53b4a288f"
+    },
+    {
+      "loader": 11,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "eb057f469b76ec9a3726df5b9c33b04515e3d24e97aa4a00da1c13c53b4a288f"
+    },
+    {
+      "loader": 12,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "a8089c439c1af02edbbd0c36f98379d5dd2d780b62869b61a5e083191422d542"
+    },
+    {
+      "loader": 12,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "a8089c439c1af02edbbd0c36f98379d5dd2d780b62869b61a5e083191422d542"
+    },
+    {
+      "loader": 13,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "7447fff542f0823bd09f896d4d22fb888ce872dbb0e14a3f9c6479d1cf0da097"
+    },
+    {
+      "loader": 13,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "7447fff542f0823bd09f896d4d22fb888ce872dbb0e14a3f9c6479d1cf0da097"
+    },
+    {
+      "loader": 14,
+      "direction": "previous_to_current",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "98fd4049e7bcf86cee1112874ee71a80392f2658431118cc6b59a8b2177906f1"
+    },
+    {
+      "loader": 14,
+      "direction": "current_to_previous",
+      "addresses": 1220,
+      "independent_HMR_variables": 75,
+      "all_phase_coefficients_zero": true,
+      "toffoli_count": 264,
+      "source_sha256": "98fd4049e7bcf86cee1112874ee71a80392f2658431118cc6b59a8b2177906f1"
+    }
+  ]
+}

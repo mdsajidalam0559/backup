@@ -1,0 +1,6 @@
+src /home/sajid/Work/google_quantum_ai/work/v24/stage/dfthcsos/submission.npz batches [3] steps [-8, -4, -2, 2, 4, 8] K 4 filt low=3 base {'leff': 46.91298672240682, 'e1': 0.019999999995000396, 'e2': 0.019999999995000003, 'gap': 3.914898000013636, 'Lam': 283.04118645741346} y [0.02528817 3.95255511 5.65370012] L0 28.757170713845
+round 0: cands 1753 neg 12 acc 4 pred -2.498e-05 actual -2.455e-05 L 28.757146161 (total -2.455290e-05) leff@fixedW 46.912848943 changed words 4 12s
+round 1: cands 1753 neg 6 acc 4 pred -7.499e-06 actual -7.431e-06 L 28.757138730 (total -3.198420e-05) leff@fixedW 46.912774268 changed words 8 12s
+round 2: cands 1753 neg 1 acc 1 pred -3.793e-07 actual -3.793e-07 L 28.757138350 (total -3.236352e-05) leff@fixedW 46.912774268 changed words 9 12s
+round 3: no improving move (1753 cands)
+FINAL dL -3.236352e-05 words changed 9 steps {"-2": 5, "2": 3, "4": 1}

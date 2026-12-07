@@ -1,0 +1,23 @@
+Lent-wire (LEND) class search on work/stack/almond_plus.kmx (= ap.kmx).  Result: NO further instance; no almond_plus2 written.
+
+What Almond's LEND29 does (ThemBones base ops ~17496-17651 vs almond_inv.kmx):
+  q29 is untouched over base ops 17496..17651 and its value equals 1+q5+q7+q9+q10 (affine in live wires) at both ends.
+  They zero it (CX q5/q7/q9/q10, X), shift the ripple-carry chain down one wire (carries in q29..q37 instead of
+  q30..q38), and restore q29 at the end.  The freed top wire means the top carry is computed into q38 and erased
+  (HMR q38 + CZ q37 q3) while its predecessor carry is still live, so the fix is a plain CZ.  In the base the top carry
+  had to reuse q37 (the previous carry was erased first), and erasing the top carry (HMR q38 b229) then needed the
+  conditional recompute CCX q11 q1 q37 if b229 (weight 1/2) + its HMR/CZ.  Net: -1 conditional CCX = -0.5/shot.
+
+Searches (sampled lanes for search, every candidate re-checked on all inputs):
+  lend.py      per-epoch affine dependencies: wires whose value is in the affine span of the other wires (lendable).
+  match.py     erase-then-recompute (recomp.py: product of a later CCX equals a value some wire held earlier) +
+               a lendable wire untouched over [copy time, recompute] (clear, copy, CX into target, HMR+CZ, restore).
+               Validation: on the ThemBones base it finds exactly Almond's instance (17595 CCX q11 q1 q37 if b229 via
+               q29).  On almond_plus: 0.
+  lendaff.py   generalisation: product of ANY CCX (any level, on its active lanes) equal to an AFFINE combination of
+               the wires at an earlier time inside a lendable interval; also relaxed lendable = "not read" (CX/X/CCX
+               writes into the lent wire allowed and dropped), and lent wires among the x register too.
+               Base: Almond's instance + 2 sampling artefacts.  almond_plus: only the 2 artefacts (1566, 20847: off on
+               2128 inputs each).
+  lendaff2.py  same for CCZ (any pair of controls -> CZ with the lent wire) and CSWAP (c(x^y) -> 2 CX): 0.
+  relay.py     value handed between several lendable wires (overlapping intervals) to bridge longer spans: 0.

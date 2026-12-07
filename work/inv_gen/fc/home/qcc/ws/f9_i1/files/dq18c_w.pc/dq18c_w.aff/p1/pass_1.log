@@ -1,0 +1,3 @@
+round 0: P2 0, c3 0, c2 1; expected Toffoli-class 1408.000 -> 1407.000; CHECK PASS (16s)
+round 1: no sites
+FINAL /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/qcc/ws/f9_i1/files/dq18c_w.pc/dq18c_w.aff/p1/a.kmb: expected Toffoli-class 1408.000 -> 1407.000; CHECK against the input PASS (32s)

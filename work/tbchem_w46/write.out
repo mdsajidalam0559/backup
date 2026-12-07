@@ -1,0 +1,12 @@
+{
+ "error_1": 0.01999999999499919,
+ "error_2": 0.01999999999500002,
+ "Lambda": 282.42897437869055,
+ "E_SOS": -22144.188248000013,
+ "E_gap": 3.914898000013636,
+ "lambda_eff": 46.861869654673036,
+ "gap_in_domain": true
+}
+passes_accuracy True pairing unchanged True min overlap separation 0.00028943028817429717 0.000289463242530541
+margins: e1 5.001e-12 e2 5.000e-12 gap 1.364e-11 Lambda-49 233.429
+lambda_eff rel change -1.495816e-03 ; est cost 255002612.6755

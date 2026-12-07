@@ -1,0 +1,25 @@
+PHASE-ONLY 17588 CCX q11 q1 q37 if b229 delta lanes 0
+PHASE-ONLY 17740 CCX q12 q1 q37 if b220 delta lanes 0
+PHASE-ONLY 18101 CCX q33 q0 q37 if b198 delta lanes 0
+PHASE-ONLY 18117 CCX q33 q0 q37 if b200 delta lanes 0
+PHASE-ONLY 18123 CCX q36 q1 q11 if b199 delta lanes 0
+PHASE-ONLY 18152 CCX q29 q28 q11 if b197 delta lanes 0
+PHASE-ONLY 18168 CCX q29 q28 q11 if b203 delta lanes 0
+PHASE-ONLY 18174 CCX q30 q27 q37 if b202 delta lanes 0
+PHASE-ONLY 18180 CCX q31 q26 q38 if b202 delta lanes 0
+PHASE-ONLY 18271 CCX q10 q11 q32 if b207 delta lanes 0
+PHASE-ONLY 18300 CCX q9 q8 q31 if b208 delta lanes 0
+PHASE-ONLY 18342 CCX q7 q10 q30 if b209 delta lanes 0
+PHASE-ONLY 18350 CCX q6 q7 q31 if b209 delta lanes 0
+PHASE-ONLY 24500 CCX q3 q2 q24 if b4 delta lanes 0
+PHASE-ONLY 24511 CCX q5 q4 q23 if b5 delta lanes 0
+PHASE-ONLY 24522 CCX q7 q6 q23 if b6 delta lanes 0
+PHASE-ONLY 24533 CCX q9 q8 q23 if b7 delta lanes 0
+PHASE-ONLY 24544 CCX q11 q10 q23 if b8 delta lanes 0
+PHASE-ONLY 24555 CCX q13 q12 q23 if b9 delta lanes 0
+PHASE-ONLY 24566 CCX q15 q14 q22 if b10 delta lanes 0
+PHASE-ONLY 24581 CCX q20 q19 q22 if b11 delta lanes 0
+PHASE-ONLY 24582 CCX q22 q18 q23 if b11 delta lanes 0
+PHASE-ONLY 24583 CCX q17 q16 q24 if b11 delta lanes 0
+PHASE-ONLY 24602 CCX q20 q19 q22 if b12 delta lanes 0
+done 17500 24614 24

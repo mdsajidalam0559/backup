@@ -1,0 +1,3 @@
+r91pass: b312 -> coin b270, HMR op 16589, t op 16764
+b270: delete 5 ops ['CCX q12 q13 q29 if b270', 'CZ q12 q14 if b270', 'PUSH_CONDITION if b270', 'CZ q12 q13 if b1001', 'POP_CONDITION']; insert 8 after op 16589, 2 after op 16764 (CCX q11 q29 q33)
+ops 24616 -> 24621 qubits 39 bits 1358

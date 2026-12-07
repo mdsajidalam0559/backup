@@ -1,0 +1,112 @@
+{
+  "status": "PASS_NATIVE_SAMPLED_NOT_OFFICIAL",
+  "checks": [
+    {
+      "seed": 0,
+      "shots": 8192,
+      "status": "PASS_SAMPLED_NATIVE_EXACT50_PHASE_INPUT_AND_SCRATCH",
+      "sampled_mean_Toffolis": 1511.7164306640625,
+      "seconds": 0.08624397799985672
+    },
+    {
+      "seed": 1,
+      "shots": 8192,
+      "status": "PASS_SAMPLED_NATIVE_EXACT50_PHASE_INPUT_AND_SCRATCH",
+      "sampled_mean_Toffolis": 1511.6845703125,
+      "seconds": 0.08162842399997317
+    },
+    {
+      "seed": 2,
+      "shots": 8192,
+      "status": "PASS_SAMPLED_NATIVE_EXACT50_PHASE_INPUT_AND_SCRATCH",
+      "sampled_mean_Toffolis": 1511.5093994140625,
+      "seconds": 0.08223947999999837
+    },
+    {
+      "seed": 3,
+      "shots": 8192,
+      "status": "PASS_SAMPLED_NATIVE_EXACT50_PHASE_INPUT_AND_SCRATCH",
+      "sampled_mean_Toffolis": 1511.388427734375,
+      "seconds": 0.08223521899981279
+    }
+  ],
+  "original_input_register_restored": true,
+  "scratch_zero": true,
+  "phase_exactly_matches_quantized_integer50_model": true,
+  "phase_exactly_matches_frozen_integer_model": true,
+  "new_ring26_oracle_used": true,
+  "circuit_sha256": "321aff83636214196daa9cbc9dcc9c5e12a155bcff8d9989e98b8cee40935177",
+  "Q": 46,
+  "exact50_unit_selftest": {
+    "status": "PASS_EXACT_50_UNIT_POSITIVE_NEGATIVE_SELFTEST",
+    "phase_modulus": 1125899906842624,
+    "half_turn_denominator": 562949953421312,
+    "positive_cases": 5,
+    "negative_cases": 9,
+    "inputs_per_case": 17,
+    "positive_checks": [
+      "positive single50-unit phase",
+      "negative single50-unit phase",
+      "mixed exact50-unit phase",
+      "affine HMR correction",
+      "constant HMR correction"
+    ],
+    "negative_checks": [
+      "omitted HMR correction",
+      "dirty reset",
+      "wrong restored input",
+      "HMR-dependent fractional phase",
+      "wrong expected phase",
+      "one50-unit phase error",
+      "old37-unit expected integers",
+      "old37-unit native modulus",
+      "noncanonical50-unit expectation"
+    ],
+    "checker_source_sha256": "5c8ac00c902d6d202bf2cb1cde47a8014047482876e356a0741c11c85e171220",
+    "old37_unit_wrapper_or_selftest_used": false,
+    "all_phase_data_scratch_and_HMR_checks_enabled": true,
+    "phase_basis": "ring26_global_zero33"
+  },
+  "exact_native_expectation": {
+    "status": "EXACT_EXPECTATION_FROM_CLASSICAL_GUARDS",
+    "assumptions": [
+      "Every active HMR measures a computational-basis wire and has a fair independent outcome.",
+      "Conditional costs count instruction execution, independently of quantum control values."
+    ],
+    "accounting": "exact Boolean guards; GF2-rank enumeration of affine leaves",
+    "rank_cap": 12,
+    "maximum_rank_used": 7,
+    "syntactic_measurements": 1297,
+    "static": {
+      "toffoli_like": 1599,
+      "T": 1,
+      "generic_rotations": 33
+    },
+    "mean": {
+      "toffoli_like": "193481/128",
+      "T": "1",
+      "generic_rotations": "33"
+    },
+    "mean_numeric": {
+      "toffoli_like": 1511.5703125,
+      "T": 1.0,
+      "generic_rotations": 33.0
+    },
+    "mean_Toffoli_plus_T_quarter": "193513/128",
+    "independent_condition_depth_not_assumed": true,
+    "official_verified": false
+  },
+  "phase_basis": "ring26_global_zero33",
+  "phase_modulus": 1125899906842624,
+  "accuracy_receipt_sha256": "c0eab1edd234e32d5baa1a51a0fec46abf82165d3973ffda825d2149f67f11e5",
+  "quantized_exact_minimum_margin_units64": 124370688,
+  "unchanged_original_tolerance": true,
+  "protected_phase_oracle_unchanged": true,
+  "original_candidate07_proof_source_sha256": "d079cefb01fa88581cf279e99590ad74610551861658f5fef65ff9071650216e",
+  "original_oracle_source_sha256": "df311f0844c7cf72c7dedeff891442ad9da6f88cb727a724c832a3611684e3ff",
+  "driver_source_sha256": "9340cb28089978fa966bf373de6d4e79af17f890c43d215a344fba8e5ac81f17",
+  "official_verifier": false,
+  "no_submission": true,
+  "elapsed_seconds": 1.0590244899999561,
+  "peak_rss_kib": 62156
+}

@@ -1,0 +1,12 @@
+{
+ "base": {
+  "tag": "base",
+  "cost": 80162.74511023414,
+  "toffoli": 1511.5703125,
+  "Q": 46,
+  "rotations": 33.0,
+  "sample": true,
+  "text": true
+ },
+ "improvements": []
+}

@@ -1,0 +1,8 @@
+sites 0, rewritten 0, skipped []
+expected Toffoli-class: 1407.000 -> 1407.000
+  seed 0 final state and Z-phase equal to the parent: True
+  seed 1 final state and Z-phase equal to the parent: True
+  seed 2 final state and Z-phase equal to the parent: True
+  seed 3 final state and Z-phase equal to the parent: True
+  every Z_POW sees the parent value: True
+CHECK PASS 9.7 s

@@ -1,0 +1,19 @@
+{
+ "id": "afshanperween/qcc-shape-s1",
+ "title": "qcc shape s1",
+ "code_file": "run.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "afshanperween/qcc-chem7-fit-inputs"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "afshanperween/qcc-chem7-fit"
+ ],
+ "model_sources": []
+}

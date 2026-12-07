@@ -1,0 +1,7 @@
+expected Toffoli-class: 1407.000 -> 1407.000
+declared 39, true peak 39, target 38, relief ops 2742 (2.2s)
+chosen drops: 106 (with one CCX: 88 = +88 Toffolis); relief ops left uncovered: 2106
+initialisations moved later: 44; HMRs moved earlier: 544
+admitted 2 chains (2 Toffolis) of 2; capacity: ops with no free wire 3085 of 24615
+CHECK PASS saved Toffolis 2 14.5 s
+final 7b9098c9ba94e403

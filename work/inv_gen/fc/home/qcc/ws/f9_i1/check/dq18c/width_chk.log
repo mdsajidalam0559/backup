@@ -1,0 +1,2 @@
+new, outcomes rand seed 2: x restored True, dirty wires [], phase differs from the base on 0 inputs, Toffoli-like 1401.872 a shot, 39 wires [7 s]
+CHECK PASS: Toffoli-like a shot with random outcomes = 1401.873 (mean of the two seeds; the exact expectation is the generator's toffolis_exp)

@@ -1,0 +1,12 @@
+chains 2, exact and top-level 2 (1.5s)
+FC relaxed last op: chain [6296, 6325]
+FC relaxed last op: chain [17033, 17186]
+admitted 2 chains (2 Toffolis) of 2; capacity: ops with no free wire 3085 of 24615
+holder moves: 0 (5.7s)
+written; Toffoli-class ops removed 2, new bits 0
+  check seed 0 final state and Z-phase equal: True
+  check seed 1 final state and Z-phase equal: True
+  check seed 2 final state and Z-phase equal: True
+  check seed 3 final state and Z-phase equal: True
+  every Z_POW sees the parent value: True
+CHECK PASS saved Toffolis 2 14.5 s

@@ -1,0 +1,53 @@
+{
+  "status": "COMPILED_FROM_TEXT_NOT_YET_PROVED_OR_QUALIFIED",
+  "source_kmx": "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/final/final_text.kmx",
+  "source_kmx_sha256": "4c04a181c7d29440ddd15498097e428606e584015fe4a8cc3259218becdaba16",
+  "provenance": {},
+  "Q": 46,
+  "exact_native_expectation": {
+    "status": "EXACT_EXPECTATION_FROM_CLASSICAL_GUARDS",
+    "assumptions": [
+      "Every active HMR measures a computational-basis wire and has a fair independent outcome.",
+      "Conditional costs count instruction execution, independently of quantum control values."
+    ],
+    "accounting": "exact Boolean guards; GF2-rank enumeration of affine leaves",
+    "rank_cap": 12,
+    "maximum_rank_used": 7,
+    "syntactic_measurements": 1298,
+    "static": {
+      "toffoli_like": 1600,
+      "T": 3,
+      "generic_rotations": 33
+    },
+    "mean": {
+      "toffoli_like": "193609/128",
+      "T": "3",
+      "generic_rotations": "33"
+    },
+    "mean_numeric": {
+      "toffoli_like": 1512.5703125,
+      "T": 3.0,
+      "generic_rotations": 33.0
+    },
+    "mean_Toffoli_plus_T_quarter": "193705/128",
+    "independent_condition_depth_not_assumed": true,
+    "official_verified": false
+  },
+  "cost_model": {
+    "Q": 46,
+    "toffoli_like": 1512.5703125,
+    "T": 3.0,
+    "generic_rotations": 33.0,
+    "rotation_charge": 230.84805946161188,
+    "per_shot": 1744.168371961612,
+    "modelled_cost": 80231.74511023414,
+    "label": "modelled from exact gate expectation; margin assumed unchanged; not measured"
+  },
+  "actual_HMR_variables": 1298,
+  "native_operations": 34797,
+  "kmb_sha256": "934aa9853d5c4463732e4d80d39d1edf46d7ea7408b09b20f2d4effcdc3b7a4c",
+  "native_text_sha256": "4c04a181c7d29440ddd15498097e428606e584015fe4a8cc3259218becdaba16",
+  "seconds": 0.8875625629998467,
+  "official_verifier": false,
+  "no_submission": true
+}

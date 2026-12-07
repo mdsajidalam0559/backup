@@ -1,0 +1,32 @@
+[
+ {
+  "chain": [
+   9146,
+   9851
+  ],
+  "gates": [
+   "CCX q11 q6 q8",
+   "CCX q6 q10 q38"
+  ],
+  "hops": 0,
+  "holders": [
+   "q42"
+  ],
+  "expected_toffoli_saving": 1
+ },
+ {
+  "chain": [
+   5591,
+   5693
+  ],
+  "gates": [
+   "CCX q10 q11 q13",
+   "CCX q10 q11 q13"
+  ],
+  "hops": 0,
+  "holders": [
+   "q43"
+  ],
+  "expected_toffoli_saving": 1
+ }
+]

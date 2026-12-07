@@ -1,0 +1,59 @@
+[{"stream_name":"stdout","time":1.54066773,"data":"verifiers at /kaggle/input/google-verifiable-quantum-circuit-compilation/verifiers\n"}
+,{"stream_name":"stdout","time":29.736211236,"data":"start f=46.911489669107 g=[2.96023299e-07 2.96072189e-07 2.97908764e-09] KKT y=[0.02184074 3.41882781 5.70027696] |grad f|=3.221e+03 |KKT res|=6.818e-01\n"}
+,{"stream_name":"stdout","time":281.897721994,"data":"outer 0: f=46.911486153897 g=[-3.64136987e-09  1.29663382e-06 -9.67961191e-08] y=[0.02184074 3.41882781 5.70027696] mu=[10000. 10000. 10000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 252s\n"}
+,{"stream_name":"stdout","time":285.853479325,"data":"   restored: f=46.911490209135 g=[-5.00022801e-10 -4.99999486e-10 -1.86068938e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":536.633944882,"data":"outer 1: f=46.911487079515 g=[-2.03660669e-08  9.93706521e-07 -9.91644433e-08] y=[0.02180433 3.43179415 5.699309  ] mu=[10000. 10000. 10000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 251s\n"}
+,{"stream_name":"stdout","time":539.654247617,"data":"   restored: f=46.911490011910 g=[-2.41016429e-10 -4.88468821e-10 -1.86068938e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":791.267947428,"data":"outer 2: f=46.911489634873 g=[-2.89369864e-08 -6.56183754e-08  6.56178067e-08] y=[0.02160067 3.44173121 5.69831735] mu=[ 10000. 100000.  10000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 252s\n"}
+,{"stream_name":"stdout","time":794.329995318,"data":"   restored: f=46.911489784147 g=[-5.00073094e-10 -5.00000708e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1053.942620906,"data":"outer 3: f=46.911489462440 g=[ 4.69123871e-08  8.88828628e-08 -4.99172392e-09] y=[0.0213113  3.43516937 5.69897353] mu=[ 10000. 100000. 100000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 260s\n"}
+,{"stream_name":"stdout","time":1057.01680903,"data":"   restored: f=46.911489743791 g=[-5.00682718e-10 -4.99909669e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1257.146863761,"data":"outer 4: f=46.911489745604 g=[-2.19058005e-09  2.66767852e-09 -3.66749964e-09] y=[0.02178042 3.44405766 5.69847436] mu=[ 100000. 1000000.  100000.] nit=220 ABNORMAL:  200s\n"}
+,{"stream_name":"stdout","time":1260.104363989,"data":"   restored: f=46.911489735677 g=[-4.99993380e-10 -5.00000263e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1285.776189491,"data":"outer 5: f=46.911489727110 g=[ 6.19263307e-10  2.90348856e-09 -5.75217651e-10] y=[0.02156136 3.44672534 5.69810761] mu=[ 100000. 1000000.  100000.] nit=1 ABNORMAL:  26s\n"}
+,{"stream_name":"stdout","time":1288.823440916,"data":"   restored: f=46.911489735679 g=[-4.99968067e-10 -5.00000485e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1349.588764631,"data":"outer 6: f=46.911489624528 g=[-1.03990039e-10 -2.42338150e-09  2.06232849e-08] y=[0.02162329 3.44962883 5.69805009] mu=[ 1000000. 10000000.   100000.] nit=11 ABNORMAL:  61s\n"}
+,{"stream_name":"stdout","time":1352.598473401,"data":"   restored: f=46.911489735502 g=[-5.00004371e-10 -4.99998598e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1388.139057779,"data":"outer 7: f=46.911489731983 g=[-3.24558824e-10 -3.84523158e-09  2.62620370e-09] y=[0.0215193  3.42539501 5.70011241] mu=[ 1000000. 10000000.  1000000.] nit=5 ABNORMAL:  36s\n"}
+,{"stream_name":"stdout","time":1391.098838439,"data":"   restored: f=46.911489735504 g=[-5.01944708e-10 -4.99811081e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1403.192005949,"data":"outer 8: f=46.911489731983 g=[-3.24558824e-10 -3.84523158e-09  2.62620370e-09] y=[0.02119474 3.3869427  5.70273862] mu=[ 1000000. 10000000.  1000000.] nit=0 ABNORMAL:  12s\n"}
+,{"stream_name":"stdout","time":1406.162937825,"data":"   restored: f=46.911489735504 g=[-5.01944708e-10 -4.99811081e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1432.395457413,"data":"outer 9: f=46.911489703370 g=[ 7.66928743e-10  9.95308724e-09 -7.09822867e-10] y=[0.02087018 3.34849038 5.70536482] mu=[ 1000000. 10000000. 10000000.] nit=16 CONVERGENCE: RELATIVE REDUCTION OF F \u003c= FACTR*EPSMCH 26s\n"}
+,{"stream_name":"stdout","time":1436.391279746,"data":"   restored: f=46.911489735545 g=[-4.99975727e-10 -4.99999930e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1470.90739875,"data":"outer 10: f=46.911489732882 g=[6.07507378e-11 9.86000170e-11 9.78084280e-11] y=[0.02163711 3.44802125 5.69826659] mu=[1.e+07 1.e+08 1.e+07] nit=34 CONVERGENCE: RELATIVE REDUCTION OF F \u003c= FACTR*EPSMCH 35s\n"}
+,{"stream_name":"stdout","time":1473.919182983,"data":"   restored: f=46.911489735613 g=[-4.99850827e-10 -4.99959296e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1492.155517246,"data":"outer 11: f=46.911489733012 g=[6.54265531e-11 9.67921299e-11 7.59805552e-11] y=[0.02224462 3.45788126 5.69924468] mu=[1.e+07 1.e+08 1.e+08] nit=2 CONVERGENCE: RELATIVE REDUCTION OF F \u003c= FACTR*EPSMCH 18s\n"}
+,{"stream_name":"stdout","time":1495.113958721,"data":"   restored: f=46.911489735636 g=[-4.99800978e-10 -4.99952635e-10 -1.86068938e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912129945,"data":"start f=46.911489669107 g=[2.96023299e-07 2.96072189e-07 2.97908764e-09] KKT y=[0.02184074 3.41882781 5.70027696] |grad f|=3.221e+03 |KKT res|=6.818e-01\n"}
+,{"stream_name":"stdout","time":1495.912161335,"data":"outer 0: f=46.911486153897 g=[-3.64136987e-09  1.29663382e-06 -9.67961191e-08] y=[0.02184074 3.41882781 5.70027696] mu=[10000. 10000. 10000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 252s\n"}
+,{"stream_name":"stdout","time":1495.912168893,"data":"   restored: f=46.911490209135 g=[-5.00022801e-10 -4.99999486e-10 -1.86068938e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912173864,"data":"outer 1: f=46.911487079515 g=[-2.03660669e-08  9.93706521e-07 -9.91644433e-08] y=[0.02180433 3.43179415 5.699309  ] mu=[10000. 10000. 10000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 251s\n"}
+,{"stream_name":"stdout","time":1495.912179382,"data":"   restored: f=46.911490011910 g=[-2.41016429e-10 -4.88468821e-10 -1.86068938e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912184647,"data":"outer 2: f=46.911489634873 g=[-2.89369864e-08 -6.56183754e-08  6.56178067e-08] y=[0.02160067 3.44173121 5.69831735] mu=[ 10000. 100000.  10000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 252s\n"}
+,{"stream_name":"stdout","time":1495.912190106,"data":"   restored: f=46.911489784147 g=[-5.00073094e-10 -5.00000708e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912195524,"data":"outer 3: f=46.911489462440 g=[ 4.69123871e-08  8.88828628e-08 -4.99172392e-09] y=[0.0213113  3.43516937 5.69897353] mu=[ 10000. 100000. 100000.] nit=400 STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT 260s\n"}
+,{"stream_name":"stdout","time":1495.912201378,"data":"   restored: f=46.911489743791 g=[-5.00682718e-10 -4.99909669e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912206352,"data":"outer 4: f=46.911489745604 g=[-2.19058005e-09  2.66767852e-09 -3.66749964e-09] y=[0.02178042 3.44405766 5.69847436] mu=[ 100000. 1000000.  100000.] nit=220 ABNORMAL:  200s\n"}
+,{"stream_name":"stdout","time":1495.912211383,"data":"   restored: f=46.911489735677 g=[-4.99993380e-10 -5.00000263e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912216267,"data":"outer 5: f=46.911489727110 g=[ 6.19263307e-10  2.90348856e-09 -5.75217651e-10] y=[0.02156136 3.44672534 5.69810761] mu=[ 100000. 1000000.  100000.] nit=1 ABNORMAL:  26s\n"}
+,{"stream_name":"stdout","time":1495.91222107,"data":"   restored: f=46.911489735679 g=[-4.99968067e-10 -5.00000485e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912241158,"data":"outer 6: f=46.911489624528 g=[-1.03990039e-10 -2.42338150e-09  2.06232849e-08] y=[0.02162329 3.44962883 5.69805009] mu=[ 1000000. 10000000.   100000.] nit=11 ABNORMAL:  61s\n"}
+,{"stream_name":"stdout","time":1495.912245629,"data":"   restored: f=46.911489735502 g=[-5.00004371e-10 -4.99998598e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912249677,"data":"outer 7: f=46.911489731983 g=[-3.24558824e-10 -3.84523158e-09  2.62620370e-09] y=[0.0215193  3.42539501 5.70011241] mu=[ 1000000. 10000000.  1000000.] nit=5 ABNORMAL:  36s\n"}
+,{"stream_name":"stdout","time":1495.912253881,"data":"   restored: f=46.911489735504 g=[-5.01944708e-10 -4.99811081e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912257401,"data":"outer 8: f=46.911489731983 g=[-3.24558824e-10 -3.84523158e-09  2.62620370e-09] y=[0.02119474 3.3869427  5.70273862] mu=[ 1000000. 10000000.  1000000.] nit=0 ABNORMAL:  12s\n"}
+,{"stream_name":"stdout","time":1495.912261597,"data":"   restored: f=46.911489735504 g=[-5.01944708e-10 -4.99811081e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912265775,"data":"outer 9: f=46.911489703370 g=[ 7.66928743e-10  9.95308724e-09 -7.09822867e-10] y=[0.02087018 3.34849038 5.70536482] mu=[ 1000000. 10000000. 10000000.] nit=16 CONVERGENCE: RELATIVE REDUCTION OF F \u003c= FACTR*EPSMCH 26s\n"}
+,{"stream_name":"stdout","time":1495.91227025,"data":"   restored: f=46.911489735545 g=[-4.99975727e-10 -4.99999930e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.91227372,"data":"outer 10: f=46.911489732882 g=[6.07507378e-11 9.86000170e-11 9.78084280e-11] y=[0.02163711 3.44802125 5.69826659] mu=[1.e+07 1.e+08 1.e+07] nit=34 CONVERGENCE: RELATIVE REDUCTION OF F \u003c= FACTR*EPSMCH 35s\n"}
+,{"stream_name":"stdout","time":1495.912278153,"data":"   restored: f=46.911489735613 g=[-4.99850827e-10 -4.99959296e-10 -1.49689150e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912282831,"data":"outer 11: f=46.911489733012 g=[6.54265531e-11 9.67921299e-11 7.59805552e-11] y=[0.02224462 3.45788126 5.69924468] mu=[1.e+07 1.e+08 1.e+08] nit=2 CONVERGENCE: RELATIVE REDUCTION OF F \u003c= FACTR*EPSMCH 18s\n"}
+,{"stream_name":"stdout","time":1495.912286856,"data":"   restored: f=46.911489735636 g=[-4.99800978e-10 -4.99952635e-10 -1.86068938e-11] feasible=True\n"}
+,{"stream_name":"stdout","time":1495.912290741,"data":"\n"}
+,{"stream_name":"stderr","time":1499.048237428,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1499.048269347,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1499.504627502,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1499.504651582,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1500.65764248,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1502.118255595,"data":"[NbConvertApp] Writing 277720 bytes to __results__.html\n"}
+]

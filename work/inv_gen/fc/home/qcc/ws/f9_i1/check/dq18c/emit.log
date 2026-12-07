@@ -1,0 +1,13 @@
+fx xc applied: XC='DIV1' XT='MAIN' XTK=''
+S5LEND: lent q11; T5 q10 T7 q12 W3 q28 W4 q36 W5 q37; Cc 3; L 8; srcw [34, 32, 30, 28, 36, 37, None, None, None, None]; Rt [29, 27, 35, 31, 0, 1, 2, 3, 4, 1000000]
+S5LEND: un-add form game
+FC17 r24 undo: cap 39 live 37 C 2
+FC17 skipE row 24: undo kind mixed k=1 C 2 xccz 1
+S5LEND: lent q11; T5 q10 T7 q12 W3 q28 W4 q36 W5 q37; Cc 3; L 8; srcw [34, 32, 30, 28, 36, 37, None, None, None, None]; Rt [29, 27, 35, 31, 0, 1, 2, 3, 4, 1000000]
+S5LEND: un-add form game
+FC17 r24 undo: cap 39 live 37 C 2
+FC17 skipE row 24: undo kind mixed k=1 C 2 xccz 1
+m3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held
+m3: merged blocks [27][28, 29, 30] (n 11): forward 44.0 -> 42.0, 3 carries renamed, peak carries 4 + held
+R55 net: pairs 59, cap 3, model cost 99, held 19
+emit /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/qcc/ws/f9_i1/files/dq18c: sha 8358a08eecabd6ed3bc7 toffolis_exp 1401.88 static 1493 wires 40 peak 40 kmb qubits 40; w24 log [{'w22_lend': 28, 'dlow': 32, 'ands': 6}, {'w22_lend': 28, 'dlow': 32, 'ands': 6}]

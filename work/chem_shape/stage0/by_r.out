@@ -1,0 +1,50 @@
+== vectors>=1143, terms>=414, brot 7, L_ref 3304 / 3468 ==
+R= 1 (1,1143,414) vec=1143 terms=414 weights=473202  d3304=+265.82% d3468=+268.76%  outer=337 inner=31904 k2=4 Q=476 HB=77
+R= 2 (2,572,207) vec=1144 terms=414 weights=236808  d3304=+118.26% d3468=+121.09%  outer=337 inner=16404 k2=4 Q=458 HB=77
+R= 3 (3,381,138) vec=1143 terms=414 weights=157734  d3304=+67.10% d3468=+69.82%  outer=337 inner=11220 k2=4 Q=441 HB=77
+R= 4 (4,286,104) vec=1144 terms=416 weights=118976  d3304=+45.66% d3468=+48.38%  outer=337 inner=8679 k2=4 Q=440 HB=77
+R= 5 (5,229,83) vec=1145 terms=415 weights= 95035  d3304=+29.30% d3468=+31.92%  outer=337 inner=7333 k2=4 Q=423 HB=77
+R= 6 (6,191,69) vec=1146 terms=414 weights= 79074  d3304=+18.86% d3468=+21.47%  outer=337 inner=6022 k2=4 Q=423 HB=77
+R= 7 (7,164,60) vec=1148 terms=420 weights= 68880  d3304=+15.69% d3468=+18.30%  outer=338 inner=5623 k2=4 Q=423 HB=77
+R= 8 (8,143,52) vec=1144 terms=416 weights= 59488  d3304= +8.09% d3468=+10.70%  outer=337 inner=4703 k2=4 Q=422 HB=77
+R= 9 (9,127,46) vec=1143 terms=414 weights= 52578  d3304= +0.00% d3468= +2.50%  outer=337 inner=4213 k2=4 Q=405 HB=77
+R=10 (10,115,42) vec=1150 terms=420 weights= 48300  d3304= +0.21% d3468= +2.72%  outer=338 inner=4240 k2=4 Q=405 HB=77
+R=11 (11,104,38) vec=1144 terms=418 weights= 43472  d3304= -3.27% d3468= -0.77%  outer=338 inner=3783 k2=4 Q=405 HB=77
+R=12 (12,96,35) vec=1152 terms=420 weights= 40320  d3304= -3.28% d3468= -0.78%  outer=338 inner=3782 k2=4 Q=405 HB=77
+R=13 (13,88,32) vec=1144 terms=416 weights= 36608  d3304= -6.81% d3468= -4.31%  outer=337 inner=3320 k2=4 Q=405 HB=77
+R=14 (14,82,30) vec=1148 terms=420 weights= 34440  d3304= -6.70% d3468= -4.20%  outer=338 inner=3334 k2=4 Q=405 HB=77
+R=15 (15,77,28) vec=1155 terms=420 weights= 32340  d3304= -9.98% d3468= -7.48%  outer=338 inner=2904 k2=4 Q=405 HB=77
+R=16 (16,72,26) vec=1152 terms=416 weights= 29952  d3304=-10.23% d3468= -7.73%  outer=337 inner=2872 k2=4 Q=405 HB=77
+R=17 (17,68,25) vec=1156 terms=425 weights= 28900  d3304= -9.66% d3468= -7.15%  outer=341 inner=2914 k2=4 Q=406 HB=77
+R=18 (18,64,23) vec=1152 terms=414 weights= 26496  d3304=-13.88% d3468=-11.47%  outer=337 inner=2828 k2=4 Q=390 HB=77
+R=19 (19,61,22) vec=1159 terms=418 weights= 25498  d3304=-17.30% d3468=-14.91%  outer=338 inner=2418 k2=4 Q=387 HB=78
+R=20 (20,58,21) vec=1160 terms=420 weights= 24360  d3304=-17.28% d3468=-14.89%  outer=338 inner=2421 k2=4 Q=387 HB=78
+R=21 (21,55,20) vec=1155 terms=420 weights= 23100  d3304=-17.54% d3468=-15.15%  outer=338 inner=2415 k2=4 Q=387 HB=77
+R=22 (22,52,19) vec=1144 terms=418 weights= 21736  d3304=-17.65% d3468=-15.26%  outer=338 inner=2400 k2=4 Q=387 HB=77
+R=23 (23,50,18) vec=1150 terms=414 weights= 20700  d3304=-17.83% d3468=-15.44%  outer=337 inner=2377 k2=4 Q=387 HB=77
+R=24 (24,48,18) vec=1152 terms=432 weights= 20736  d3304=-17.30% d3468=-14.91%  outer=342 inner=2445 k2=4 Q=387 HB=77
+== vectors>=1080, terms>=414, brot 7, L_ref 3304 / 3468 ==
+R= 1 (1,1080,414) vec=1080 terms=414 weights=447120  d3304=+249.33% d3468=+252.27%  outer=337 inner=30185 k2=4 Q=476 HB=73
+R= 2 (2,540,207) vec=1080 terms=414 weights=223560  d3304=+109.81% d3468=+112.64%  outer=337 inner=15544 k2=4 Q=458 HB=73
+R= 3 (3,360,138) vec=1080 terms=414 weights=149040  d3304=+62.49% d3468=+65.21%  outer=337 inner=10785 k2=4 Q=441 HB=73
+R= 4 (4,270,104) vec=1080 terms=416 weights=112320  d3304=+41.08% d3468=+43.80%  outer=337 inner=8247 k2=4 Q=440 HB=73
+R= 5 (5,216,83) vec=1080 terms=415 weights= 89640  d3304=+24.94% d3468=+27.55%  outer=337 inner=6905 k2=4 Q=423 HB=73
+R= 6 (6,180,69) vec=1080 terms=414 weights= 74520  d3304=+17.73% d3468=+20.34%  outer=337 inner=6000 k2=4 Q=423 HB=73
+R= 7 (7,155,60) vec=1085 terms=420 weights= 65100  d3304=+11.24% d3468=+13.85%  outer=338 inner=5185 k2=4 Q=423 HB=73
+R= 8 (8,135,52) vec=1080 terms=416 weights= 56160  d3304= +7.01% d3468= +9.62%  outer=337 inner=4687 k2=4 Q=422 HB=73
+R= 9 (9,120,46) vec=1080 terms=414 weights= 49680  d3304= -1.02% d3468= +1.48%  outer=337 inner=4199 k2=4 Q=405 HB=73
+R=10 (10,108,42) vec=1080 terms=420 weights= 45360  d3304= -4.01% d3468= -1.51%  outer=338 inner=3806 k2=4 Q=405 HB=73
+R=11 (11,99,38) vec=1089 terms=418 weights= 41382  d3304= -4.26% d3468= -1.76%  outer=338 inner=3773 k2=4 Q=405 HB=73
+R=12 (12,90,35) vec=1080 terms=420 weights= 37800  d3304= -7.49% d3468= -4.99%  outer=338 inner=3350 k2=4 Q=405 HB=73
+R=13 (13,84,32) vec=1092 terms=416 weights= 34944  d3304= -7.79% d3468= -5.29%  outer=337 inner=3312 k2=4 Q=405 HB=73
+R=14 (14,78,30) vec=1092 terms=420 weights= 32760  d3304=-10.88% d3468= -8.38%  outer=338 inner=2906 k2=4 Q=405 HB=73
+R=15 (15,72,28) vec=1080 terms=420 weights= 30240  d3304=-10.97% d3468= -8.47%  outer=338 inner=2894 k2=4 Q=405 HB=73
+R=16 (16,68,26) vec=1088 terms=416 weights= 28288  d3304=-11.21% d3468= -8.70%  outer=337 inner=2864 k2=4 Q=405 HB=73
+R=17 (17,64,25) vec=1088 terms=425 weights= 27200  d3304=-14.28% d3468=-11.87%  outer=341 inner=2889 k2=4 Q=390 HB=73
+R=18 (18,60,23) vec=1080 terms=414 weights= 24840  d3304=-18.55% d3468=-16.16%  outer=337 inner=2398 k2=4 Q=387 HB=73
+R=19 (19,57,22) vec=1083 terms=418 weights= 23826  d3304=-18.46% d3468=-16.06%  outer=338 inner=2410 k2=4 Q=387 HB=73
+R=20 (20,54,21) vec=1080 terms=420 weights= 22680  d3304=-18.43% d3468=-16.04%  outer=338 inner=2413 k2=4 Q=387 HB=73
+R=21 (21,52,20) vec=1092 terms=420 weights= 21840  d3304=-18.46% d3468=-16.07%  outer=338 inner=2409 k2=4 Q=387 HB=73
+R=22 (22,50,19) vec=1100 terms=418 weights= 20900  d3304=-18.35% d3468=-15.96%  outer=338 inner=2394 k2=4 Q=387 HB=74
+R=23 (23,47,18) vec=1081 terms=414 weights= 19458  d3304=-21.81% d3468=-19.42%  outer=337 inner=1951 k2=4 Q=387 HB=73
+R=24 (24,45,18) vec=1080 terms=432 weights= 19440  d3304=-21.41% d3468=-19.02%  outer=342 inner=2001 k2=4 Q=387 HB=73

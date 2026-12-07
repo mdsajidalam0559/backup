@@ -1,0 +1,118 @@
+rot range 13354 16044 tof at 639 707
+    0 tof   28 + 28  w min 0 mean 28.2 max 37  n37  59
+  500 tof   54 + 26  w min 28 mean 31.9 max 34  n37   0
+ 1000 tof   81 + 27  w min 28 mean 31.7 max 35  n37   0
+ 1500 tof  105 + 24  w min 28 mean 32.4 max 37  n37  24
+ 2000 tof  130 + 25  w min 28 mean 29.6 max 30  n37   0
+ 2500 tof  156 + 26  w min 28 mean 31.0 max 33  n37   0
+ 3000 tof  186 + 30  w min 33 mean 34.6 max 35  n37   0
+ 3500 tof  221 + 35  w min 33 mean 34.4 max 35  n37   0
+ 4000 tof  253 + 32  w min 31 mean 33.5 max 35  n37   0
+ 4500 tof  273 + 20  w min 32 mean 33.6 max 34  n37   0
+ 5000 tof  296 + 23  w min 32 mean 33.5 max 34  n37   0
+ 5500 tof  321 + 25  w min 32 mean 33.5 max 34  n37   0
+ 6000 tof  356 + 35  w min 32 mean 34.4 max 35  n37   0
+ 6500 tof  380 + 24  w min 32 mean 33.5 max 35  n37   0
+ 7000 tof  411 + 31  w min 31 mean 34.7 max 37  n37  79
+ 7500 tof  444 + 33  w min 35 mean 36.0 max 37  n37 136
+ 8000 tof  482 + 38  w min 35 mean 36.0 max 37  n37 116
+ 8500 tof  524 + 42  w min 35 mean 36.1 max 37  n37 136
+ 9000 tof  563 + 39  w min 35 mean 36.0 max 37  n37 116
+ 9500 tof  604 + 41  w min 35 mean 35.8 max 37  n37 113
+10000 tof  611 +  7  w min 35 mean 36.1 max 37  n37 113
+10500 tof  611 +  0  w min 34 mean 34.2 max 35  n37   0
+11000 tof  611 +  0  w min 34 mean 34.0 max 34  n37   0
+11500 tof  617 +  6  w min 34 mean 36.1 max 37  n37  44
+12000 tof  619 +  2  w min 35 mean 36.1 max 37  n37 125
+12500 tof  623 +  4  w min 35 mean 36.0 max 37  n37 220
+13000 tof  647 + 24  w min 35 mean 35.9 max 37  n37  74
+13500 tof  666 + 19  w min 35 mean 36.3 max 37  n37 237
+14000 tof  679 + 13  w min 35 mean 35.8 max 37  n37 149
+14500 tof  691 + 12  w min 35 mean 36.2 max 37  n37 200
+15000 tof  697 +  6  w min 35 mean 36.2 max 37  n37 165
+15500 tof  706 +  9  w min 35 mean 36.4 max 37  n37 267
+16000 tof  713 +  7  w min 36 mean 36.1 max 37  n37  34
+16500 tof  725 + 12  w min 34 mean 35.6 max 36  n37   0
+17000 tof  737 + 12  w min 34 mean 36.0 max 37  n37 212
+17500 tof  739 +  2  w min 34 mean 34.0 max 34  n37   0
+18000 tof  742 +  3  w min 34 mean 34.1 max 35  n37   0
+18500 tof  753 + 11  w min 34 mean 35.9 max 37  n37 185
+19000 tof  766 + 13  w min 34 mean 36.1 max 37  n37 150
+19500 tof  779 + 13  w min 34 mean 36.1 max 37  n37 194
+20000 tof  793 + 14  w min 34 mean 35.9 max 37  n37 136
+20500 tof  809 + 16  w min 34 mean 36.0 max 37  n37 174
+21000 tof  824 + 15  w min 34 mean 36.0 max 37  n37 171
+21500 tof  839 + 15  w min 34 mean 35.9 max 37  n37 151
+22000 tof  854 + 15  w min 34 mean 36.0 max 37  n37 169
+22500 tof  868 + 14  w min 34 mean 36.0 max 37  n37 175
+23000 tof  884 + 16  w min 34 mean 35.9 max 37  n37 148
+23500 tof  898 + 14  w min 34 mean 35.9 max 37  n37 144
+24000 tof  913 + 15  w min 34 mean 36.1 max 37  n37 137
+24500 tof  929 + 16  w min 34 mean 36.0 max 37  n37 148
+25000 tof  945 + 16  w min 34 mean 35.9 max 37  n37 142
+25500 tof  961 + 16  w min 34 mean 35.9 max 37  n37 134
+26000 tof  977 + 16  w min 34 mean 35.9 max 37  n37 141
+26500 tof  994 + 17  w min 34 mean 35.8 max 37  n37 146
+27000 tof  994 +  0  w min 34 mean 34.0 max 34  n37   0
+27500 tof  994 +  0  w min 34 mean 34.0 max 34  n37   0
+28000 tof  994 +  0  w min 34 mean 34.0 max 34  n37   0
+28500 tof  999 +  5  w min 34 mean 34.8 max 37  n37  98
+29000 tof 1001 +  2  w min 35 mean 35.6 max 37  n37 125
+29500 tof 1001 +  0  w min 35 mean 35.0 max 35  n37   0
+30000 tof 1009 +  8  w min 34 mean 35.4 max 37  n37  72
+30500 tof 1013 +  4  w min 34 mean 34.4 max 37  n37  21
+31000 tof 1014 +  1  w min 34 mean 34.1 max 35  n37   0
+31500 tof 1022 +  8  w min 34 mean 35.8 max 37  n37 155
+32000 tof 1038 + 16  w min 34 mean 35.5 max 37  n37  70
+32500 tof 1057 + 19  w min 34 mean 35.8 max 37  n37 162
+33000 tof 1065 +  8  w min 33 mean 34.6 max 37  n37  44
+33500 tof 1081 + 16  w min 29 mean 33.2 max 37  n37  21
+34000 tof 1089 +  8  w min 32 mean 34.4 max 37  n37  78
+34500 tof 1101 + 12  w min 29 mean 31.9 max 37  n37  15
+35000 tof 1111 + 10  w min 29 mean 33.9 max 37  n37  51
+35500 tof 1128 + 17  w min 33 mean 35.7 max 37  n37 171
+36000 tof 1141 + 13  w min 31 mean 34.6 max 37  n37  93
+36500 tof 1150 +  9  w min 29 mean 33.5 max 37  n37  92
+37000 tof 1165 + 15  w min 29 mean 33.4 max 37  n37  10
+37500 tof 1175 + 10  w min 29 mean 34.4 max 37  n37 173
+38000 tof 1184 +  9  w min 29 mean 34.2 max 37  n37 127
+38500 tof 1193 +  9  w min 29 mean 33.9 max 37  n37 131
+39000 tof 1206 + 13  w min 29 mean 33.4 max 37  n37 100
+39500 tof 1216 + 10  w min 29 mean 34.1 max 37  n37 134
+40000 tof 1226 + 10  w min 29 mean 34.3 max 37  n37 140
+40500 tof 1232 +  6  w min 28 mean 33.6 max 37  n37  99
+41000 tof 1244 + 12  w min 31 mean 32.0 max 34  n37   0
+41500 tof 1250 +  6  w min 31 mean 31.5 max 34  n37   0
+42000 tof 1256 +  6  w min 31 mean 33.4 max 37  n37 161
+42500 tof 1257 +  1  w min 36 mean 36.2 max 37  n37  90
+43000 tof 1258 +  1  w min 36 mean 36.1 max 37  n37  70
+43500 tof 1262 +  4  w min 36 mean 36.5 max 37  n37 263
+44000 tof 1262 +  0  w min 36 mean 36.0 max 36  n37   0
+44500 tof 1264 +  2  w min 35 mean 35.7 max 36  n37   0
+45000 tof 1266 +  2  w min 32 mean 34.5 max 35  n37   0
+45500 tof 1279 + 13  w min 31 mean 34.4 max 37  n37  44
+46000 tof 1291 + 12  w min 31 mean 34.3 max 37  n37  92
+46500 tof 1307 + 16  w min 31 mean 34.6 max 37  n37  61
+47000 tof 1320 + 13  w min 31 mean 34.6 max 37  n37 102
+47500 tof 1333 + 13  w min 31 mean 34.5 max 37  n37  71
+48000 tof 1346 + 13  w min 31 mean 34.3 max 37  n37  93
+48500 tof 1357 + 11  w min 28 mean 34.2 max 37  n37 103
+49000 tof 1367 + 10  w min 27 mean 32.3 max 37  n37  81
+49500 tof 1379 + 12  w min 26 mean 31.5 max 36  n37   0
+50000 tof 1395 + 16  w min 26 mean 31.3 max 35  n37   0
+50500 tof 1407 + 12  w min 26 mean 32.2 max 36  n37   0
+51000 tof 1418 + 11  w min 26 mean 32.6 max 36  n37   0
+51500 tof 1434 + 16  w min 26 mean 30.8 max 34  n37   0
+52000 tof 1447 + 13  w min 26 mean 30.2 max 33  n37   0
+52500 tof 1462 + 15  w min 26 mean 28.9 max 32  n37   0
+53000 tof 1479 + 17  w min 26 mean 30.2 max 31  n37   0
+53500 tof 1501 + 22  w min 31 mean 33.8 max 34  n37   0
+54000 tof 1509 +  8  w min 30 mean 32.0 max 36  n37   0
+54500 tof 1509 +  0  w min 26 mean 27.3 max 30  n37   0
+55000 tof 1515 +  6  w min 26 mean 30.8 max 34  n37   0
+55500 tof 1515 +  0  w min 32 mean 32.8 max 36  n37   0
+56000 tof 1530 + 15  w min 36 mean 36.4 max 37  n37 203
+56500 tof 1544 + 14  w min 36 mean 37.0 max 37  n37 486
+57000 tof 1544 +  0  w min 33 mean 33.6 max 37  n37  54
+57500 tof 1553 +  9  w min 22 mean 32.7 max 34  n37   0
+58000 tof 1553 +  0  w min 22 mean 22.0 max 22  n37   0

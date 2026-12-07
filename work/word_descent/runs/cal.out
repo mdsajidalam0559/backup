@@ -1,0 +1,4 @@
+src /home/sajid/Work/google_quantum_ai/external/r29_goodpjw/unz/dfthcsos/submission.npz batches [9, 10] steps [-8, -4, -2, 2, 4, 8] K 12 filt None base {'leff': 46.91426562414372, 'e1': 0.019999999959999865, 'e2': 0.019999999961920853, 'gap': 3.914898000020912, 'Lam': 283.05651199487727} y [0.06510112 4.35806291 5.61656023] L0 29.349169212959
+round 0: cands 54672 neg 678 acc 12 pred -1.098e-03 actual -7.605e-04 L 29.348408735 (total -7.604778e-04) leff@fixedW 46.914543277 changed words 12 55s
+round 1: cands 54673 neg 613 acc 12 pred -8.129e-04 actual -6.286e-04 L 29.347780176 (total -1.389037e-03) leff@fixedW 46.911407496 changed words 20 54s
+round 2: cands 54675 neg 582 acc 12 pred -6.174e-04 actual -4.138e-04 L 29.347366402 (total -1.802811e-03) leff@fixedW 46.910801885 changed words 32 55s

@@ -1,0 +1,6 @@
+simulated 3.8 s
+ops with no free zero wire (46-wide): 2407 of 24615
+affine rank at 97 sampled 46-wide ops: min 32 mean 37.57 max 38 (46 = no CNOT-freeable wire)
+sample links (affine-equivalent product pairs): 637 20.9 s
+links whose interval keeps >= 1 zero wire throughout: 2 of 637
+done 20.9 s

@@ -1,0 +1,15 @@
+batch 0: words with a negative move 5  independent sum -6.488e-06  top-12 pred -5.729e-06 actual -5.347e-06  47s
+batch 1: words with a negative move 44  independent sum -2.962e-04  top-12 pred -2.452e-04 actual -2.382e-04  45s
+batch 2: words with a negative move 39  independent sum -2.615e-04  top-12 pred -1.991e-04 actual -1.883e-04  47s
+batch 3: words with a negative move 185  independent sum -1.283e-03  top-12 pred -5.680e-04 actual -4.139e-04  44s
+batch 4: words with a negative move 151  independent sum -8.108e-04  top-12 pred -3.296e-04 actual -2.497e-04  46s
+batch 5: words with a negative move 26  independent sum -1.777e-04  top-12 pred -1.628e-04 actual -9.493e-05  46s
+batch 6: words with a negative move 114  independent sum -8.227e-04  top-12 pred -3.676e-04 actual -2.500e-04  46s
+batch 7: words with a negative move 118  independent sum -1.040e-03  top-12 pred -4.860e-04 actual -5.554e-04  45s
+batch 8: words with a negative move 179  independent sum -1.834e-03  top-12 pred -6.858e-04 actual -4.324e-04  45s
+batch 9: words with a negative move 188  independent sum -1.082e-03  top-12 pred -3.863e-04 actual -3.760e-04  43s
+batch 10: words with a negative move 113  independent sum -7.221e-04  top-12 pred -3.527e-04 actual -3.226e-04  45s
+batch 11: words with a negative move 143  independent sum -7.561e-04  top-12 pred -3.154e-04 actual -2.548e-04  45s
+batch 12: words with a negative move 133  independent sum -9.127e-04  top-12 pred -3.484e-04 actual 7.672e-06  45s
+batch 13: words with a negative move 165  independent sum -1.225e-03  top-12 pred -4.147e-04 actual -2.977e-04  40s
+batch 14: words with a negative move 197  independent sum -1.365e-03  top-12 pred -4.954e-04 actual -3.180e-04  39s

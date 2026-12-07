@@ -1,0 +1,4 @@
+seat I1 (session quantum-f9), 2026-11-23T12:17Z: bash tools/f9_i1_stack.sh q18 dq18c /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/invsqrt/prog/dq18c.staged.json  (S5LEND=1, b312 carry 1)
+  = FC's hold pipeline on a copy of /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/qcc/ws/invsqrt_fc/s18/srcM + S5's generator patch (q11 lent in H1's word un-add) + the program /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/qcc/ws/f9_i1/prog/dq18c.prog.json
+  exact proof against /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/qcc/ws/s5/inv_h1end/best/b196lend/invsqrt.kmx: 1 CHECK PASS line(s), log /home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/qcc/ws/f9_i1/check/dq18c/proof.log
+  sha256 c639a045edc88aedbe87a7befb716ae89fa3e2ad3227e3b3568787d7b104745c

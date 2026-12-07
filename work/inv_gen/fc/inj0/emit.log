@@ -1,0 +1,42 @@
+fx xc applied: XC='DIV1' XT='MAIN' XTK=''
+INJ: F3 wire 25 -> Z[0] wire 33 (F1=5)
+INJ: F3 wire 25 -> Z[0] wire 33 (F1=5)
+INJ: F3 wire 25 -> Z[0] wire 33 (F1=5)
+Traceback (most recent call last):
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/home/Quantum/tools/r64_inv_stack_xcrun.py", line 45, in <module>
+    R.main()
+    ~~~~~~^^
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fw_fcpolrun.py", line 112, in main
+    c, regs = F8.build_full(cfg, [int(t) for t in a["ang"]], [int(t) for t in a["feat"]])
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fk_w24ret.py", line 405, in build_full
+    c, regs = ob(cfg, ang, feat)
+              ~~^^^^^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc_g8.py", line 1878, in build_full
+    rel = relations(cfg)
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc_g8.py", line 1484, in relations
+    r3, _ = derive_relations(dict(cfg, _rel1=r1, _rel2=r2), "main")
+            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc_g8.py", line 1435, in derive_relations
+    c, regs = build(cfg, ["root", "centre", "div1", "div2", "main"], relations=rel12)
+              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fk_w24ret.py", line 395, in build
+    return obuild(*a, **kw)
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc_g8.py", line 1570, in build
+    regs["word"], regs["rest"] = st_main(c, regs["U"], v, cfg)
+                                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc2_patch_h1c.py", line 2017, in st_main_h1c
+    c0 = stage(F8, c, U, cfg_)
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc2_patch_h1c.py", line 1461, in stage
+    _sw1_pre = _sword_g0(F8, c, o, T, R, s, nb, lits, tog, tstate, par, first=True)
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc2_patch_h1c.py", line 889, in _sword_g0
+    k_f = table(bw)
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fc2_patch_h1c.py", line 826, in table
+    k_ += CP.emit(c, pg, list(zin) + [bw_[d] for d in given], [bw_[q_] for q_ in bs_],
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  max(1, c.cap - c.live))
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/inv_gen/fc/src_inj/invsqrt_fw_chiprog.py", line 499, in emit
+    assert sched is not None, "no schedule within %d temporaries" % budget
+           ^^^^^^^^^^^^^^^^^
+AssertionError: no schedule within 1 temporaries

@@ -1,0 +1,2 @@
+compiled 321aff83636214196daa9cbc9dcc9c5e12a155bcff8d9989e98b8cee40935177 {'Q': 46, 'toffoli_like': 1511.5703125, 'T': 1.0, 'generic_rotations': 33.0, 'rotation_charge': 230.84805946161188, 'per_shot': 1742.668371961612, 'modelled_cost': 80162.74511023414, 'label': 'modelled from exact gate expectation; margin assumed unchanged; not measured'}
+proof PASS_EXACT_NATIVE_TEXT_ALL_REQUESTED_INPUTS_ALL_HMR_TRANSCRIPTS 3133452 HMR 1297 321aff83636214196daa9cbc9dcc9c5e12a155bcff8d9989e98b8cee40935177

@@ -1,0 +1,17 @@
+== discrete trim (8,143,44) -> (8,142,44); start 20.0000 mHa
+  sweep 0: B=142, after w refit 26.3975 mHa
+  placement: 15 rows changed l; 13 rows re-rounded for code T
+  before code repair: 26.3975 mHa; codes {'T': 0, 'C1': [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74], 'C2': [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], 'C3': [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], 'ok': False}
+  after code repair: 32.0911 mHa
+  w refit: 30.5506 mHa
+  polish start 30.5506 mHa
+  round 0: overshoot, max_apply -> 100
+  round 1: overshoot, max_apply -> 33
+  round 2: overshoot, max_apply -> 11
+  round 3: overshoot, max_apply -> 10
+  round 4: overshoot, max_apply -> 10
+  round 5: overshoot, max_apply -> 10
+  round 6: overshoot, max_apply -> 10
+  round 7: overshoot, max_apply -> 10
+  round 8: overshoot, max_apply -> 10
+  round 9: overshoot, max_apply -> 10

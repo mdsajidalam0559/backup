@@ -1,0 +1,1483 @@
+{
+  "status": "EMITTED_VARIANT_NOT_YET_PROVED_OR_QUALIFIED",
+  "name": "s15k7araw",
+  "base": "candidate10 generator, unmodified pinned sources",
+  "patch": [
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_fwd_narrow.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_w47_body.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_endpoint_v9e2.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_hret_sat_s15k7a.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_seedinv.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_coefdisp.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_coef2_q46.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_h2ret.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_proddisp.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_donor_first60.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_ld_first20_56b8.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_second46_c19_70nb1.py",
+    "/home/sajid/Work/google_quantum_ai/work/invsqrt_build.cECKSz/tree/patches/patch_q47_decoder_resynth2.py"
+  ],
+  "patch_sha256": [
+    "02971a4a1d062ec103a4351a6b41669ddf45356d80e97ad1578ea5d8c0b46b03",
+    "df4fed9fa3c5a89f2d593f3700a626d4cb3edc70405ec9b5770ed218d4bf9f98",
+    "9be1127f2b00e388bdab7fe03812c7bf892fd4c7c7c2d77b0d91fa0ba30dfe55",
+    "c812dedac413fed480f9477c3636d0ef837325802888480be65f1d5e5fa438f5",
+    "f6c520a83558d4d7158d24f0cbad7de60ab6f713cb4e29f8da8ce7ea7476852e",
+    "88e118ee571ee62c383d8a7208ad9ce54194f487614b0e19e0c1156f3d98e4b9",
+    "34e8cad04b77249fa08d273bbb242db821df422b8302e788ecccf520f1de7e00",
+    "db7c52b39fb5179f63f8b79b2b992050d35700fb3ed24140ad4695d14aa57996",
+    "ca777aa17d1edb1201dfdd7f867604a9ba186b6ec261a4bb7d5087e21f38ba9b",
+    "03abe3a135807c2c97661739373b5206490fc299a89e75359318c4741ffcbeb0",
+    "80757764cbc2fa9b06573bb62b4a8a4f28280eae8198eb9dad3600bb4cdef6c4",
+    "d0061d451a9897ed8a778df11e9e232dba2ba08439300ca8f1e05c4717331045",
+    "723bbf8ce59f99ab7fc5ec4b59c09a849765742696c973723946f909581293b2"
+  ],
+  "postpass": null,
+  "postpass_report": null,
+  "Q": 46,
+  "exact_native_expectation": {
+    "status": "EXACT_EXPECTATION_FROM_CLASSICAL_GUARDS",
+    "assumptions": [
+      "Every active HMR measures a computational-basis wire and has a fair independent outcome.",
+      "Conditional costs count instruction execution, independently of quantum control values."
+    ],
+    "accounting": "exact Boolean guards; GF2-rank enumeration of affine leaves",
+    "rank_cap": 12,
+    "maximum_rank_used": 7,
+    "syntactic_measurements": 1293,
+    "static": {
+      "toffoli_like": 1607,
+      "T": 4,
+      "generic_rotations": 33
+    },
+    "mean": {
+      "toffoli_like": "194505/128",
+      "T": "4",
+      "generic_rotations": "33"
+    },
+    "mean_numeric": {
+      "toffoli_like": 1519.5703125,
+      "T": 4.0,
+      "generic_rotations": 33.0
+    },
+    "mean_Toffoli_plus_T_quarter": "194633/128",
+    "independent_condition_depth_not_assumed": true,
+    "official_verified": false
+  },
+  "cost_model": {
+    "Q": 46,
+    "toffoli_like": 1519.5703125,
+    "T": 4.0,
+    "generic_rotations": 33.0,
+    "rotation_charge": 230.84805946161188,
+    "per_shot": 1751.418371961612,
+    "modelled_cost": 80565.24511023414,
+    "label": "modelled from exact gate expectation; margin assumed unchanged; not measured"
+  },
+  "cuts": [
+    {
+      "name": "normalized",
+      "live_qubits": 26,
+      "peak_so_far": 37,
+      "instruction_cut": 605,
+      "owners": {
+        "n": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9",
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q21"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 51.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "consumed_root",
+      "live_qubits": 26,
+      "peak_so_far": 39,
+      "instruction_cut": 1634,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q21"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 147.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "body_entry",
+      "live_qubits": 26,
+      "peak_so_far": 39,
+      "instruction_cut": 1634,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q21"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 147.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "first_table",
+      "live_qubits": 42,
+      "peak_so_far": 46,
+      "instruction_cut": 5244,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q21"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q34",
+          "q36",
+          "q30",
+          "q32",
+          "q28",
+          "q35",
+          "q33",
+          "q31",
+          "q29",
+          "q26",
+          "q27",
+          "q37",
+          "q38"
+        ],
+        "H": [
+          "q39",
+          "q40",
+          "q41"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 203.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "first_coefficient",
+      "live_qubits": 44,
+      "peak_so_far": 46,
+      "instruction_cut": 5559,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "None"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q34",
+          "q36",
+          "q30",
+          "q32",
+          "q28",
+          "q35",
+          "q33",
+          "q31",
+          "q29",
+          "q26",
+          "q27",
+          "q37",
+          "q38"
+        ],
+        "H": [
+          "q39",
+          "q40",
+          "q41",
+          "q45",
+          "q21"
+        ],
+        "snapshot": [
+          "q44"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 247.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "first_metadata_retired",
+      "live_qubits": 38,
+      "peak_so_far": 46,
+      "instruction_cut": 5588,
+      "owners": {},
+      "cumulative_expected": {
+        "toffoli_like": 248.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "seed_ready",
+      "live_qubits": 44,
+      "peak_so_far": 46,
+      "instruction_cut": 5697,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "None"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8",
+          "q9"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q34",
+          "q36",
+          "q30",
+          "q32",
+          "q28",
+          "q35",
+          "q33",
+          "q31",
+          "q29",
+          "q26",
+          "q27",
+          "q37",
+          "q38"
+        ],
+        "seed": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 259.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "signed_product15",
+      "live_qubits": 44,
+      "peak_so_far": 46,
+      "instruction_cut": 6699,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q43"
+        ],
+        "P": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q34",
+          "q36",
+          "q30",
+          "q32",
+          "q28",
+          "q35",
+          "q33",
+          "q31",
+          "q29",
+          "q26",
+          "q27",
+          "q37",
+          "q38"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 363.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "coefficient_retired_for_divider",
+      "live_qubits": 31,
+      "peak_so_far": 46,
+      "instruction_cut": 6712,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q43"
+        ],
+        "P": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q7",
+          "q8"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 363.0,
+        "T": 0.0,
+        "generic_rotations": 0.0
+      }
+    },
+    {
+      "name": "divider_return",
+      "live_qubits": 31,
+      "peak_so_far": 46,
+      "instruction_cut": 17303,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "q15",
+          "q16",
+          "q17",
+          "q18",
+          "q19",
+          "q20",
+          "q43"
+        ],
+        "P": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1069.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "second_table",
+      "live_qubits": 43,
+      "peak_so_far": 46,
+      "instruction_cut": 21358,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "None",
+          "None",
+          "None",
+          "q18",
+          "None",
+          "q20",
+          "q43"
+        ],
+        "P": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q28"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q7"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1140.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "second_H3_ready",
+      "live_qubits": 44,
+      "peak_so_far": 46,
+      "instruction_cut": 21374,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "None",
+          "None",
+          "None",
+          "q18",
+          "None",
+          "q20",
+          "q43"
+        ],
+        "P": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q28"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q7",
+          "q42"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1141.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "second_a6_retired",
+      "live_qubits": 43,
+      "peak_so_far": 46,
+      "instruction_cut": 21375,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "None",
+          "None",
+          "None",
+          "q18",
+          "None",
+          "q20",
+          "None"
+        ],
+        "P": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q28"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q7",
+          "q42"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1141.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "second_coefficient",
+      "live_qubits": 44,
+      "peak_so_far": 46,
+      "instruction_cut": 21678,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "None",
+          "None",
+          "None",
+          "q18",
+          "None",
+          "q20",
+          "None"
+        ],
+        "P": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q43"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q7",
+          "q42",
+          "q43"
+        ],
+        "snapshot": [
+          "q28"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1184.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "second_metadata_retired",
+      "live_qubits": 43,
+      "peak_so_far": 46,
+      "instruction_cut": 21761,
+      "owners": {},
+      "cumulative_expected": {
+        "toffoli_like": 1184.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "inverse_product_data",
+      "live_qubits": 44,
+      "peak_so_far": 46,
+      "instruction_cut": 21763,
+      "owners": {
+        "v": [
+          "q10",
+          "q11",
+          "q12",
+          "q13",
+          "q14",
+          "None",
+          "None",
+          "None",
+          "q18",
+          "None",
+          "q20",
+          "None"
+        ],
+        "word": [
+          "q44",
+          "q41",
+          "q40",
+          "q39",
+          "q21",
+          "q45",
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q43"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q7"
+        ],
+        "snapshot": [
+          "q28"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1184.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "seed_cleared",
+      "live_qubits": 38,
+      "peak_so_far": 46,
+      "instruction_cut": 24192,
+      "owners": {
+        "v": [
+          "q39",
+          "q21",
+          "q12",
+          "q45",
+          "q14",
+          "None",
+          "None",
+          "None",
+          "q18",
+          "None",
+          "q20",
+          "None"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "D": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q43"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q40"
+        ],
+        "snapshot": [
+          "q28"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1317.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "coefficient_sources_restored",
+      "live_qubits": 41,
+      "peak_so_far": 46,
+      "instruction_cut": 24221,
+      "owners": {},
+      "cumulative_expected": {
+        "toffoli_like": 1320.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "A_restored",
+      "live_qubits": 40,
+      "peak_so_far": 46,
+      "instruction_cut": 24723,
+      "owners": {
+        "v": [
+          "q39",
+          "q21",
+          "q12",
+          "q45",
+          "q14",
+          "None",
+          "None",
+          "None",
+          "q18",
+          "None",
+          "q20",
+          "q41"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "A": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q43"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q40",
+          "q44",
+          "q34"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1356.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "raw_root_restored_with_paid_R",
+      "live_qubits": 45,
+      "peak_so_far": 46,
+      "instruction_cut": 26121,
+      "owners": {
+        "v": [
+          "q39",
+          "q21",
+          "q12",
+          "q45",
+          "q14",
+          "q41",
+          "q7",
+          "q11",
+          "q18",
+          "q8",
+          "q20",
+          "q13"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ],
+        "A": [
+          "q15",
+          "q16",
+          "q17",
+          "q19",
+          "q38",
+          "q37",
+          "q27",
+          "q26",
+          "q29",
+          "q31",
+          "q33",
+          "q35",
+          "q43"
+        ],
+        "H": [
+          "q32",
+          "q9",
+          "q40",
+          "q44",
+          "q34"
+        ],
+        "phase_snapshot": [
+          "q28"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1374.0,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "body_return",
+      "live_qubits": 26,
+      "peak_so_far": 46,
+      "instruction_cut": 33299,
+      "owners": {
+        "v": [
+          "q39",
+          "q21",
+          "q12",
+          "q45",
+          "q14",
+          "q41",
+          "q7",
+          "q11",
+          "q18",
+          "q8",
+          "q20",
+          "q13"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1380.3203125,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "body_restored",
+      "live_qubits": 26,
+      "peak_so_far": 46,
+      "instruction_cut": 33299,
+      "owners": {
+        "v": [
+          "q39",
+          "q21",
+          "q12",
+          "q45",
+          "q14",
+          "q41",
+          "q7",
+          "q11",
+          "q18",
+          "q8",
+          "q20",
+          "q13"
+        ],
+        "h": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1380.3203125,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "root_restored",
+      "live_qubits": 26,
+      "peak_so_far": 46,
+      "instruction_cut": 34512,
+      "owners": {
+        "n": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42",
+          "q39",
+          "q21",
+          "q12",
+          "q45",
+          "q14",
+          "q41",
+          "q7",
+          "q11",
+          "q18",
+          "q8",
+          "q20",
+          "q13"
+        ],
+        "flags": [
+          "q22",
+          "q23",
+          "q24",
+          "q25"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1476.3203125,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    },
+    {
+      "name": "logical_input_restored",
+      "live_qubits": 22,
+      "peak_so_far": 46,
+      "instruction_cut": 34767,
+      "owners": {
+        "x": [
+          "q0",
+          "q1",
+          "q2",
+          "q3",
+          "q4",
+          "q5",
+          "q6",
+          "q30",
+          "q36",
+          "q42",
+          "q39",
+          "q21",
+          "q12",
+          "q45",
+          "q14",
+          "q41",
+          "q7",
+          "q11",
+          "q18",
+          "q8",
+          "q20",
+          "q13"
+        ]
+      },
+      "cumulative_expected": {
+        "toffoli_like": 1519.5703125,
+        "T": 4.0,
+        "generic_rotations": 33.0
+      }
+    }
+  ],
+  "owner_trace": [
+    {
+      "label": "body_entry",
+      "live_owners": 26
+    },
+    {
+      "label": "first_table",
+      "live_owners": 42
+    },
+    {
+      "label": "first_coefficient",
+      "live_owners": 44
+    },
+    {
+      "label": "first_metadata_retired",
+      "live_owners": 38
+    },
+    {
+      "label": "seed_ready",
+      "live_owners": 44
+    },
+    {
+      "label": "signed_product15",
+      "live_owners": 44
+    },
+    {
+      "label": "coefficient_retired_for_divider",
+      "live_owners": 31
+    },
+    {
+      "label": "divider_return",
+      "live_owners": 31
+    },
+    {
+      "label": "second_table",
+      "live_owners": 43
+    },
+    {
+      "label": "second_H3_ready",
+      "live_owners": 44
+    },
+    {
+      "label": "second_a6_retired",
+      "live_owners": 43
+    },
+    {
+      "label": "second_coefficient",
+      "live_owners": 44
+    },
+    {
+      "label": "second_metadata_retired",
+      "live_owners": 43
+    },
+    {
+      "label": "inverse_product_data",
+      "live_owners": 44
+    },
+    {
+      "label": "seed_cleared",
+      "live_owners": 38
+    },
+    {
+      "label": "coefficient_sources_restored",
+      "live_owners": 41
+    },
+    {
+      "label": "A_restored",
+      "live_owners": 40
+    },
+    {
+      "label": "raw_root_restored_with_paid_R",
+      "live_owners": 45
+    },
+    {
+      "label": "body_return",
+      "live_owners": 26
+    }
+  ],
+  "final_Clifford_layout_swaps": [
+    [
+      "q30",
+      "q7"
+    ],
+    [
+      "q36",
+      "q8"
+    ],
+    [
+      "q42",
+      "q9"
+    ],
+    [
+      "q39",
+      "q10"
+    ],
+    [
+      "q21",
+      "q11"
+    ],
+    [
+      "q45",
+      "q13"
+    ],
+    [
+      "q41",
+      "q15"
+    ],
+    [
+      "q30",
+      "q16"
+    ],
+    [
+      "q21",
+      "q17"
+    ],
+    [
+      "q36",
+      "q19"
+    ],
+    [
+      "q45",
+      "q21"
+    ]
+  ],
+  "actual_HMR_variables": 1293,
+  "native_operations": 34778,
+  "kmb_sha256": "5bd8d9d39e577d7b7a009213325d29e44f44ae09a43cf0f8c30d37c4e926e085",
+  "native_text_sha256": "2c7409ab4141fe62a380b1cb74f6f8d850451ac2c2194832210cc77ff63f3d9f",
+  "emission_seconds": 11.81373566899947,
+  "official_verifier": false,
+  "no_submission": true
+}

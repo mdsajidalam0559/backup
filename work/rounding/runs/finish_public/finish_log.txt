@@ -1,0 +1,21 @@
+== runs/public_two_body.npz: shape (8,143,44); packed error_2 20.0000 mHa
+  W start: lambda_eff 46.916116 gap 3.914898003
+  W opt: lambda_eff 46.916116
+  one-body batch 14: error_1 (fixed part, rest continuous) 4.8246 mHa
+  one-body batch 13: error_1 (fixed part, rest continuous) 11.4779 mHa
+  one-body batch 12: error_1 (fixed part, rest continuous) 11.8031 mHa
+  one-body batch 11: error_1 (fixed part, rest continuous) 11.8975 mHa
+  one-body batch 10: error_1 (fixed part, rest continuous) 12.3243 mHa
+  one-body batch  9: error_1 (fixed part, rest continuous) 26.2190 mHa
+  one-body batch  8: error_1 (fixed part, rest continuous) 25.7869 mHa
+  one-body batch  7: error_1 (fixed part, rest continuous) 26.2827 mHa
+  one-body batch  6: error_1 (fixed part, rest continuous) 28.5591 mHa
+  one-body batch  5: error_1 (fixed part, rest continuous) 29.2803 mHa
+  one-body batch  4: error_1 (fixed part, rest continuous) 31.0957 mHa
+  one-body batch  3: error_1 (fixed part, rest continuous) 33.4879 mHa
+  one-body batch  2: error_1 (fixed part, rest continuous) 35.7089 mHa
+  one-body batch  1: error_1 (fixed part, rest continuous) 39.9305 mHa
+  one-body batch  0: error_1 (fixed part, rest continuous) 51.3878 mHa
+codes {'T': 0, 'C1': [], 'C2': [], 'C3': [], 'ok': True}
+official metrics (in memory): {"error_1": 0.051387842900871304, "error_2": 0.01999999699912349, "Lambda": 283.0786911669879, "E_SOS": -22144.188248003, "E_gap": 3.914898003000417, "lambda_eff": 46.916116411200626, "gap_in_domain": true}
+official metrics (verify.load_inputs on submission.npz): {"error_1": 0.051387842900871304, "error_2": 0.01999999699912349, "Lambda": 283.0786911669879, "E_SOS": -22144.188248003, "E_gap": 3.914898003000417, "lambda_eff": 46.916116411200626, "gap_in_domain": true}  passes_accuracy=False

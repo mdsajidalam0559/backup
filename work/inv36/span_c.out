@@ -1,0 +1,30 @@
+cold intervals covering peaks 12567
+times done 50 / 1244
+times done 100 / 1244
+times done 150 / 1244
+times done 200 / 1244
+times done 250 / 1244
+times done 300 / 1244
+times done 350 / 1244
+times done 400 / 1244
+times done 450 / 1244
+times done 500 / 1244
+times done 550 / 1244
+times done 600 / 1244
+times done 650 / 1244
+times done 700 / 1244
+times done 750 / 1244
+times done 800 / 1244
+times done 850 / 1244
+times done 900 / 1244
+times done 950 / 1244
+times done 1000 / 1244
+times done 1050 / 1244
+times done 1100 / 1244
+times done 1150 / 1244
+times done 1200 / 1244
+EVICT w33 a 35524 b 36595 peaks   251 [35525..36424] restore cost 1  t1 [(35524, 'quad', 2)]
+EVICT w20 a 35501 b 36265 peaks   216 [35512..36160] restore cost 1  t1 [(35501, 'aff', 0), (35504, 'aff', 0), (35507, 'quad', 1), (35511, 'quad', 1)]
+EVICT w0  a 12760 b 12992 peaks   211 [12761..12971] restore cost 1  t1 [(12760, 'quad', 1)]
+EVICT w4  a 35500 b 36019 peaks   171 [35512..35953] restore cost 1  t1 [(35500, 'aff', 0), (35503, 'aff', 0), (35507, 'quad', 1), (35511, 'quad', 1)]
+good 4 of 300

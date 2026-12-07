@@ -1,0 +1,5 @@
+== ../../runs/kaggle_trim_a/trim_8_129_44/stage_grown.npz shape (8,143,44) A=1220: continuous error_2 14.1503 mHa; order 14,13,12,11,10,9,8,7,6,5,4,3,2,1,0
+batch 14: rounded 62.753 -> compensated 62.753 -> L-BFGS 49.9282 mHa (63 evals, 31 s)
+batch 13: rounded 78.126 -> compensated 78.126 -> L-BFGS 65.5601 mHa (62 evals, 61 s)
+batch 12: rounded 94.447 -> compensated 94.447 -> L-BFGS 79.7804 mHa (63 evals, 88 s)
+batch 11: rounded 87.910 -> compensated 87.910 -> L-BFGS 78.3543 mHa (66 evals, 117 s)

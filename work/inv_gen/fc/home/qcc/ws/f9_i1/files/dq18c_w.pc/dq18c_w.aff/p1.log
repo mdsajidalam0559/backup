@@ -1,0 +1,4 @@
+iteration 1: pass 1408.000 -> 1407.000; CHECK against the input PASS (32s) | c3q: no change
+iteration 2: no change | c3q: no change
+FULL: expected Toffoli-class 1408.000 -> 1407.000; CHECK against the input PASS
+1672f0d070532de3

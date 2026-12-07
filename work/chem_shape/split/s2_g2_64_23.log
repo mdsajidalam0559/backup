@@ -1,0 +1,28 @@
+[      1s] parent (9,127,46) err 12.084 mHa
+[      1s] after split (cross-terms dropped, C unchanged per piece): 3434.826 mHa
+[      4s] sweep 1: (18,64,23) 1121.758 mHa
+[      7s] sweep 2: (18,64,23) 898.009 mHa
+[     11s] sweep 3: (18,64,23) 810.388 mHa
+[     13s] sweep 4: (18,64,23) 761.452 mHa
+[     16s] sweep 5: (18,64,23) 729.955 mHa
+[     19s] sweep 6: (18,64,23) 707.799 mHa
+[    128s]   refine [fp64/gram] done: 319 evals in 108s = 2.95 evals/s
+[    128s] REFINE evals 319 exact 95.972 mHa
+[    219s]   refine [fp64/gram] done: 265 evals in 90s = 2.94 evals/s
+[    219s] REFINE evals 584 exact 73.802 mHa
+[    310s]   refine [fp64/gram] done: 481 evals in 91s = 5.26 evals/s
+[    310s] REFINE evals 1065 exact 59.006 mHa
+[    411s]   refine [fp64/gram] done: 479 evals in 101s = 4.74 evals/s
+[    412s] REFINE evals 1544 exact 52.835 mHa
+[    502s]   refine [fp64/gram] done: 423 evals in 90s = 4.69 evals/s
+[    502s] REFINE evals 1967 exact 49.908 mHa
+[    597s]   refine [fp64/gram] done: 433 evals in 95s = 4.58 evals/s
+[    597s] REFINE evals 2400 exact 47.891 mHa
+[    695s]   refine [fp64/gram] done: 482 evals in 98s = 4.91 evals/s
+[    695s] REFINE evals 2882 exact 46.070 mHa
+[    786s]   refine [fp64/gram] done: 477 evals in 91s = 5.25 evals/s
+[    786s] REFINE evals 3359 exact 44.844 mHa
+[    878s]   refine [fp64/gram] done: 425 evals in 91s = 4.65 evals/s
+[    878s] REFINE evals 3784 exact 44.060 mHa
+[    920s]   refine [fp64/gram] done: 215 evals in 42s = 5.12 evals/s
+[    920s] REFINE evals 3999 exact 43.725 mHa

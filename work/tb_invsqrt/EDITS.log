@@ -1,0 +1,47 @@
+best.kmb = ThemBones b196lend invsqrt.kmb (sha c639a045...) + edit E1.  Op indices are 0-based body ops of base.kmx
+(header lines excluded), as printed by sim.py / sim.parse.
+
+E1  remove the Toffoli of the small-x controlled-S gadget (base ops 9440-9451)
+    Base gadget: q21 = q23*q35 (CCX at 9442; q35 = [x<64], so q21 = [x<16] = v), then
+      Z_POW q6 (1/4+eps) @9440, T on q21 @9444, CX q21 q6 / T^dag on q6 / CX q21 q6 @9445-9447, HMR q21 + CZ fix
+    = phase pi/2 * v * q6  (+ pi*eps*q6 from the rotation).
+    On the 15 inputs with v = 1 (x = 1..15), q6@9440 = 1 - u with u = [x in {2,3}], so
+      pi/2 * v * q6 = pi/2 * v - pi/2 * u.
+    v is wire q32 at op 120 (start-of-circuit chain value [x<16]); u = q24 XOR q33 at op 145 (q33 = [x<4],
+    q24 = [x<4]*NOT x1).
+    Edit:
+      - insert before op 120:  Z_POW q32 0.5                         (S on [x<16])
+      - insert before op 145:  CX q33 q24 ; Z_POW q24 1.5 ; CX q33 q24 (S^dag on [x in {2,3}])
+      - op 9440: Z_POW q6 angle minus exactly 1/4 half-turn (0.2500000074507728... -> 0.0000000074507728...)
+      - delete ops 9441..9451 (CX q24 q23, CCX q23 q35 q21, CX q24 q23, Z_POW q21 0.25, CX q21 q6,
+        Z_POW q6 1.75, CX q21 q6, HMR q21 b670, CX q24 q23, CZ q23 q35 if b670, CX q24 q23); bit b670 unused elsewhere.
+    Effect: -1 always-executed Toffoli, -2 T (T count 3 -> 1); rotations 33 -> 33; qubits 39.
+    Exactness: sim.py check (all 3,133,452 inputs; outcomes all-0, all-1, per-lane random seeds 1,2,3): x restored,
+    no dirty wire, total phase (Z-phase + rotations in 2^-64-turn units) bit-identical to the base on every input.
+
+Checks of best.kmb (= e1.kmb, sha256 b8c3367e9107d4ea1e79f884e6a97a4c625e3d876a3622fedc23b478ec8c09f5):
+  sim.py check base.kmx e1.kmx (and on the kmb->kmx round trip e1_rt.kmx): CHECK PASS, 5 outcome modes.
+  ThemBones' tools/r63_inv_ghost_chk.py check base.kmx e1_rt.kmx 0 (independent simulator): CHECK PASS.
+  Official verifier, salt "":         PASS score 62996.54343912352, toffoli 1378.37506, T 1, rot 33, Q 39, worst err/tol 0.99955454
+  Official verifier, alt-salt-1:      PASS score 62996.53059547596, toffoli 1378.37473, T 1, rot 33, Q 39, worst err/tol 0.99955454
+  (base: 63055.04, toffoli 1379.375, T 3)  -> saving 58.5 cost units = 39 x (1 Toffoli + 2 T/4).
+Searched without result (exact on base): affine span of every Toffoli product (A), target-after affine (measure-first B,
+CCX and CSWAP), CCZ quadratic span (ThemBones' invsqrt_pp_affine.py: 0 sites), same-target CCX windows (formal
+quadratic rank full; conditioned pairs mutually exclusive), erase-then-recompute (no idle wire: width-tight at 39),
+classical-condition narrowing (no bit c with flip=0 when c=0), time-shifted affine CX placement in the target's idle
+window (CCX and CSWAP, plain and conditioned), rotation values affine at other times, CCZ / CCX->CZ->HMR phases as one CZ.
+
+=== Round 2 (on top of best.kmb; base text b1.kmx = kmb round trip of best.kmb) -- NO further verified saving ===
+Searched (all exact-candidate filters on sampled lanes, then full-lane re-check of every hit):
+  quadany2.py / quadany3.py: the 13 CCZ, the 11 CCX->CZ->HMR gadgets and the 18 structural phase-only gadgets
+    (CCX target read only by Z/CZ/CX-in before its HMR): gadget phase in the QUADRATIC span (1, wires, wire pairs) of
+    the wires at any level-0 epoch (up to 3000 ops away, within the condition bit's lifetime).  Only hits were
+    trivial (right next to the gadget) or rare-lane sampling artefacts; quadsolve.py with denser lanes: not in span.
+  quadsolve.py at the gadget's own time: none of the CCX->CZ->HMR phases is quadratic.
+  deltest.py (single deletion of every Toffoli-like op, per-lane random outcomes, 11000..24614 complete; the
+    0..11000 ranges were stopped with no hit): 166 phase-only ops, none with zero phase change.  The 4 unconditioned
+    ones (14414, 15069, 15651, 15667) store a product for later outcome-dependent branches (Delta is not contained
+    in any single outcome bit); deltaan.py.
+  T gadget (CCX q35 q5 q21; T): pi/4 * w with w = {1,2,4..7,16..63}; lattice2.py + lsolve.py: every affine-available
+    function supported on x<64 (dense sampling of x<20000) is constant on {2,3}, so w is not reachable with any
+    number of T/S/Z on available forms (needs [x=3]).

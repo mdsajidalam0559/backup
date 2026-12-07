@@ -1,0 +1,7 @@
+base phase computed [35.5s]; base static exp tof 1405.5; new 1405.5
+  zero: x restored True, dirty [], phase differs on 0 inputs, tof/shot 1329.0000 [30.9s]
+  one: x restored True, dirty [], phase differs on 0 inputs, tof/shot 1467.0000 [28.2s]
+  rand1: x restored True, dirty [], phase differs on 0 inputs, tof/shot 1406.3114 [29.9s]
+  rand2: x restored True, dirty [], phase differs on 0 inputs, tof/shot 1406.3108 [28.5s]
+  rand3: x restored True, dirty [], phase differs on 0 inputs, tof/shot 1406.3103 [27.3s]
+CHECK PASS  mean tof/shot (rand) 1406.3108304621655

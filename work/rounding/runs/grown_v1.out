@@ -1,0 +1,5 @@
+== ../optlab_grow/runs/trim_8_129_44/stage_grown.npz shape (8,143,44) A=1220: continuous error_2 15.4978 mHa
+/home/sajid/Work/google_quantum_ai/.venv/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+batch 14: rounded -> 60.3477, re-opt -> 37.7729 mHa (155 evals, 53 s)
+batch 13: rounded -> 73.0156, re-opt -> 47.7226 mHa (160 evals, 108 s)

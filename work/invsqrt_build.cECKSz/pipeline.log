@@ -1,0 +1,6 @@
+affine round 1: 5 findings
+{"applied": 5, "expected_toffoli_saving": 5.0}
+affine round 2: 0 findings
+zpow merge: {"z_pow_gates": 37, "groups_merged": 1, "t_before": 4, "rotations_before": 33} [(['rotation', 't'], 'rotation')]
+compiled 934aa9853d5c4463732e4d80d39d1edf46d7ea7408b09b20f2d4effcdc3b7a4c {'Q': 46, 'toffoli_like': 1512.5703125, 'T': 3.0, 'generic_rotations': 33.0, 'rotation_charge': 230.84805946161188, 'per_shot': 1744.168371961612, 'modelled_cost': 80231.74511023414, 'label': 'modelled from exact gate expectation; margin assumed unchanged; not measured'}
+proof PASS_EXACT_NATIVE_TEXT_ALL_REQUESTED_INPUTS_ALL_HMR_TRANSCRIPTS 3133452 HMR 1298 934aa9853d5c4463732e4d80d39d1edf46d7ea7408b09b20f2d4effcdc3b7a4c
