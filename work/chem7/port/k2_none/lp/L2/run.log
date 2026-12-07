@@ -1,0 +1,8 @@
+19:26:18 start K=2 (24 generic outputs, plan 6,6,6:1:0:0,6:1:2:1, targets 148 / 151) cores 4 5
+k 2: 24 wires as the basis -> /home/sajid/Work/google_quantum_ai/work/chem7/port/k2_none/lp/L2/d_wb.json
+19:26:23 dump: BEST 152 products (seed 0) -> /home/sajid/Work/google_quantum_ai/work/chem7/port/k2_none/lp/L2/d.json
+19:28:28 scans: 49 finds
+19:28:29 pairs: 10 disjoint pairs; 7 written; finds by t: {0: 2, 2: 2, 3: 3, 4: 4, 5: 6, 6: 3, 7: 2, 8: 7, 10: 6, 12: 5, 13: 1, 14: 8}
+19:28:35 pre-checks: 5 of 7 pairs ready
+19:29:22 builds at 148 products or fewer: 0; best seen: CLOSED 150 products
+19:29:22 end without 148

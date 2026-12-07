@@ -1,0 +1,19 @@
+{
+ "id": "sajid0559/invsqrt-rotation-angles-exact-optimality-proof",
+ "title": "invsqrt rotation angles: exact optimality proof",
+ "code_file": "rot_certificate.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "rithvikredrouthu/qcc-milestone-set"
+ ],
+ "competition_sources": [
+  "google-verifiable-quantum-circuit-compilation"
+ ],
+ "kernel_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,3 @@
+closure bits a group must meet (this order): [6, 6, 6, 7]
+closure bits in the engine's natural order: [6, 6, 7, 6]
+plans: group 1 94 (6 pass closure), group 2 16; pairs passing both closures tested 6; best kill-column rank on t=5: 74 (75 needed) at plans (1, 7)

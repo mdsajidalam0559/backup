@@ -1,0 +1,5 @@
+   point 13: spill only 298 unknowns -> 3 cells emptied; with 0 helpers 298 unknowns -> 3 cells emptied (rank 225 = 228)
+   point 14: spill only 298 unknowns -> 3 cells emptied; with 1 helpers 626 unknowns -> 8 cells emptied (rank 600 = 608)
+   point 15: spill only 298 unknowns -> 3 cells emptied; with 1 helpers 626 unknowns -> 8 cells emptied (rank 599 = 608)
+   C-4 conditions for the 68-AND cache: stage-A forms outside H_V 0; helper classes outside 0; point-stage forms outside 0; WIRES whose pure block part is outside H_V 2 (not fixed by the point stage: 2)
+spill only: cells emptied per point [3, 3, 3] = 9 of 90; point stage 54 ANDs for 81 live cells; helpers 0; TOTAL 203 = 149 + 0 + 54; kept reads 0; PLAN CHECKED on the real addresses (rows < 1219) (every output pure): True

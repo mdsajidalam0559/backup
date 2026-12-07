@@ -1,0 +1,4 @@
+table rows 1219 -> real rows 1219
+loader 1: V 0x1010be37a957d5876320 (size 36)
+check_padded (bits whose V-sum is not constant, per loader): {1: 0}
+written vin/pad.npz

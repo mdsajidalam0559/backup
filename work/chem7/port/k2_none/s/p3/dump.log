@@ -1,0 +1,17 @@
+dead cells usable (row hook): 0; left-kernel vectors 3 in group 2
+R89 strict row drop (group index 2): {'calls': 0, 'miss': 0, 'consec': 0, 'paid': 0}
+Traceback (most recent call last):
+  File "/home/sajid/Work/google_quantum_ai/work/chem7/tbtools/r89_chem_cascade_strict.py", line 49, in <module>
+    runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), target), run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/sajid/Work/google_quantum_ai/work/chem7/tbtools/r86_chem_g35_dump.py", line 137, in <module>
+    chem_c4_build.main()
+  File "/home/sajid/Work/google_quantum_ai/work/chem7/tbtools/chem_c4_build.py", line 133, in main
+    injs[int(g)] = load_plans(f)
+                   ^^^^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/chem7/tbtools/chem_c4_build.py", line 33, in load_plans
+    raw = json.load(open(path))
+                    ^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sajid/Work/google_quantum_ai/work/chem7/port/k2_none/lp/L2/pairs/p3/g0_best.json'

@@ -1,0 +1,1 @@
+{"dump": "k2_g4.npz", "K": 39, "nr": 76, "toggles": {"15": 0, "17": 23, "18": 23, "20": 33, "21": 33, "23": 33}, "payers": [15, 17, 18, 20, 21, 23], "layouts_tried": 41760, "best": {"psi": "0x3f6a", "payer": 15, "rels": [[20], [17, 21], [18, 23]], "coef_rank": 209, "deficit": 1}, "consistent_layouts": 0, "first_found": []}

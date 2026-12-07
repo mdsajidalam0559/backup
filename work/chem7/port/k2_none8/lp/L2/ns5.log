@@ -1,0 +1,28 @@
+FOUND [0, 2, 6, 14, 15, 23] t 14: 38 non-silent fan-outs, nu 38, 474 plans [9 s]
+FOUND [0, 4, 8, 10, 11, 21] t 4: 38 non-silent fan-outs, nu 38, 839 plans [32 s]
+FOUND [0, 2, 10, 14, 15, 20] t 12: 38 non-silent fan-outs, nu 38, 76 plans [69 s]
+FOUND [1, 2, 10, 11, 13, 22] t 11: 39 non-silent fan-outs, nu 38, 788 plans [104 s]
+FOUND [1, 3, 7, 15, 19, 21] t 7: 38 non-silent fan-outs, nu 38, 20 plans [124 s]
+FOUND [1, 3, 7, 15, 19, 21] t 7: 38 non-silent fan-outs, nu 38, 73 plans [126 s]
+  50 subsets, 6 finds (130 s)
+FOUND [4, 5, 9, 11, 16, 19] t 5: 39 non-silent fan-outs, nu 38, 735 plans [139 s]
+FOUND [4, 5, 9, 11, 16, 19] t 6: 38 non-silent fan-outs, nu 38, 67 plans [140 s]
+FOUND [4, 5, 9, 11, 16, 19] t 7: 39 non-silent fan-outs, nu 38, 860 plans [144 s]
+FOUND [4, 5, 9, 11, 16, 19] t 11: 39 non-silent fan-outs, nu 38, 862 plans [148 s]
+FOUND [4, 5, 9, 11, 16, 19] t 11: 39 non-silent fan-outs, nu 38, 434 plans [151 s]
+FOUND [4, 5, 9, 11, 16, 19] t 10: 39 non-silent fan-outs, nu 38, 853 plans [156 s]
+FOUND [4, 5, 9, 11, 16, 19] t 0: 39 non-silent fan-outs, nu 38, 743 plans [160 s]
+FOUND [4, 5, 9, 11, 16, 19] t 5: 39 non-silent fan-outs, nu 38, 726 plans [165 s]
+FOUND [4, 5, 9, 11, 16, 19] t 6: 38 non-silent fan-outs, nu 38, 3 plans [166 s]
+FOUND [4, 5, 9, 11, 16, 19] t 3: 39 non-silent fan-outs, nu 38, 94 plans [167 s]
+FOUND [3, 4, 8, 11, 16, 19] t 11: 38 non-silent fan-outs, nu 38, 9 plans [198 s]
+FOUND [8, 9, 11, 12, 15, 22] t 5: 39 non-silent fan-outs, nu 38, 916 plans [215 s]
+FOUND [5, 9, 10, 14, 15, 22] t 6: 40 non-silent fan-outs, nu 38, 427 plans [239 s]
+FOUND [0, 10, 14, 16, 18, 21] t 0: 38 non-silent fan-outs, nu 38, 722 plans [256 s]
+FOUND [0, 12, 13, 16, 20, 22] t 8: 39 non-silent fan-outs, nu 38, 48 plans [268 s]
+  100 subsets, 21 finds (294 s)
+FOUND [11, 14, 15, 17, 20, 21] t 1: 38 non-silent fan-outs, nu 38, 394 plans [318 s]
+FOUND [0, 4, 6, 7, 19, 20] t 11: 39 non-silent fan-outs, nu 38, 14 plans [341 s]
+FOUND [3, 10, 12, 13, 16, 23] t 5: 38 non-silent fan-outs, nu 38, 17 plans [358 s]
+  150 subsets, 24 finds (411 s)
+DONE 150 subsets, 24 finds

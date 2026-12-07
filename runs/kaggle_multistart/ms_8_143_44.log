@@ -1,0 +1,104 @@
+  Qsweep 0 err 4415.66
+  Qsweep 1 err 3545.39
+  Qsweep 2 err 3120.98
+  (8,143,44) motif0.0 seed0 t=4s evals=52 err~3120.980
+  (8,143,44) motif0.0 seed0 t=116s evals=2077 err~67.181
+  (8,143,44) motif0.0 seed0 t=231s evals=4106 err~51.285
+  (8,143,44) motif0.0 seed0 t=347s evals=6139 err~44.889
+  (8,143,44) motif0.0 seed0 t=463s evals=8182 err~41.234
+  (8,143,44) motif0.0 seed0 t=579s evals=10217 err~38.906
+  (8,143,44) motif0.0 seed0 t=695s evals=12259 err~37.186
+  (8,143,44) motif0.0 seed0 t=811s evals=14292 err~35.922
+RESULT {"shape": [8, 143, 44], "motif": 0.0, "seed": 0, "evals": 15870, "error_mHa": 35.07201658246067}
+  Qsweep 0 err 4866.79
+  Qsweep 1 err 3609.41
+  Qsweep 2 err 3112.86
+  (8,143,44) motif0.0 seed1 t=3s evals=53 err~3112.858
+  (8,143,44) motif0.0 seed1 t=118s evals=2079 err~66.947
+  (8,143,44) motif0.0 seed1 t=235s evals=4118 err~51.694
+  (8,143,44) motif0.0 seed1 t=352s evals=6157 err~45.460
+  (8,143,44) motif0.0 seed1 t=468s evals=8191 err~41.589
+  (8,143,44) motif0.0 seed1 t=584s evals=10231 err~39.030
+  (8,143,44) motif0.0 seed1 t=700s evals=12265 err~37.305
+  (8,143,44) motif0.0 seed1 t=817s evals=14309 err~36.053
+RESULT {"shape": [8, 143, 44], "motif": 0.0, "seed": 1, "evals": 15820, "error_mHa": 35.26117889748851}
+  Qsweep 0 err 4952.32
+  Qsweep 1 err 3686.16
+  Qsweep 2 err 3164.27
+  (8,143,44) motif0.0 seed2 t=3s evals=53 err~3164.269
+  (8,143,44) motif0.0 seed2 t=118s evals=2078 err~63.934
+  (8,143,44) motif0.0 seed2 t=234s evals=4112 err~49.962
+  (8,143,44) motif0.0 seed2 t=350s evals=6155 err~44.194
+  (8,143,44) motif0.0 seed2 t=467s evals=8188 err~40.814
+  (8,143,44) motif0.0 seed2 t=583s evals=10233 err~38.454
+  (8,143,44) motif0.0 seed2 t=699s evals=12261 err~36.686
+  (8,143,44) motif0.0 seed2 t=815s evals=14301 err~35.441
+RESULT {"shape": [8, 143, 44], "motif": 0.0, "seed": 2, "evals": 15820, "error_mHa": 34.69212986536608}
+  Qsweep 0 err 4790.08
+  Qsweep 1 err 3612.11
+  Qsweep 2 err 3124.80
+  (8,143,44) motif0.0 seed3 t=3s evals=52 err~3124.804
+  (8,143,44) motif0.0 seed3 t=118s evals=2076 err~65.828
+  (8,143,44) motif0.0 seed3 t=234s evals=4113 err~50.870
+  (8,143,44) motif0.0 seed3 t=350s evals=6155 err~44.914
+  (8,143,44) motif0.0 seed3 t=465s evals=8183 err~41.607
+  (8,143,44) motif0.0 seed3 t=581s evals=10227 err~39.394
+  (8,143,44) motif0.0 seed3 t=697s evals=12262 err~37.805
+  (8,143,44) motif0.0 seed3 t=814s evals=14312 err~36.588
+RESULT {"shape": [8, 143, 44], "motif": 0.0, "seed": 3, "evals": 15824, "error_mHa": 35.82716447361234}
+  Qsweep 0 err 4954.80
+  Qsweep 1 err 3795.39
+  Qsweep 2 err 3302.51
+  (8,143,44) motif0.15 seed0 t=3s evals=53 err~3302.508
+  (8,143,44) motif0.15 seed0 t=118s evals=2073 err~76.225
+  (8,143,44) motif0.15 seed0 t=234s evals=4111 err~59.067
+  (8,143,44) motif0.15 seed0 t=350s evals=6144 err~52.061
+  (8,143,44) motif0.15 seed0 t=466s evals=8187 err~47.813
+  (8,143,44) motif0.15 seed0 t=580s evals=10227 err~45.049
+  (8,143,44) motif0.15 seed0 t=694s evals=12264 err~42.957
+  (8,143,44) motif0.15 seed0 t=808s evals=14302 err~41.269
+RESULT {"shape": [8, 143, 44], "motif": 0.15, "seed": 0, "evals": 15922, "error_mHa": 40.06768374558214}
+  Qsweep 0 err 5515.29
+  Qsweep 1 err 3916.05
+  Qsweep 2 err 3340.94
+  (8,143,44) motif0.15 seed1 t=3s evals=55 err~3340.945
+  (8,143,44) motif0.15 seed1 t=118s evals=2087 err~76.282
+  (8,143,44) motif0.15 seed1 t=234s evals=4124 err~59.847
+  (8,143,44) motif0.15 seed1 t=348s evals=6164 err~52.860
+  (8,143,44) motif0.15 seed1 t=463s evals=8204 err~48.354
+  (8,143,44) motif0.15 seed1 t=578s evals=10249 err~45.229
+  (8,143,44) motif0.15 seed1 t=693s evals=12292 err~43.023
+  (8,143,44) motif0.15 seed1 t=807s evals=14327 err~41.306
+RESULT {"shape": [8, 143, 44], "motif": 0.15, "seed": 1, "evals": 16009, "error_mHa": 40.18313428269845}
+  Qsweep 0 err 5412.85
+  Qsweep 1 err 3892.82
+  Qsweep 2 err 3327.45
+  (8,143,44) motif0.15 seed2 t=3s evals=54 err~3327.449
+  (8,143,44) motif0.15 seed2 t=119s evals=2083 err~74.993
+  (8,143,44) motif0.15 seed2 t=236s evals=4132 err~59.102
+  (8,143,44) motif0.15 seed2 t=354s evals=6181 err~52.118
+  (8,143,44) motif0.15 seed2 t=471s evals=8228 err~47.808
+  (8,143,44) motif0.15 seed2 t=589s evals=10277 err~44.856
+  (8,143,44) motif0.15 seed2 t=706s evals=12324 err~42.486
+  (8,143,44) motif0.15 seed2 t=823s evals=14361 err~40.631
+RESULT {"shape": [8, 143, 44], "motif": 0.15, "seed": 2, "evals": 15722, "error_mHa": 39.645850963050144}
+  Qsweep 0 err 5149.14
+  Qsweep 1 err 3853.51
+  Qsweep 2 err 3340.43
+  (8,143,44) motif0.15 seed3 t=3s evals=53 err~3340.430
+  (8,143,44) motif0.15 seed3 t=118s evals=2066 err~75.131
+  (8,143,44) motif0.15 seed3 t=235s evals=4100 err~58.896
+  (8,143,44) motif0.15 seed3 t=352s evals=6138 err~51.967
+  (8,143,44) motif0.15 seed3 t=469s evals=8176 err~47.745
+  (8,143,44) motif0.15 seed3 t=585s evals=10211 err~44.775
+  (8,143,44) motif0.15 seed3 t=702s evals=12242 err~42.615
+  (8,143,44) motif0.15 seed3 t=818s evals=14272 err~40.992
+RESULT {"shape": [8, 143, 44], "motif": 0.15, "seed": 3, "evals": 15737, "error_mHa": 40.007963395854965}
+RANK {"shape": [8, 143, 44], "motif": 0.0, "seed": 2, "evals": 15820, "error_mHa": 34.69212986536608}
+RANK {"shape": [8, 143, 44], "motif": 0.0, "seed": 0, "evals": 15870, "error_mHa": 35.07201658246067}
+RANK {"shape": [8, 143, 44], "motif": 0.0, "seed": 1, "evals": 15820, "error_mHa": 35.26117889748851}
+RANK {"shape": [8, 143, 44], "motif": 0.0, "seed": 3, "evals": 15824, "error_mHa": 35.82716447361234}
+RANK {"shape": [8, 143, 44], "motif": 0.15, "seed": 2, "evals": 15722, "error_mHa": 39.645850963050144}
+RANK {"shape": [8, 143, 44], "motif": 0.15, "seed": 3, "evals": 15737, "error_mHa": 40.007963395854965}
+RANK {"shape": [8, 143, 44], "motif": 0.15, "seed": 0, "evals": 15922, "error_mHa": 40.06768374558214}
+RANK {"shape": [8, 143, 44], "motif": 0.15, "seed": 1, "evals": 16009, "error_mHa": 40.18313428269845}

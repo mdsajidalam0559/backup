@@ -1,0 +1,34 @@
+Training U/V (4, 143, 76) and W (4, 143, 88) with generators None for 30000 epochs with DF-THC-SOS.
+B@epoch 0: ε_fro=10841.4mHa, λ_eff=370.70Ha, Λ=473.68Ha (Λ_1=258.408, Λ_2=215.3), cost = 10836.4mHa, E_SOS: -22319.078Ha, gap: 178.8047Ha, ms/it: 5.19
+B@epoch 1000: ε_fro=3121.7mHa, λ_eff=588.87Ha, Λ=1026.41Ha (Λ_1=243.694, Λ_2=782.7), cost = 3116.7mHa, E_SOS: -22325.996Ha, gap: 185.7227Ha, ms/it: 24.07
+B@epoch 2000: ε_fro=1656.1mHa, λ_eff=545.96Ha, Λ=919.25Ha (Λ_1=239.696, Λ_2=679.6), cost = 1651.1mHa, E_SOS: -22319.961Ha, gap: 179.6875Ha, ms/it: 22.77
+B@epoch 3000: ε_fro=808.1mHa, λ_eff=502.62Ha, Λ=809.76Ha (Λ_1=236.495, Λ_2=573.3), cost = 803.1mHa, E_SOS: -22315.141Ha, gap: 174.8672Ha, ms/it: 23.06
+B@epoch 4000: ε_fro=586.9mHa, λ_eff=498.34Ha, Λ=798.22Ha (Λ_1=236.362, Λ_2=561.9), cost = 581.9mHa, E_SOS: -22314.943Ha, gap: 174.6699Ha, ms/it: 23.73
+B@epoch 5000: ε_fro=404.6mHa, λ_eff=504.00Ha, Λ=810.20Ha (Λ_1=237.144, Λ_2=573.1), cost = 399.6mHa, E_SOS: -22316.119Ha, gap: 175.8457Ha, ms/it: 23.58
+B@epoch 6000: ε_fro=289.4mHa, λ_eff=508.72Ha, Λ=823.45Ha (Λ_1=237.205, Λ_2=586.2), cost = 284.4mHa, E_SOS: -22316.211Ha, gap: 175.9375Ha, ms/it: 23.23
+B@epoch 7000: ε_fro=223.9mHa, λ_eff=510.48Ha, Λ=833.94Ha (Λ_1=236.242, Λ_2=597.7), cost = 218.9mHa, E_SOS: -22314.770Ha, gap: 174.4961Ha, ms/it: 23.30
+B@epoch 8000: ε_fro=185.9mHa, λ_eff=514.02Ha, Λ=843.64Ha (Λ_1=236.366, Λ_2=607.3), cost = 180.9mHa, E_SOS: -22314.951Ha, gap: 174.6777Ha, ms/it: 23.51
+B@epoch 9000: ε_fro=161.5mHa, λ_eff=517.25Ha, Λ=851.22Ha (Λ_1=236.703, Λ_2=614.5), cost = 156.5mHa, E_SOS: -22315.455Ha, gap: 175.1816Ha, ms/it: 23.52
+B@epoch 10000: ε_fro=145.1mHa, λ_eff=520.04Ha, Λ=859.06Ha (Λ_1=236.776, Λ_2=622.3), cost = 140.1mHa, E_SOS: -22315.561Ha, gap: 175.2871Ha, ms/it: 23.42
+B@epoch 11000: ε_fro=132.9mHa, λ_eff=521.08Ha, Λ=865.37Ha (Λ_1=236.236, Λ_2=629.1), cost = 127.9mHa, E_SOS: -22314.748Ha, gap: 174.4746Ha, ms/it: 23.41
+B@epoch 12000: ε_fro=124.6mHa, λ_eff=522.56Ha, Λ=870.47Ha (Λ_1=236.122, Λ_2=634.4), cost = 119.6mHa, E_SOS: -22314.578Ha, gap: 174.3047Ha, ms/it: 23.35
+B@epoch 13000: ε_fro=117.9mHa, λ_eff=524.07Ha, Λ=875.01Ha (Λ_1=236.120, Λ_2=638.9), cost = 112.9mHa, E_SOS: -22314.576Ha, gap: 174.3027Ha, ms/it: 23.30
+B@epoch 14000: ε_fro=112.6mHa, λ_eff=525.57Ha, Λ=878.76Ha (Λ_1=236.247, Λ_2=642.5), cost = 107.6mHa, E_SOS: -22314.766Ha, gap: 174.4922Ha, ms/it: 23.35
+B@epoch 15000: ε_fro=108.4mHa, λ_eff=526.70Ha, Λ=881.59Ha (Λ_1=236.340, Λ_2=645.2), cost = 103.4mHa, E_SOS: -22314.904Ha, gap: 174.6309Ha, ms/it: 23.40
+B@epoch 16000: ε_fro=105.0mHa, λ_eff=527.26Ha, Λ=883.66Ha (Λ_1=236.283, Λ_2=647.4), cost = 100.0mHa, E_SOS: -22314.816Ha, gap: 174.5430Ha, ms/it: 23.40
+B@epoch 17000: ε_fro=101.9mHa, λ_eff=527.93Ha, Λ=885.18Ha (Λ_1=236.365, Λ_2=648.8), cost = 96.9mHa, E_SOS: -22314.938Ha, gap: 174.6641Ha, ms/it: 23.43
+B@epoch 18000: ε_fro=99.3mHa, λ_eff=528.25Ha, Λ=886.22Ha (Λ_1=236.355, Λ_2=649.9), cost = 94.3mHa, E_SOS: -22314.922Ha, gap: 174.6484Ha, ms/it: 23.40
+B@epoch 19000: ε_fro=97.1mHa, λ_eff=528.87Ha, Λ=887.26Ha (Λ_1=236.489, Λ_2=650.8), cost = 92.1mHa, E_SOS: -22315.125Ha, gap: 174.8516Ha, ms/it: 23.38
+B@epoch 20000: ε_fro=95.2mHa, λ_eff=528.68Ha, Λ=887.92Ha (Λ_1=236.286, Λ_2=651.6), cost = 90.2mHa, E_SOS: -22314.820Ha, gap: 174.5469Ha, ms/it: 23.50
+B@epoch 21000: ε_fro=93.5mHa, λ_eff=528.80Ha, Λ=888.81Ha (Λ_1=236.204, Λ_2=652.6), cost = 88.5mHa, E_SOS: -22314.695Ha, gap: 174.4219Ha, ms/it: 23.38
+B@epoch 22000: ε_fro=91.9mHa, λ_eff=529.61Ha, Λ=889.99Ha (Λ_1=236.409, Λ_2=653.6), cost = 86.9mHa, E_SOS: -22315.002Ha, gap: 174.7285Ha, ms/it: 23.42
+B@epoch 23000: ε_fro=90.5mHa, λ_eff=529.72Ha, Λ=891.08Ha (Λ_1=236.289, Λ_2=654.8), cost = 85.5mHa, E_SOS: -22314.820Ha, gap: 174.5469Ha, ms/it: 23.39
+B@epoch 24000: ε_fro=89.3mHa, λ_eff=529.77Ha, Λ=892.11Ha (Λ_1=236.144, Λ_2=656.0), cost = 84.3mHa, E_SOS: -22314.604Ha, gap: 174.3301Ha, ms/it: 23.41
+B@epoch 25000: ε_fro=88.1mHa, λ_eff=530.56Ha, Λ=893.35Ha (Λ_1=236.338, Λ_2=657.0), cost = 83.1mHa, E_SOS: -22314.891Ha, gap: 174.6172Ha, ms/it: 23.40
+B@epoch 26000: ε_fro=87.0mHa, λ_eff=530.57Ha, Λ=894.22Ha (Λ_1=236.201, Λ_2=658.0), cost = 82.0mHa, E_SOS: -22314.684Ha, gap: 174.4102Ha, ms/it: 23.43
+B@epoch 27000: ε_fro=86.1mHa, λ_eff=531.36Ha, Λ=895.28Ha (Λ_1=236.421, Λ_2=658.9), cost = 81.1mHa, E_SOS: -22315.012Ha, gap: 174.7383Ha, ms/it: 23.47
+B@epoch 28000: ε_fro=85.2mHa, λ_eff=531.17Ha, Λ=895.89Ha (Λ_1=236.229, Λ_2=659.7), cost = 80.2mHa, E_SOS: -22314.725Ha, gap: 174.4512Ha, ms/it: 22.59
+B@epoch 29000: ε_fro=84.4mHa, λ_eff=531.26Ha, Λ=896.46Ha (Λ_1=236.181, Λ_2=660.3), cost = 79.4mHa, E_SOS: -22314.650Ha, gap: 174.3770Ha, ms/it: 10.63
+B@epoch 29990: ε_fro=83.7mHa, λ_eff=531.48Ha, Λ=897.04Ha (Λ_1=236.199, Λ_2=660.8), cost = 78.7mHa, E_SOS: -22314.674Ha, gap: 174.4004Ha, ms/it: 10.52
+Saved optimized solution to /kaggle/working/shape_4_143_88.npz
+FINAL {"epsilon_fro": 0.0836886316537857, "Lambda": 897.0384521484375, "lambda_eff": 531.4811401367188} 706s

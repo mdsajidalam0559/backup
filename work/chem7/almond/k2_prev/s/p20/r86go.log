@@ -1,0 +1,2 @@
+22:04:19 start k2 table /home/sajid/Work/google_quantum_ai/work/chem7/almond/table_almond.npz pair /home/sajid/Work/google_quantum_ai/work/chem7/almond/k2_prev/lp/L2/pairs/p20
+22:06:15 census: 0 0 {'psi': '0x1adf', 'payer': 15, 'rels': [[17], [13, 21], [14, 22]], 'coef_rank': 165, 'deficit': 1}

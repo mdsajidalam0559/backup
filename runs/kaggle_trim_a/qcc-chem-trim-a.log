@@ -1,0 +1,37 @@
+[{"stream_name":"stdout","time":1.827654628,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.827689146,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.827694481,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.84418102,"data":"started trim_8_129_44\n"}
+,{"stream_name":"stdout","time":1.8544637179999999,"data":"started trim_8_133_44\n"}
+,{"stream_name":"stdout","time":15961.892724295,"data":"== trim_8_129_44 exit 0\n"}
+,{"stream_name":"stdout","time":15961.91462426,"data":"[      2s] STAGE grow_start shape (8,143,44) exact err 20.000 mHa  (total evals 0)\n"}
+,{"stream_name":"stdout","time":15961.914648937,"data":"[   1205s] STAGE grown shape (8,143,44) exact err 14.150 mHa  (total evals 37196)\n"}
+,{"stream_name":"stdout","time":15961.914655062,"data":"[   1396s] STAGE shrink1 shape (8,138,44) exact err 15.539 mHa  (total evals 44457)\n"}
+,{"stream_name":"stdout","time":15961.914660363,"data":"[   1571s] STAGE shrink2 shape (8,135,44) exact err 16.449 mHa  (total evals 51148)\n"}
+,{"stream_name":"stdout","time":15961.914664766,"data":"[   1727s] STAGE shrink3 shape (8,133,44) exact err 17.046 mHa  (total evals 57071)\n"}
+,{"stream_name":"stdout","time":15961.914668968,"data":"[   1878s] STAGE shrink4 shape (8,131,44) exact err 17.611 mHa  (total evals 62826)\n"}
+,{"stream_name":"stdout","time":15961.914673169,"data":"[   2003s] STAGE shrink5 shape (8,130,44) exact err 17.952 mHa  (total evals 67535)\n"}
+,{"stream_name":"stdout","time":15961.914677316,"data":"[   2097s] STAGE shrink6 shape (8,129,44) exact err 18.328 mHa  (total evals 71115)\n"}
+,{"stream_name":"stdout","time":15961.914682131,"data":"[   9922s] STAGE final shape (8,129,44) exact err 17.140 mHa  (total evals 217808)\n"}
+,{"stream_name":"stdout","time":15961.914687074,"data":"[  10633s] STAGE polish shape (8,129,44) exact err 17.140 mHa  (total evals 234150)\n"}
+,{"stream_name":"stdout","time":15961.914692074,"data":"[  10633s] FINAL (8, 129, 44) exact err 17.140 mHa, evals 234150, saved /kaggle/working/trim_8_129_44/final_8_129_44.npz\n"}
+,{"stream_name":"stdout","time":15961.915982242,"data":"== trim_8_133_44 exit 0\n"}
+,{"stream_name":"stdout","time":15961.918372667,"data":"[      2s] STAGE grow_start shape (8,143,44) exact err 20.000 mHa  (total evals 0)\n"}
+,{"stream_name":"stdout","time":15961.918403882,"data":"[   1204s] STAGE grown shape (8,143,44) exact err 14.150 mHa  (total evals 36440)\n"}
+,{"stream_name":"stdout","time":15961.918410271,"data":"[   1363s] STAGE shrink1 shape (8,139,44) exact err 15.273 mHa  (total evals 42305)\n"}
+,{"stream_name":"stdout","time":15961.918415125,"data":"[   1495s] STAGE shrink2 shape (8,137,44) exact err 15.944 mHa  (total evals 47190)\n"}
+,{"stream_name":"stdout","time":15961.918419743,"data":"[   1683s] STAGE shrink3 shape (8,135,44) exact err 16.367 mHa  (total evals 54247)\n"}
+,{"stream_name":"stdout","time":15961.918425186,"data":"[   1766s] STAGE shrink4 shape (8,134,44) exact err 16.634 mHa  (total evals 57274)\n"}
+,{"stream_name":"stdout","time":15961.918429712,"data":"[   1889s] STAGE shrink5 shape (8,133,44) exact err 16.859 mHa  (total evals 61739)\n"}
+,{"stream_name":"stdout","time":15961.918434411,"data":"[   1901s] STAGE shrink6 shape (8,133,44) exact err 16.854 mHa  (total evals 61953)\n"}
+,{"stream_name":"stdout","time":15961.918439026,"data":"[  14735s] STAGE final shape (8,133,44) exact err 16.847 mHa  (total evals 341508)\n"}
+,{"stream_name":"stdout","time":15961.918443318,"data":"[  15938s] STAGE polish shape (8,133,44) exact err 16.846 mHa  (total evals 367716)\n"}
+,{"stream_name":"stdout","time":15961.918448311,"data":"[  15938s] FINAL (8, 133, 44) exact err 16.846 mHa, evals 367716, saved /kaggle/working/trim_8_133_44/final_8_133_44.npz\n"}
+,{"stream_name":"stdout","time":15961.918754434,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":15964.771307045,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15964.77133368,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15965.242127445,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15965.242151959,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15966.349853422,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15967.749729249,"data":"[NbConvertApp] Writing 283384 bytes to __results__.html\n"}
+]

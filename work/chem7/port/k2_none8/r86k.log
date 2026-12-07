@@ -1,0 +1,7 @@
+19:32:09Z k2 start table /home/sajid/Work/google_quantum_ai/work/chem7/tbtable/asm_words.npz batches none cores 4 5 4 5 4 5 4 5
+19:46:18Z k2 row24b: 19:46:17 end without 148; pairs 48
+20:03:32Z k2 deliverable pairs: 
+best: CLOSED 149 products, emit_c4 toffoli 223
+best: CLOSED 149 products, emit_c4 toffoli 223
+best: CLOSED 149 products, emit_c4 toffoli 223
+20:03:32Z k2 end

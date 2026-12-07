@@ -1,0 +1,15 @@
+R8 in-stage LM: stages with frozen share in [0.0, 0.1], mode after, at most 15 steps / 300.0 s per stage, stop below 0.01 mHa^2 per 3 steps, cg 1500 / 0.01, lam0 0.0
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+init ../fit/relax127/best_9x127x46.npz (9, 127, 46) codes [0:1:8-14] (35 coded column-bits) xcodes [] relations False dealt True carriers [] (0.0000 of the entries carry a half turn) schedule fine4 x 10000
+start 13.2047 mHa (the fit itself: 13.2047); word width 7 bits; twin pairs 0
+relp-e (t10): the relations asked of y = eps x z, eps mode exact (R53's carrier rule)
+relp-g (r65): block constants fitted before every freeze (1 alternation(s)); block 4 pinned; constants set in the relation file: 0
+relp: 63 relations a row on 70 columns (moduli [4]), batches 1-14
+smart protection (chem_t10): 25 incidence classes on 70 bit-1 relation columns
+fp: 0 wires, block code on 0 chains (none), 70 columns with a decided bit 0; rows are re-placed inside their groups before every freeze; rows off their first place at the start 0
+sdyn: S_kk computed from the present state (154 s)
+r67 cond: conditional stiffness of every free word from the present state (943 s), rho 0.01, geo 0.0; conditional / S_kk over the free words: median 0.0499; corr(log) with S_kk 0.975
+relp-e (t10): rows without a consistent pattern 0; late eps changes on frozen odd relation words so far 0
+fp: 8 wired / coded words frozen in this stage, 0 moved off their nearest word; rows off their first place 1053
+/home/sajid/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 12 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

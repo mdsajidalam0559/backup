@@ -1,0 +1,4 @@
+{"draw": 0, "psi": "0x2167", "eq1": 228, "unk1": 334, "rank1": 221, "ok1": true, "lk": 9, "rank": 70, "ok2": true, "dimW": 70, "c": 14, "struct_in_E": true, "price": 35, "nu": 35, "need": 70, "miss": 0, "prof": {"2": 40, "3": 22, "4": 1}, "toggles": {"11": 12, "13": 11, "17": 7, "19": 12, "22": 18, "23": 19}}
+{"draw": 0, "products": 35, "mismatched_rows": 0, "info": {"nu": 35, "need": 70, "lines": 229, "independent": true, "holds_W": true}}
+PLAN WRITTEN /home/sajid/Work/google_quantum_ai/work/chem7/almond/k2_both/b/p47/k2_plan35_1.json; 400 distinct 35-plans -> /home/sajid/Work/google_quantum_ai/work/chem7/almond/k2_both/b/p47/k2_plan35_1_plans.json
+SUMMARY {"draws": 1, "consistent1": 1, "rank_met": 1, "prices": [35]}

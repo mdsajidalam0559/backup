@@ -1,0 +1,9 @@
+start R=5 B=[143, 143, 256, 256, 256] C=[90, 90, 90, 90, 90] 16.898548750186478
+evals 215 exact err 16.181 t=131
+evals 424 exact err 15.213 t=273
+evals 637 exact err 14.711 t=416
+evals 851 exact err 14.272 t=534
+evals 1061 exact err 13.950 t=689
+evals 1274 exact err 13.667 t=805
+evals 1487 exact err 13.437 t=916
+evals 1699 exact err 13.249 t=1033

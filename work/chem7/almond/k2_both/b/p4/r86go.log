@@ -1,0 +1,6 @@
+09:16:52 start k2 table /home/sajid/Work/google_quantum_ai/work/chem7/almond/table_almond.npz pair /home/sajid/Work/google_quantum_ai/work/chem7/almond/k2_prev/lp/L2/pairs/p4
+09:18:14 census: 3 3 {'psi': '0x813', 'payer': 10, 'rels': [[13, 16], [13, 23], [14, 21]], 'coef_rank': 218, 'deficit': 0}
+09:18:37 solve 1 (payer 10 rel 13+16,13+23,14+21 psi 0x813): SUMMARY {"draws": 20, "consistent1": 20, "rank_met": 0, "prices": []}
+09:19:00 solve 2 (payer 10 rel 13+16,14+21,16+23 psi 0x813): SUMMARY {"draws": 20, "consistent1": 20, "rank_met": 0, "prices": []}
+09:19:20 solve 3 (payer 10 rel 13+23,14+21,16+23 psi 0x813): SUMMARY {"draws": 20, "consistent1": 20, "rank_met": 0, "prices": []}
+09:19:20 no loader

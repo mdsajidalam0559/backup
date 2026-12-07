@@ -1,0 +1,97 @@
+[      3s] loaded init /kaggle/input/datasets/sajid0559/qcc-chem-polishfinal-starts/final_5_143_90.npz: (5,143,90) err 30.891 mHa
+[      3s] STAGE grow_start shape (5,143,90) exact err 30.891 mHa  (total evals 0)
+[      5s] BENCH (5,143,90) fp64/gram: 17.28 evals/s, loss->err 30.8884 mHa
+[      8s] BENCH (5,143,90) fp64/direct: 8.06 evals/s, loss->err 30.8884 mHa
+[      8s] BENCH (5,143,90) fp32/direct: 82.71 evals/s, loss->err 30.8884 mHa
+[      9s] BENCH (5,143,90) fp32/gram: 151.19 evals/s, loss->err 29.4915 mHa
+[      9s] BENCH ratio fp32/direct : fp64/gram = 4.79x
+[      9s] STAGE grown shape (5,143,90) exact err 30.891 mHa  (total evals 0)
+[     71s]   final [fp32/direct] evals=2579 (42.3/s) err~28.304
+[    131s]   final [fp32/direct] evals=5163 (42.5/s) err~26.923
+[    191s]   final [fp32/direct] evals=7708 (42.4/s) err~26.098
+[    252s]   final [fp32/direct] evals=10240 (42.4/s) err~25.576
+[    312s]   final [fp32/direct] evals=12814 (42.4/s) err~25.184
+[    373s]   final [fp32/direct] evals=15371 (42.4/s) err~24.852
+[    433s]   final [fp32/direct] evals=17925 (42.4/s) err~24.587
+[    493s]   final [fp32/direct] evals=20475 (42.4/s) err~24.375
+[    554s]   final [fp32/direct] evals=23025 (42.3/s) err~24.217
+[    614s]   final [fp32/direct] evals=25524 (42.3/s) err~24.093
+[    674s]   final [fp32/direct] evals=28074 (42.3/s) err~23.976
+[    734s]   final [fp32/direct] evals=30624 (42.3/s) err~23.855
+[    795s]   final [fp32/direct] evals=33174 (42.3/s) err~23.753
+[    855s]   final [fp32/direct] evals=35724 (42.3/s) err~23.665
+[    915s]   final [fp32/direct] evals=38274 (42.3/s) err~23.586
+[    975s]   final [fp32/direct] evals=40824 (42.3/s) err~23.510
+[   1035s]   final [fp32/direct] evals=43374 (42.3/s) err~23.438
+[   1096s]   final [fp32/direct] evals=45924 (42.3/s) err~23.368
+[   1157s]   final [fp32/direct] evals=48525 (42.3/s) err~23.311
+[   1217s]   final [fp32/direct] evals=51075 (42.3/s) err~23.265
+[   1277s]   final [fp32/direct] evals=53636 (42.3/s) err~23.227
+[   1338s]   final [fp32/direct] evals=56187 (42.3/s) err~23.194
+[   1398s]   final [fp32/direct] evals=58739 (42.3/s) err~23.165
+[   1402s]   final [fp32/direct] done: 58918 evals in 1392s = 42.31 evals/s
+[   1462s]   final [fp64/gram] evals=904 (15.0/s) err~23.154
+[   1523s]   final [fp64/gram] evals=1797 (14.9/s) err~23.144
+[   1583s]   final [fp64/gram] evals=2685 (14.8/s) err~23.135
+[   1644s]   final [fp64/gram] evals=3592 (14.8/s) err~23.127
+[   1705s]   final [fp64/gram] evals=4499 (14.9/s) err~23.120
+[   1766s]   final [fp64/gram] evals=5413 (14.9/s) err~23.113
+[   1827s]   final [fp64/gram] evals=6318 (14.9/s) err~23.106
+[   1888s]   final [fp64/gram] evals=7228 (14.9/s) err~23.099
+[   1949s]   final [fp64/gram] evals=8133 (14.9/s) err~23.092
+[   2012s]   final [fp64/gram] evals=9082 (14.9/s) err~23.084
+[   2073s]   final [fp64/gram] evals=9986 (14.9/s) err~23.076
+[   2133s]   final [fp64/gram] evals=10886 (14.9/s) err~23.068
+[   2193s]   final [fp64/gram] evals=11780 (14.9/s) err~23.060
+[   2254s]   final [fp64/gram] evals=12685 (14.9/s) err~23.052
+[   2314s]   final [fp64/gram] evals=13582 (14.9/s) err~23.044
+[   2375s]   final [fp64/gram] evals=14486 (14.9/s) err~23.036
+[   2435s]   final [fp64/gram] evals=15388 (14.9/s) err~23.029
+[   2498s]   final [fp64/gram] evals=16327 (14.9/s) err~23.018
+[   2561s]   final [fp64/gram] evals=17264 (14.9/s) err~23.009
+[   2622s]   final [fp64/gram] evals=18166 (14.9/s) err~23.000
+[   2685s]   final [fp64/gram] evals=19112 (14.9/s) err~22.991
+[   2746s]   final [fp64/gram] evals=20032 (14.9/s) err~22.984
+[   2807s]   final [fp64/gram] evals=20940 (14.9/s) err~22.978
+[   2868s]   final [fp64/gram] evals=21864 (14.9/s) err~22.972
+[   2931s]   final [fp64/gram] evals=22809 (14.9/s) err~22.967
+[   2994s]   final [fp64/gram] evals=23757 (14.9/s) err~22.962
+[   3057s]   final [fp64/gram] evals=24720 (14.9/s) err~22.958
+[   3119s]   final [fp64/gram] evals=25653 (14.9/s) err~22.954
+[   3180s]   final [fp64/gram] evals=26590 (15.0/s) err~22.950
+[   3244s]   final [fp64/gram] evals=27584 (15.0/s) err~22.949
+[   3308s]   final [fp64/gram] evals=28581 (15.0/s) err~22.949
+[   3371s]   final [fp64/gram] evals=29576 (15.0/s) err~22.949
+[   3435s]   final [fp64/gram] evals=30570 (15.0/s) err~22.949
+[   3499s]   final [fp64/gram] evals=31566 (15.1/s) err~22.949
+[   3559s]   final [fp64/gram] evals=32501 (15.1/s) err~22.949
+[   3619s]   final [fp64/gram] evals=33437 (15.1/s) err~22.949
+[   3680s]   final [fp64/gram] evals=34371 (15.1/s) err~22.949
+[   3740s]   final [fp64/gram] evals=35305 (15.1/s) err~22.949
+[   3804s]   final [fp64/gram] evals=36300 (15.1/s) err~22.949
+[   3868s]   final [fp64/gram] evals=37297 (15.1/s) err~22.949
+[   3931s]   final [fp64/gram] evals=38291 (15.1/s) err~22.949
+[   3992s]   final [fp64/gram] evals=39226 (15.1/s) err~22.949
+[   4052s]   final [fp64/gram] evals=40161 (15.2/s) err~22.949
+[   4116s]   final [fp64/gram] evals=41156 (15.2/s) err~22.949
+[   4180s]   final [fp64/gram] evals=42151 (15.2/s) err~22.949
+[   4243s]   final [fp64/gram] evals=43145 (15.2/s) err~22.949
+[   4307s]   final [fp64/gram] evals=44143 (15.2/s) err~22.949
+[   4371s]   final [fp64/gram] evals=45137 (15.2/s) err~22.949
+[   4435s]   final [fp64/gram] evals=46131 (15.2/s) err~22.949
+[   4499s]   final [fp64/gram] evals=47127 (15.2/s) err~22.949
+[   4562s]   final [fp64/gram] evals=48120 (15.2/s) err~22.949
+[   4623s]   final [fp64/gram] evals=49057 (15.2/s) err~22.949
+[   4687s]   final [fp64/gram] evals=50055 (15.2/s) err~22.949
+[   4750s]   final [fp64/gram] evals=51049 (15.2/s) err~22.949
+[   4810s]   final [fp64/gram] done: 51983 evals in 3408s = 15.25 evals/s
+[   4810s] STAGE final shape (5,143,90) exact err 22.953 mHa  (total evals 110901)
+[   4871s]   polish [fp64/gram] evals=1071 (17.8/s) err~22.949
+[   4931s]   polish [fp64/gram] evals=2142 (17.8/s) err~22.949
+[   4936s]   polish [fp64/gram] done: 2237 evals in 126s = 17.79 evals/s
+[   4936s] STAGE polish shape (5,143,90) exact err 22.953 mHa  (total evals 113138)
+[   4936s] FINAL (5, 143, 90) exact err 22.953 mHa, evals 113138, saved /kaggle/working/polish_5_143_90/final_5_143_90.npz
+HIST {"stage": "grow_start", "shape": "(5,143,90)", "error_mHa": 30.89129989707085, "evals": 0, "elapsed_s": 3.1505167484283447}
+HIST {"stage": "grown", "shape": "(5,143,90)", "error_mHa": 30.89129989707085, "evals": 0, "elapsed_s": 8.795533657073975}
+HIST {"stage": "final", "shape": "(5,143,90)", "error_mHa": 22.952679104228984, "evals": 110901, "elapsed_s": 4810.303150177002}
+HIST {"stage": "polish", "shape": "(5,143,90)", "error_mHa": 22.952665789063083, "evals": 113138, "elapsed_s": 4936.189769268036}

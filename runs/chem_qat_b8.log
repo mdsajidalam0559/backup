@@ -1,0 +1,58 @@
+device cpu
+start: error_2 17.1110 mHa
+  [stage 1/8] eval 25: error_2 17.2143 mHa (8 s)
+  [stage 1/8] eval 50: error_2 17.1722 mHa (16 s)
+  [stage 1/8] eval 75: error_2 17.1539 mHa (25 s)
+  [stage 1/8] eval 100: error_2 17.1441 mHa (33 s)
+  [stage 1/8] eval 125: error_2 17.1347 mHa (42 s)
+  [stage 1/8] eval 150: error_2 17.1263 mHa (51 s)
+stage 1: rounded 10725/85800 angles to 8 bits, error_2 17.1233 mHa
+  [stage 2/8] eval 25: error_2 18.0585 mHa (8 s)
+  [stage 2/8] eval 50: error_2 17.6911 mHa (17 s)
+  [stage 2/8] eval 75: error_2 17.5598 mHa (25 s)
+  [stage 2/8] eval 100: error_2 17.4941 mHa (33 s)
+  [stage 2/8] eval 125: error_2 17.4309 mHa (42 s)
+  [stage 2/8] eval 150: error_2 17.3948 mHa (50 s)
+stage 2: rounded 21450/85800 angles to 8 bits, error_2 17.3841 mHa
+  [stage 3/8] eval 25: error_2 19.9436 mHa (8 s)
+  [stage 3/8] eval 50: error_2 18.9421 mHa (17 s)
+  [stage 3/8] eval 75: error_2 18.5441 mHa (26 s)
+  [stage 3/8] eval 100: error_2 18.3449 mHa (34 s)
+  [stage 3/8] eval 125: error_2 18.2090 mHa (43 s)
+  [stage 3/8] eval 150: error_2 18.1022 mHa (51 s)
+stage 3: rounded 32175/85800 angles to 8 bits, error_2 18.0721 mHa
+  [stage 4/8] eval 25: error_2 22.7348 mHa (8 s)
+  [stage 4/8] eval 50: error_2 20.9475 mHa (17 s)
+  [stage 4/8] eval 75: error_2 20.2606 mHa (26 s)
+  [stage 4/8] eval 100: error_2 19.8526 mHa (37 s)
+  [stage 4/8] eval 125: error_2 19.5896 mHa (46 s)
+  [stage 4/8] eval 150: error_2 19.3704 mHa (56 s)
+stage 4: rounded 42900/85800 angles to 8 bits, error_2 19.2920 mHa
+  [stage 5/8] eval 25: error_2 25.3383 mHa (8 s)
+  [stage 5/8] eval 50: error_2 23.1321 mHa (17 s)
+  [stage 5/8] eval 75: error_2 22.2195 mHa (25 s)
+  [stage 5/8] eval 100: error_2 21.6805 mHa (35 s)
+  [stage 5/8] eval 125: error_2 21.2592 mHa (43 s)
+  [stage 5/8] eval 150: error_2 20.9668 mHa (52 s)
+stage 5: rounded 53625/85800 angles to 8 bits, error_2 20.8171 mHa
+  [stage 6/8] eval 25: error_2 29.3823 mHa (9 s)
+  [stage 6/8] eval 50: error_2 26.5954 mHa (17 s)
+  [stage 6/8] eval 75: error_2 25.3563 mHa (26 s)
+  [stage 6/8] eval 100: error_2 24.5553 mHa (35 s)
+  [stage 6/8] eval 125: error_2 23.9885 mHa (44 s)
+  [stage 6/8] eval 150: error_2 23.5397 mHa (53 s)
+stage 6: rounded 64350/85800 angles to 8 bits, error_2 23.4127 mHa
+  [stage 7/8] eval 25: error_2 32.0088 mHa (9 s)
+  [stage 7/8] eval 50: error_2 30.1179 mHa (17 s)
+  [stage 7/8] eval 75: error_2 29.0824 mHa (26 s)
+  [stage 7/8] eval 100: error_2 28.4420 mHa (34 s)
+  [stage 7/8] eval 125: error_2 27.9762 mHa (43 s)
+  [stage 7/8] eval 150: error_2 27.5281 mHa (51 s)
+stage 7: rounded 75075/85800 angles to 8 bits, error_2 27.3956 mHa
+  [stage 8/8] eval 25: error_2 37.6531 mHa (8 s)
+  [stage 8/8] eval 50: error_2 36.8846 mHa (17 s)
+  [stage 8/8] eval 75: error_2 36.6221 mHa (25 s)
+  [stage 8/8] eval 100: error_2 36.4589 mHa (34 s)
+  [stage 8/8] eval 125: error_2 36.3414 mHa (43 s)
+  [stage 8/8] eval 150: error_2 36.2482 mHa (53 s)
+stage 8: rounded 85800/85800 angles to 8 bits, error_2 36.2194 mHa

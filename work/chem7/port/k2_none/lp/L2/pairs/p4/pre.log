@@ -1,0 +1,4 @@
+closure bits a group must meet (this order): [6, 6, 7, 6]
+closure bits in the engine's natural order: [6, 6, 7, 6]
+plans: group 1 400 (5 pass closure), group 2 17; pairs passing both closures tested 4; best kill-column rank on t=5: 75 (75 needed) at plans (272, 14)
+WROTE g0_best.json / g1_best.json

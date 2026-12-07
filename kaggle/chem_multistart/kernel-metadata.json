@@ -1,0 +1,15 @@
+{
+  "id": "sajid0559/qcc-chem-multistart",
+  "title": "qcc chem multistart",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["sajid0559/qcc-chem-work"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

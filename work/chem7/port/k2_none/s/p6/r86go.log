@@ -1,0 +1,2 @@
+19:30:25 start k2 table /home/sajid/Work/google_quantum_ai/work/chem7/tbtable/asm_words.npz pair /home/sajid/Work/google_quantum_ai/work/chem7/port/k2_none/lp/L2/pairs/p6
+19:30:25 no dump:                     ^^^^^^^^^^ FileNotFoundError: [Errno 2] No such file or directory: '/home/sajid/Work/google_quantum_ai/work/chem7/port/k2_none/lp/L2/pairs/p6/g0_best.json' 

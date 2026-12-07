@@ -1,0 +1,4 @@
+#!/bin/bash
+# chem7: python3.10 with the user site (numba) for ThemBones' loader tools; drops -I (which hides ~/.local).
+args=(); for a in "$@"; do [ "$a" = "-I" ] && continue; args+=("$a"); done
+exec /usr/bin/python3.10 "${args[@]}"

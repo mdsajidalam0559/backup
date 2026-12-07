@@ -1,0 +1,16 @@
+Files the notebook (run.py) needs under /kaggle/input (found by recursive glob, any dataset name works):
+
+NEW private dataset  sajid0559/qcc-chem-pubstart-code   <- upload the folder ./dataset/ (about 2 MB)
+  grow_prune.py      the merge/grow-then-prune driver (copy of work/optlab_grow/grow_prune.py)
+  lib.py             UPDATED lib: load_public() reads $OPTLAB_PUBLIC (falls back to the old local path).
+                     run.py takes lib.py from the SAME folder as grow_prune.py, so the stale lib.py in qcc-chem-work is ignored.
+  opt.py             only imported for from-scratch / grown starts (not used by --init public); shipped for completeness
+  public_state.npz   copy of work/chem/public/state.npz (keys 'vectors', 'w'): the public (8,143,44) table
+  dataset-metadata.json
+
+EXISTING private dataset  sajid0559/qcc-chem-work   (already on Kaggle, unchanged)
+  Ms.npz             target matrix + eigenpairs ('Ms','ev','V'), 137 MB  -> $OPTLAB_MS
+
+Notebook: run.py + kernel-metadata.json (private, GPU T4 x2, no internet).
+If only one GPU is attached the 8 jobs run sequentially (~13 h): trim JOBS in run.py to the first 4.
+Nothing here has been pushed.

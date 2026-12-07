@@ -1,0 +1,6 @@
+kept groups [0, 1, 2, 3, 7]; shape (5,143,90); start error_2 6348.028 mHa
+sweep 1: error_2 1032.616 mHa (23 s)
+sweep 2: error_2 819.803 mHa (39 s)
+sweep 3: error_2 738.319 mHa (54 s)
+sweep 4: error_2 692.553 mHa (69 s)
+sweep 5: error_2 662.714 mHa (84 s)

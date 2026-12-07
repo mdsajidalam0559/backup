@@ -1,0 +1,11 @@
+start R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] 15.469809293899644
+lam 1.0e-04 err 15.320 penalized mass 1.048e-01 t=34
+lam 5.0e-04 err 15.258 penalized mass 1.001e-01 t=65
+lam 2.5e-03 err 16.604 penalized mass 5.291e-02 t=95
+lam 1.2e-02 err 18.900 penalized mass 1.467e-02 t=130
+lam 6.0e-02 err 19.012 penalized mass 1.427e-03 t=162
+lam 3.0e-01 err 19.826 penalized mass 2.138e-04 t=196
+after delete R=5 B=[143, 143, 271, 271, 271] C=[90, 90, 90, 90, 90]: 26.440, after sweep 24.061
+polish evals 100 err 19.026 t=263
+polish evals 200 err 17.750 t=328
+polish evals 300 err 17.101 t=393

@@ -1,0 +1,5 @@
+09:16:52 start k2 table /home/sajid/Work/google_quantum_ai/work/chem7/almond/table_almond.npz pair /home/sajid/Work/google_quantum_ai/work/chem7/almond/k2_prev/lp/L2/pairs/p47
+09:18:01 census: 5 84 {'psi': '0x1367', 'payer': 11, 'rels': [[13, 17], [13, 22], [19, 23]], 'coef_rank': 225, 'deficit': 0}
+09:18:06 solve 1 (payer 19 rel 11+17,11+22,13+23 psi 0x2167): SUMMARY {"draws": 1, "consistent1": 1, "rank_met": 1, "prices": [35]}
+09:18:52 loader 1: CLOSED 149 products, emit_c4 toffoli 223 (checked)
+09:18:52 DONE emit_c4 toffoli 223

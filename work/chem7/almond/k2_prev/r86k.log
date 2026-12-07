@@ -1,0 +1,7 @@
+21:53:37Z k2 start table /home/sajid/Work/google_quantum_ai/work/chem7/almond/table_almond.npz batches prev cores 1 2 3 4 5 1 2 3
+22:02:02Z k2 row24b: 22:02:02 end without 148; pairs 48
+22:15:39Z k2 deliverable pairs: 
+best: CLOSED 149 products, emit_c4 toffoli 223
+best: CLOSED 149 products, emit_c4 toffoli 223
+best: CLOSED 149 products, emit_c4 toffoli 223
+22:15:39Z k2 end

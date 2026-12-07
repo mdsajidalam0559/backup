@@ -1,0 +1,317 @@
+[      3s] loaded init /kaggle/input/datasets/afshanperween/qcc-chem7-fit-inputs/tb10.npz: (10,127,46) err 19.999 mHa
+[      3s] STAGE grow_start shape (10,127,46) exact err 19.999 mHa  (total evals 0)
+[     68s]   grow [fp32/direct] evals=2229 (37.0/s) err~13.629
+[    128s]   grow [fp32/direct] evals=4434 (36.9/s) err~12.993
+[    188s]   grow [fp32/direct] evals=6629 (36.8/s) err~12.695
+[    249s]   grow [fp32/direct] evals=8808 (36.6/s) err~12.518
+[    309s]   grow [fp32/direct] evals=10975 (36.5/s) err~12.399
+[    369s]   grow [fp32/direct] evals=13125 (36.4/s) err~12.310
+[    430s]   grow [fp32/direct] evals=15331 (36.4/s) err~12.243
+[    491s]   grow [fp32/direct] evals=17530 (36.3/s) err~12.187
+[    551s]   grow [fp32/direct] evals=19726 (36.3/s) err~12.142
+[    612s]   grow [fp32/direct] evals=21932 (36.3/s) err~12.107
+[    673s]   grow [fp32/direct] evals=24134 (36.3/s) err~12.079
+[    680s]   grow [fp32/direct] done: 24426 evals in 672s = 36.34 evals/s
+[    742s]   grow [fp64/gram] evals=997 (16.1/s) err~12.075
+[    804s]   grow [fp64/gram] evals=1995 (16.1/s) err~12.075
+[    866s]   grow [fp64/gram] evals=2990 (16.1/s) err~12.075
+[    927s]   grow [fp64/gram] evals=3985 (16.1/s) err~12.075
+[    989s]   grow [fp64/gram] evals=4980 (16.1/s) err~12.075
+[   1051s]   grow [fp64/gram] evals=5976 (16.1/s) err~12.075
+[   1112s]   grow [fp64/gram] evals=6971 (16.1/s) err~12.075
+[   1174s]   grow [fp64/gram] evals=7969 (16.1/s) err~12.075
+[   1236s]   grow [fp64/gram] evals=8966 (16.1/s) err~12.075
+[   1298s]   grow [fp64/gram] evals=9961 (16.1/s) err~12.075
+[   1359s]   grow [fp64/gram] evals=10957 (16.1/s) err~12.075
+[   1421s]   grow [fp64/gram] evals=11955 (16.1/s) err~12.075
+[   1483s]   grow [fp64/gram] evals=12952 (16.1/s) err~12.074
+[   1545s]   grow [fp64/gram] evals=13949 (16.1/s) err~12.074
+[   1606s]   grow [fp64/gram] evals=14945 (16.1/s) err~12.074
+[   1668s]   grow [fp64/gram] evals=15941 (16.1/s) err~12.074
+[   1730s]   grow [fp64/gram] evals=16936 (16.1/s) err~12.074
+[   1792s]   grow [fp64/gram] evals=17932 (16.1/s) err~12.074
+[   1803s]   grow [fp64/gram] done: 18118 evals in 1123s = 16.13 evals/s
+[   1803s] STAGE grown shape (10,127,46) exact err 12.082 mHa  (total evals 42544)
+[   1808s] shrink 1/12 -> (10,123,45): after prune 80.208, after sweeps 57.208 mHa
+[   1869s]   stage1 [fp32/direct] evals=2261 (37.1/s) err~14.270
+[   1930s]   stage1 [fp32/direct] evals=4475 (36.8/s) err~13.749
+[   1990s]   stage1 [fp32/direct] evals=6683 (36.8/s) err~13.420
+[   2051s]   stage1 [fp32/direct] evals=8934 (36.8/s) err~13.156
+[   2111s]   stage1 [fp32/direct] evals=11133 (36.7/s) err~12.948
+[   2171s]   stage1 [fp32/direct] evals=13328 (36.7/s) err~12.774
+[   2233s]   stage1 [fp32/direct] evals=15573 (36.7/s) err~12.617
+[   2248s]   stage1 [fp32/direct] done: 16135 evals in 440s = 36.69 evals/s
+[   2255s]   stage1 [fp64/gram] done: 106 evals in 7s = 15.03 evals/s
+[   2255s] STAGE shrink1 shape (10,123,45) exact err 12.582 mHa  (total evals 58785)
+[   2261s] shrink 2/12 -> (10,119,44): after prune 107.974, after sweeps 78.033 mHa
+[   2322s]   stage2 [fp32/direct] evals=2319 (38.0/s) err~15.555
+[   2383s]   stage2 [fp32/direct] evals=4605 (37.7/s) err~14.691
+[   2443s]   stage2 [fp32/direct] evals=6867 (37.7/s) err~14.300
+[   2503s]   stage2 [fp32/direct] evals=9124 (37.7/s) err~14.034
+[   2564s]   stage2 [fp32/direct] evals=11426 (37.7/s) err~13.828
+[   2608s]   stage2 [fp32/direct] done: 13061 evals in 347s = 37.63 evals/s
+[   2614s]   stage2 [fp64/gram] done: 106 evals in 6s = 16.38 evals/s
+[   2614s] STAGE shrink2 shape (10,119,44) exact err 13.704 mHa  (total evals 71952)
+[   2619s] shrink 3/12 -> (10,116,43): after prune 89.122, after sweeps 65.196 mHa
+[   2680s]   stage3 [fp32/direct] evals=2321 (38.2/s) err~16.018
+[   2740s]   stage3 [fp32/direct] evals=4596 (38.1/s) err~15.412
+[   2801s]   stage3 [fp32/direct] evals=6904 (37.9/s) err~15.092
+[   2862s]   stage3 [fp32/direct] evals=9206 (37.8/s) err~14.870
+[   2885s]   stage3 [fp32/direct] done: 10075 evals in 266s = 37.84 evals/s
+[   2892s]   stage3 [fp64/gram] done: 111 evals in 7s = 16.62 evals/s
+[   2892s] STAGE shrink3 shape (10,116,43) exact err 14.797 mHa  (total evals 82138)
+[   2897s] shrink 4/12 -> (10,114,42): after prune 81.717, after sweeps 56.386 mHa
+[   2957s]   stage4 [fp32/direct] evals=2310 (38.1/s) err~16.691
+[   3019s]   stage4 [fp32/direct] evals=4639 (38.1/s) err~16.121
+[   3080s]   stage4 [fp32/direct] evals=6943 (37.9/s) err~15.851
+[   3111s]   stage4 [fp32/direct] done: 8121 evals in 214s = 37.89 evals/s
+[   3117s]   stage4 [fp64/gram] done: 108 evals in 6s = 16.71 evals/s
+[   3118s] STAGE shrink4 shape (10,114,42) exact err 15.747 mHa  (total evals 90367)
+[   3123s] shrink 5/12 -> (10,112,42): after prune 80.430, after sweeps 62.039 mHa
+[   3183s]   stage5 [fp32/direct] evals=2318 (38.5/s) err~16.889
+[   3244s]   stage5 [fp32/direct] evals=4635 (38.3/s) err~16.513
+[   3299s]   stage5 [fp32/direct] done: 6733 evals in 176s = 38.20 evals/s
+[   3305s]   stage5 [fp64/gram] done: 105 evals in 6s = 16.77 evals/s
+[   3305s] STAGE shrink5 shape (10,112,42) exact err 16.312 mHa  (total evals 97205)
+[   3310s] shrink 6/12 -> (10,111,42): after prune 67.259, after sweeps 46.732 mHa
+[   3371s]   stage6 [fp32/direct] evals=2310 (38.3/s) err~17.011
+[   3431s]   stage6 [fp32/direct] evals=4618 (38.2/s) err~16.734
+[   3436s]   stage6 [fp32/direct] done: 4823 evals in 126s = 38.25 evals/s
+[   3443s]   stage6 [fp64/gram] done: 103 evals in 6s = 16.85 evals/s
+[   3443s] STAGE shrink6 shape (10,111,42) exact err 16.713 mHa  (total evals 102131)
+[   3447s] shrink 7/12 -> (10,110,42): after prune 76.451, after sweeps 49.738 mHa
+[   3508s]   stage7 [fp32/direct] evals=2356 (38.9/s) err~17.469
+[   3568s]   stage7 [fp32/direct] evals=4667 (38.5/s) err~17.131
+[   3612s]   stage7 [fp32/direct] done: 6355 evals in 165s = 38.50 evals/s
+[   3619s]   stage7 [fp64/gram] done: 108 evals in 6s = 16.89 evals/s
+[   3619s] STAGE shrink7 shape (10,110,42) exact err 16.969 mHa  (total evals 108594)
+[   3623s] shrink 8/12 -> (10,109,42): after prune 70.549, after sweeps 51.581 mHa
+[   3683s]   stage8 [fp32/direct] evals=2317 (38.6/s) err~17.529
+[   3723s]   stage8 [fp32/direct] done: 3801 evals in 99s = 38.30 evals/s
+[   3729s]   stage8 [fp64/gram] done: 107 evals in 6s = 16.83 evals/s
+[   3729s] STAGE shrink8 shape (10,109,42) exact err 17.357 mHa  (total evals 112502)
+[   3734s] shrink 9/12 -> (10,108,42): after prune 76.244, after sweeps 53.140 mHa
+[   3795s]   stage9 [fp32/direct] evals=2360 (38.7/s) err~18.089
+[   3855s]   stage9 [fp32/direct] evals=4670 (38.4/s) err~17.773
+[   3906s]   stage9 [fp32/direct] done: 6613 evals in 172s = 38.46 evals/s
+[   3912s]   stage9 [fp64/gram] done: 106 evals in 6s = 16.87 evals/s
+[   3912s] STAGE shrink9 shape (10,108,42) exact err 17.580 mHa  (total evals 119221)
+[   3917s] shrink 10/12 -> (10,108,42): after prune 17.580, after sweeps 17.579 mHa
+[   3919s]   stage10 [fp32/direct] done: 103 evals in 2s = 44.12 evals/s
+[   3925s]   stage10 [fp64/gram] done: 106 evals in 6s = 16.93 evals/s
+[   3925s] STAGE shrink10 shape (10,108,42) exact err 17.575 mHa  (total evals 119430)
+[   3930s] shrink 11/12 -> (10,108,42): after prune 17.575, after sweeps 17.575 mHa
+[   3933s]   stage11 [fp32/direct] done: 106 evals in 2s = 45.13 evals/s
+[   3939s]   stage11 [fp64/gram] done: 105 evals in 6s = 16.95 evals/s
+[   3939s] STAGE shrink11 shape (10,108,42) exact err 17.572 mHa  (total evals 119641)
+[   3944s] shrink 12/12 -> (10,108,42): after prune 17.572, after sweeps 17.572 mHa
+[   4005s]   stage12 [fp32/direct] evals=2326 (38.3/s) err~17.446
+[   4066s]   stage12 [fp32/direct] evals=4674 (38.3/s) err~17.287
+[   4127s]   stage12 [fp32/direct] evals=7022 (38.4/s) err~17.151
+[   4188s]   stage12 [fp32/direct] evals=9368 (38.4/s) err~17.043
+[   4249s]   stage12 [fp32/direct] evals=11714 (38.4/s) err~16.956
+[   4310s]   stage12 [fp32/direct] evals=14060 (38.4/s) err~16.887
+[   4372s]   stage12 [fp32/direct] evals=16406 (38.4/s) err~16.826
+[   4432s]   stage12 [fp32/direct] evals=18701 (38.3/s) err~16.771
+[   4493s]   stage12 [fp32/direct] evals=21047 (38.3/s) err~16.723
+[   4554s]   stage12 [fp32/direct] evals=23393 (38.3/s) err~16.681
+[   4615s]   stage12 [fp32/direct] evals=25739 (38.3/s) err~16.643
+[   4675s]   stage12 [fp32/direct] evals=28034 (38.3/s) err~16.608
+[   4736s]   stage12 [fp32/direct] evals=30329 (38.3/s) err~16.575
+[   4797s]   stage12 [fp32/direct] evals=32675 (38.3/s) err~16.541
+[   4858s]   stage12 [fp32/direct] evals=35021 (38.3/s) err~16.511
+[   4906s]   stage12 [fp32/direct] done: 36888 evals in 962s = 38.33 evals/s
+[   4970s]   stage12 [fp64/gram] evals=1033 (16.3/s) err~16.486
+[   5031s]   stage12 [fp64/gram] evals=2018 (16.2/s) err~16.480
+[   5093s]   stage12 [fp64/gram] evals=2968 (15.9/s) err~16.465
+[   5154s]   stage12 [fp64/gram] evals=3907 (15.8/s) err~16.452
+[   5216s]   stage12 [fp64/gram] evals=4858 (15.7/s) err~16.441
+[   5278s]   stage12 [fp64/gram] evals=5821 (15.7/s) err~16.429
+[   5340s]   stage12 [fp64/gram] evals=6780 (15.7/s) err~16.418
+[   5402s]   stage12 [fp64/gram] evals=7753 (15.6/s) err~16.408
+[   5464s]   stage12 [fp64/gram] evals=8710 (15.6/s) err~16.398
+[   5527s]   stage12 [fp64/gram] evals=9675 (15.6/s) err~16.388
+[   5590s]   stage12 [fp64/gram] evals=10650 (15.6/s) err~16.378
+[   5652s]   stage12 [fp64/gram] evals=11617 (15.6/s) err~16.369
+[   5715s]   stage12 [fp64/gram] evals=12588 (15.6/s) err~16.360
+[   5777s]   stage12 [fp64/gram] evals=13561 (15.6/s) err~16.351
+[   5840s]   stage12 [fp64/gram] evals=14535 (15.6/s) err~16.342
+[   5903s]   stage12 [fp64/gram] evals=15520 (15.6/s) err~16.334
+[   5964s]   stage12 [fp64/gram] evals=16454 (15.6/s) err~16.327
+[   6025s]   stage12 [fp64/gram] evals=17409 (15.6/s) err~16.320
+[   6087s]   stage12 [fp64/gram] evals=18376 (15.6/s) err~16.314
+[   6149s]   stage12 [fp64/gram] evals=19348 (15.6/s) err~16.307
+[   6209s]   stage12 [fp64/gram] evals=20294 (15.6/s) err~16.301
+[   6271s]   stage12 [fp64/gram] evals=21273 (15.6/s) err~16.294
+[   6333s]   stage12 [fp64/gram] evals=22253 (15.6/s) err~16.289
+[   6394s]   stage12 [fp64/gram] evals=23247 (15.6/s) err~16.288
+[   6456s]   stage12 [fp64/gram] evals=24223 (15.6/s) err~16.288
+[   6518s]   stage12 [fp64/gram] evals=25176 (15.6/s) err~16.287
+[   6579s]   stage12 [fp64/gram] evals=26128 (15.6/s) err~16.287
+[   6641s]   stage12 [fp64/gram] evals=27079 (15.6/s) err~16.287
+[   6703s]   stage12 [fp64/gram] evals=28031 (15.6/s) err~16.287
+[   6764s]   stage12 [fp64/gram] evals=28978 (15.6/s) err~16.287
+[   6825s]   stage12 [fp64/gram] evals=29925 (15.6/s) err~16.287
+[   6887s]   stage12 [fp64/gram] evals=30875 (15.6/s) err~16.287
+[   6948s]   stage12 [fp64/gram] evals=31819 (15.6/s) err~16.287
+[   7010s]   stage12 [fp64/gram] evals=32767 (15.6/s) err~16.287
+[   7071s]   stage12 [fp64/gram] evals=33707 (15.6/s) err~16.287
+[   7132s]   stage12 [fp64/gram] evals=34646 (15.6/s) err~16.287
+[   7193s]   stage12 [fp64/gram] evals=35586 (15.6/s) err~16.287
+[   7253s]   stage12 [fp64/gram] evals=36521 (15.6/s) err~16.287
+[   7314s]   stage12 [fp64/gram] evals=37453 (15.6/s) err~16.287
+[   7374s]   stage12 [fp64/gram] evals=38386 (15.6/s) err~16.287
+[   7435s]   stage12 [fp64/gram] evals=39314 (15.5/s) err~16.287
+[   7495s]   stage12 [fp64/gram] evals=40240 (15.5/s) err~16.287
+[   7559s]   stage12 [fp64/gram] evals=41213 (15.5/s) err~16.287
+[   7622s]   stage12 [fp64/gram] evals=42184 (15.5/s) err~16.287
+[   7685s]   stage12 [fp64/gram] evals=43154 (15.5/s) err~16.287
+[   7745s]   stage12 [fp64/gram] evals=44080 (15.5/s) err~16.287
+[   7805s]   stage12 [fp64/gram] evals=45009 (15.5/s) err~16.287
+[   7866s]   stage12 [fp64/gram] evals=45943 (15.5/s) err~16.286
+[   7926s]   stage12 [fp64/gram] evals=46878 (15.5/s) err~16.286
+[   7987s]   stage12 [fp64/gram] evals=47822 (15.5/s) err~16.286
+[   8048s]   stage12 [fp64/gram] evals=48760 (15.5/s) err~16.286
+[   8109s]   stage12 [fp64/gram] evals=49707 (15.5/s) err~16.286
+[   8170s]   stage12 [fp64/gram] evals=50650 (15.5/s) err~16.286
+[   8231s]   stage12 [fp64/gram] evals=51603 (15.5/s) err~16.286
+[   8293s]   stage12 [fp64/gram] evals=52557 (15.5/s) err~16.286
+[   8354s]   stage12 [fp64/gram] evals=53509 (15.5/s) err~16.286
+[   8416s]   stage12 [fp64/gram] evals=54471 (15.5/s) err~16.286
+[   8478s]   stage12 [fp64/gram] evals=55434 (15.5/s) err~16.286
+[   8540s]   stage12 [fp64/gram] evals=56405 (15.5/s) err~16.286
+[   8601s]   stage12 [fp64/gram] evals=57355 (15.5/s) err~16.284
+[   8662s]   stage12 [fp64/gram] evals=58355 (15.5/s) err~16.284
+[   8724s]   stage12 [fp64/gram] evals=59354 (15.5/s) err~16.284
+[   8786s]   stage12 [fp64/gram] evals=60353 (15.6/s) err~16.284
+[   8847s]   stage12 [fp64/gram] evals=61354 (15.6/s) err~16.284
+[   8909s]   stage12 [fp64/gram] evals=62353 (15.6/s) err~16.284
+[   8971s]   stage12 [fp64/gram] evals=63351 (15.6/s) err~16.284
+[   9032s]   stage12 [fp64/gram] evals=64351 (15.6/s) err~16.284
+[   9094s]   stage12 [fp64/gram] evals=65350 (15.6/s) err~16.284
+[   9155s]   stage12 [fp64/gram] evals=66350 (15.6/s) err~16.284
+[   9217s]   stage12 [fp64/gram] evals=67349 (15.6/s) err~16.284
+[   9278s]   stage12 [fp64/gram] evals=68345 (15.6/s) err~16.284
+[   9339s]   stage12 [fp64/gram] evals=69345 (15.6/s) err~16.284
+[   9401s]   stage12 [fp64/gram] evals=70345 (15.7/s) err~16.284
+[   9462s]   stage12 [fp64/gram] evals=71345 (15.7/s) err~16.284
+[   9523s]   stage12 [fp64/gram] evals=72342 (15.7/s) err~16.284
+[   9585s]   stage12 [fp64/gram] evals=73339 (15.7/s) err~16.284
+[   9646s]   stage12 [fp64/gram] evals=74334 (15.7/s) err~16.284
+[   9707s]   stage12 [fp64/gram] evals=75331 (15.7/s) err~16.284
+[   9768s]   stage12 [fp64/gram] evals=76330 (15.7/s) err~16.284
+[   9829s]   stage12 [fp64/gram] evals=77327 (15.7/s) err~16.284
+[   9891s]   stage12 [fp64/gram] evals=78324 (15.7/s) err~16.284
+[   9952s]   stage12 [fp64/gram] evals=79323 (15.7/s) err~16.284
+[  10014s]   stage12 [fp64/gram] evals=80321 (15.7/s) err~16.284
+[  10075s]   stage12 [fp64/gram] evals=81319 (15.7/s) err~16.284
+[  10136s]   stage12 [fp64/gram] evals=82317 (15.7/s) err~16.284
+[  10197s]   stage12 [fp64/gram] evals=83312 (15.7/s) err~16.284
+[  10258s]   stage12 [fp64/gram] evals=84308 (15.8/s) err~16.284
+[  10320s]   stage12 [fp64/gram] evals=85307 (15.8/s) err~16.284
+[  10381s]   stage12 [fp64/gram] evals=86303 (15.8/s) err~16.284
+[  10443s]   stage12 [fp64/gram] evals=87298 (15.8/s) err~16.284
+[  10504s]   stage12 [fp64/gram] evals=88297 (15.8/s) err~16.284
+[  10566s]   stage12 [fp64/gram] evals=89297 (15.8/s) err~16.283
+[  10627s]   stage12 [fp64/gram] evals=90298 (15.8/s) err~16.283
+[  10688s]   stage12 [fp64/gram] evals=91295 (15.8/s) err~16.283
+[  10749s]   stage12 [fp64/gram] evals=92292 (15.8/s) err~16.283
+[  10810s]   stage12 [fp64/gram] evals=93287 (15.8/s) err~16.283
+[  10872s]   stage12 [fp64/gram] evals=94284 (15.8/s) err~16.283
+[  10933s]   stage12 [fp64/gram] evals=95283 (15.8/s) err~16.283
+[  10995s]   stage12 [fp64/gram] evals=96281 (15.8/s) err~16.283
+[  11056s]   stage12 [fp64/gram] evals=97279 (15.8/s) err~16.283
+[  11118s]   stage12 [fp64/gram] evals=98279 (15.8/s) err~16.283
+[  11179s]   stage12 [fp64/gram] evals=99274 (15.8/s) err~16.283
+[  11240s]   stage12 [fp64/gram] evals=100270 (15.8/s) err~16.283
+[  11302s]   stage12 [fp64/gram] evals=101268 (15.8/s) err~16.283
+[  11363s]   stage12 [fp64/gram] evals=102263 (15.8/s) err~16.283
+[  11424s]   stage12 [fp64/gram] evals=103260 (15.8/s) err~16.283
+[  11486s]   stage12 [fp64/gram] evals=104257 (15.8/s) err~16.283
+[  11547s]   stage12 [fp64/gram] evals=105258 (15.8/s) err~16.283
+[  11609s]   stage12 [fp64/gram] evals=106257 (15.9/s) err~16.283
+[  11670s]   stage12 [fp64/gram] evals=107254 (15.9/s) err~16.283
+[  11732s]   stage12 [fp64/gram] evals=108254 (15.9/s) err~16.283
+[  11793s]   stage12 [fp64/gram] evals=109251 (15.9/s) err~16.283
+[  11854s]   stage12 [fp64/gram] evals=110249 (15.9/s) err~16.283
+[  11915s]   stage12 [fp64/gram] evals=111246 (15.9/s) err~16.283
+[  11977s]   stage12 [fp64/gram] evals=112242 (15.9/s) err~16.283
+[  12038s]   stage12 [fp64/gram] evals=113241 (15.9/s) err~16.283
+[  12099s]   stage12 [fp64/gram] evals=114240 (15.9/s) err~16.283
+[  12161s]   stage12 [fp64/gram] evals=115238 (15.9/s) err~16.283
+[  12222s]   stage12 [fp64/gram] evals=116232 (15.9/s) err~16.283
+[  12283s]   stage12 [fp64/gram] evals=117229 (15.9/s) err~16.283
+[  12344s]   stage12 [fp64/gram] evals=118227 (15.9/s) err~16.283
+[  12405s]   stage12 [fp64/gram] evals=119225 (15.9/s) err~16.283
+[  12466s]   stage12 [fp64/gram] evals=120220 (15.9/s) err~16.283
+[  12527s]   stage12 [fp64/gram] evals=121217 (15.9/s) err~16.283
+[  12589s]   stage12 [fp64/gram] evals=122216 (15.9/s) err~16.283
+[  12650s]   stage12 [fp64/gram] evals=123214 (15.9/s) err~16.283
+[  12711s]   stage12 [fp64/gram] evals=124216 (15.9/s) err~16.283
+[  12773s]   stage12 [fp64/gram] evals=125215 (15.9/s) err~16.283
+[  12834s]   stage12 [fp64/gram] evals=126211 (15.9/s) err~16.283
+[  12895s]   stage12 [fp64/gram] evals=127210 (15.9/s) err~16.283
+[  12956s]   stage12 [fp64/gram] evals=128205 (15.9/s) err~16.283
+[  13017s]   stage12 [fp64/gram] evals=129201 (15.9/s) err~16.283
+[  13078s]   stage12 [fp64/gram] evals=130195 (15.9/s) err~16.283
+[  13139s]   stage12 [fp64/gram] evals=131191 (15.9/s) err~16.283
+[  13201s]   stage12 [fp64/gram] evals=132191 (15.9/s) err~16.283
+[  13262s]   stage12 [fp64/gram] evals=133191 (15.9/s) err~16.283
+[  13323s]   stage12 [fp64/gram] evals=134188 (15.9/s) err~16.283
+[  13384s]   stage12 [fp64/gram] evals=135187 (15.9/s) err~16.283
+[  13445s]   stage12 [fp64/gram] evals=136184 (15.9/s) err~16.283
+[  13507s]   stage12 [fp64/gram] evals=137182 (16.0/s) err~16.283
+[  13568s]   stage12 [fp64/gram] evals=138176 (16.0/s) err~16.283
+[  13629s]   stage12 [fp64/gram] evals=139176 (16.0/s) err~16.283
+[  13690s]   stage12 [fp64/gram] evals=140173 (16.0/s) err~16.283
+[  13751s]   stage12 [fp64/gram] evals=141171 (16.0/s) err~16.283
+[  13813s]   stage12 [fp64/gram] evals=142168 (16.0/s) err~16.283
+[  13874s]   stage12 [fp64/gram] evals=143168 (16.0/s) err~16.283
+[  13935s]   stage12 [fp64/gram] evals=144168 (16.0/s) err~16.283
+[  13995s]   stage12 [fp64/gram] evals=145163 (16.0/s) err~16.283
+[  14056s]   stage12 [fp64/gram] evals=146160 (16.0/s) err~16.283
+[  14117s]   stage12 [fp64/gram] evals=147157 (16.0/s) err~16.283
+[  14178s]   stage12 [fp64/gram] evals=148154 (16.0/s) err~16.282
+[  14239s]   stage12 [fp64/gram] evals=149151 (16.0/s) err~16.282
+[  14300s]   stage12 [fp64/gram] evals=150147 (16.0/s) err~16.282
+[  14360s]   stage12 [fp64/gram] evals=151142 (16.0/s) err~16.282
+[  14421s]   stage12 [fp64/gram] evals=152141 (16.0/s) err~16.282
+[  14482s]   stage12 [fp64/gram] evals=153136 (16.0/s) err~16.282
+[  14543s]   stage12 [fp64/gram] evals=154131 (16.0/s) err~16.282
+[  14604s]   stage12 [fp64/gram] evals=155127 (16.0/s) err~16.282
+[  14665s]   stage12 [fp64/gram] evals=156125 (16.0/s) err~16.282
+[  14726s]   stage12 [fp64/gram] evals=157124 (16.0/s) err~16.282
+[  14787s]   stage12 [fp64/gram] evals=158125 (16.0/s) err~16.282
+[  14848s]   stage12 [fp64/gram] evals=159123 (16.0/s) err~16.282
+[  14909s]   stage12 [fp64/gram] evals=160124 (16.0/s) err~16.282
+[  14970s]   stage12 [fp64/gram] evals=161120 (16.0/s) err~16.282
+[  15031s]   stage12 [fp64/gram] evals=162118 (16.0/s) err~16.282
+[  15091s]   stage12 [fp64/gram] evals=163113 (16.0/s) err~16.282
+[  15152s]   stage12 [fp64/gram] evals=164107 (16.0/s) err~16.282
+[  15213s]   stage12 [fp64/gram] evals=165104 (16.0/s) err~16.282
+[  15274s]   stage12 [fp64/gram] evals=166102 (16.0/s) err~16.282
+[  15334s]   stage12 [fp64/gram] evals=167097 (16.0/s) err~16.282
+[  15395s]   stage12 [fp64/gram] evals=168093 (16.0/s) err~16.282
+[  15456s]   stage12 [fp64/gram] evals=169088 (16.0/s) err~16.282
+[  15517s]   stage12 [fp64/gram] evals=170089 (16.0/s) err~16.282
+[  15578s]   stage12 [fp64/gram] evals=171084 (16.0/s) err~16.282
+[  15626s]   stage12 [fp64/gram] done: 171871 evals in 10719s = 16.03 evals/s
+[  15626s] STAGE final shape (10,108,42) exact err 16.287 mHa  (total evals 328400)
+[  15637s]   polish [fp64/gram] done: 208 evals in 11s = 18.30 evals/s
+[  15637s] STAGE polish shape (10,108,42) exact err 16.287 mHa  (total evals 328608)
+[  15638s] FINAL (10, 108, 42) exact err 16.287 mHa, evals 328608, saved /kaggle/working/shape_10_108_42/final_10_108_42.npz
+HIST {"stage": "grow_start", "shape": "(10,127,46)", "error_mHa": 19.99919989118032, "evals": 0, "elapsed_s": 2.9838485717773438}
+HIST {"stage": "grown", "shape": "(10,127,46)", "error_mHa": 12.081593873739639, "evals": 42544, "elapsed_s": 1803.4767897129059}
+HIST {"stage": "shrink1", "shape": "(10,123,45)", "error_mHa": 12.581984111459223, "evals": 58785, "elapsed_s": 2255.385922193527}
+HIST {"stage": "shrink2", "shape": "(10,119,44)", "error_mHa": 13.704285111656556, "evals": 71952, "elapsed_s": 2614.235512971878}
+HIST {"stage": "shrink3", "shape": "(10,116,43)", "error_mHa": 14.796581520804347, "evals": 82138, "elapsed_s": 2891.963991880417}
+HIST {"stage": "shrink4", "shape": "(10,114,42)", "error_mHa": 15.74748277109575, "evals": 90367, "elapsed_s": 3117.700145483017}
+HIST {"stage": "shrink5", "shape": "(10,112,42)", "error_mHa": 16.31182630448808, "evals": 97205, "elapsed_s": 3305.382422208786}
+HIST {"stage": "shrink6", "shape": "(10,111,42)", "error_mHa": 16.713428537378974, "evals": 102131, "elapsed_s": 3442.745296239853}
+HIST {"stage": "shrink7", "shape": "(10,110,42)", "error_mHa": 16.969283063500566, "evals": 108594, "elapsed_s": 3618.8513009548187}
+HIST {"stage": "shrink8", "shape": "(10,109,42)", "error_mHa": 17.357084086656656, "evals": 112502, "elapsed_s": 3729.1103937625885}
+HIST {"stage": "shrink9", "shape": "(10,108,42)", "error_mHa": 17.58045873460388, "evals": 119221, "elapsed_s": 3911.9833691120148}
+HIST {"stage": "shrink10", "shape": "(10,108,42)", "error_mHa": 17.57521579583583, "evals": 119430, "elapsed_s": 3925.471279144287}
+HIST {"stage": "shrink11", "shape": "(10,108,42)", "error_mHa": 17.57243704575151, "evals": 119641, "elapsed_s": 3939.054621219635}
+HIST {"stage": "final", "shape": "(10,108,42)", "error_mHa": 16.28748944429697, "evals": 328400, "elapsed_s": 15625.782923936844}
+HIST {"stage": "polish", "shape": "(10,108,42)", "error_mHa": 16.28748860844076, "evals": 328608, "elapsed_s": 15637.281460762024}

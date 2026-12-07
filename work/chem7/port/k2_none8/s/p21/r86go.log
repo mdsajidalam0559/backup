@@ -1,0 +1,2 @@
+19:48:20 start k2 table /home/sajid/Work/google_quantum_ai/work/chem7/tbtable/asm_words.npz pair /home/sajid/Work/google_quantum_ai/work/chem7/port/k2_none8/lp/L2/pairs/p21
+19:50:19 census: 0 0 {'psi': '0x8db', 'payer': 11, 'rels': [[12], [13], [14]], 'coef_rank': 102, 'deficit': 1}

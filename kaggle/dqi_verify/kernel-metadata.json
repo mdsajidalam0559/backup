@@ -1,0 +1,15 @@
+{
+  "id": "sajid0559/qcc-dqi-verify",
+  "title": "qcc dqi verify",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["sajid0559/qcc-dqi-verify-ticket"],
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "kernel_sources": [],
+  "model_sources": []
+}

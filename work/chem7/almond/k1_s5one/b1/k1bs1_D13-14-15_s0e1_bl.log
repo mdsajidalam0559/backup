@@ -1,0 +1,16 @@
+   skipped: partition seed 1, helpers per point (6, 1, 1): R62: no consistent class in --cls tries
+   skipped: partition seed 4, helpers per point (6, 1, 1): R62: no consistent class in --cls tries
+   skipped: partition seed 6, helpers per point (6, 1, 1): R62: no consistent class in --cls tries
+   skipped: partition seed 7, helpers per point (6, 1, 1): R62: no consistent class in --cls tries
+   skipped: partition seed 9, helpers per point (6, 1, 1): R62: no consistent class in --cls tries
+   skipped: partition seed 10, helpers per point (6, 1, 1): R62: no consistent class in --cls tries
+   point 13: spill only 298 unknowns -> 3 cells emptied; with 6 helpers 2266 unknowns -> 30 cells emptied (rank 2235 = 2280)
+   point 14: spill only 298 unknowns -> 3 cells emptied; with 1 helpers 626 unknowns -> 8 cells emptied (rank 600 = 608)
+   point 15: spill only 298 unknowns -> 3 cells emptied; with 1 helpers 626 unknowns -> 8 cells emptied (rank 600 = 608)
+   C-4 conditions for the 68-AND cache: stage-A forms outside H_V 0; helper classes outside 0; point-stage forms outside 0; WIRES whose pure block part is outside H_V 2 (not fixed by the point stage: 2)
+spill only: cells emptied per point [3, 3, 3] = 9 of 90; point stage 54 ANDs for 81 live cells; helpers 0; TOTAL 203 = 149 + 0 + 54; kept reads 0; PLAN CHECKED on the real addresses (rows < 1219) (every output pure): True
+   C-4 conditions for the 68-AND cache: stage-A forms outside H_V 0; helper classes outside 0; point-stage forms outside 0; WIRES whose pure block part is outside H_V 0 (not fixed by the point stage: 0)
+K 8 helpers: cells emptied per point [30, 8, 8] = 46 of 90; point stage 22 ANDs for 44 live cells; helpers 8; TOTAL 179 = 149 + 8 + 22; kept reads 1189; PLAN CHECKED on the real addresses (rows < 1219) (every output pure): True
+R62 class-by-class choice: classes found 66, consistency tests 1176, partitions given up 6
+SUMMARY k 1 D [13, 14, 15] K 8: control 188; stage A 149; spill only 2203; with helpers 179 (partition seed 2, helpers per point (6, 1, 1)); 14 s
+EMITTED k 1 on the 68-AND cache: 253 Toffolis = infra 74 + 179 ANDs (149 stage A + 8 helpers + 22 point), qubits 128; every wire checked on every RUN address (rows < 1219) by the pre-pass

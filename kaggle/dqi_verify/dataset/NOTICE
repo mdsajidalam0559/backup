@@ -1,0 +1,4 @@
+dqi_e1_l6.kmb: derived from team ThemBones' DQI milestone circuit (ticket r46zd20Aa, Apache-2.0; see their NOTICE and
+third-party credits in the vqcc-thembones-milestone-set dataset), with one exact rewrite (E1) by sajid0559.
+py313_runtime.pyenv: a pruned conda-forge CPython 3.13.18 + numpy 2.5.4 runtime (tar.gz), used only to load the
+competition's kickmix.so. kickmix.cpython-312-x86_64-linux-gnu.so: PyPI kickmix 1.0.0 (Apache-2.0), fallback only.

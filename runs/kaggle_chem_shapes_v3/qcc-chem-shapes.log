@@ -1,0 +1,49 @@
+[{"stream_name":"stdout","time":20.862993844000002,"data":"$ /usr/bin/python3 -m pip install -q optax h5py\n"}
+,{"stream_name":"stdout","time":23.172167622,"data":"$ /usr/bin/python3 -c \"import jax; print(jax.__version__, jax.devices())\"\n"}
+,{"stream_name":"stdout","time":25.1123541,"data":"0.11.1 [CudaDevice(id=0), CudaDevice(id=1)]\n"}
+,{"stream_name":"stdout","time":30.410922643,"data":"$ nvidia-smi --query-gpu=name,memory.total --format=csv\n"}
+,{"stream_name":"stdout","time":30.440348988,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":30.44038558,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":30.44039039,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":31.027512872,"data":"starter kit: /kaggle/input/datasets/sohier/verifiable-circuit-compilation-starter-kit/starter_kit\n"}
+,{"stream_name":"stdout","time":31.065757036,"data":"started shape_5_143_80 on gpu 0\n"}
+,{"stream_name":"stdout","time":31.066356672,"data":"started shape_6_143_64 on gpu 1\n"}
+,{"stream_name":"stdout","time":1771.078083986,"data":"finished shape_6_143_64 1740s\n"}
+,{"stream_name":"stdout","time":1771.078140009,"data":"$ grep -E \"epoch .*000:|FINAL|Error|Traceback\" /kaggle/working/shape_6_143_64.log | tail -8\n"}
+,{"stream_name":"stdout","time":1771.089883107,"data":"B@epoch 143000: ε_fro=39.6mHa, λ_eff=497.88Ha, Λ=797.44Ha (Λ_1=236.298, Λ_2=561.1), cost = 34.6mHa, E_SOS: -22314.801Ha, gap: 174.5273Ha, ms/it: 11.11\n"}
+,{"stream_name":"stdout","time":1771.089911275,"data":"B@epoch 144000: ε_fro=39.5mHa, λ_eff=497.94Ha, Λ=797.65Ha (Λ_1=236.287, Λ_2=561.4), cost = 34.5mHa, E_SOS: -22314.785Ha, gap: 174.5117Ha, ms/it: 11.13\n"}
+,{"stream_name":"stdout","time":1771.089918236,"data":"B@epoch 145000: ε_fro=39.5mHa, λ_eff=498.03Ha, Λ=797.89Ha (Λ_1=236.292, Λ_2=561.6), cost = 34.5mHa, E_SOS: -22314.791Ha, gap: 174.5176Ha, ms/it: 11.13\n"}
+,{"stream_name":"stdout","time":1771.089924274,"data":"B@epoch 146000: ε_fro=39.4mHa, λ_eff=498.07Ha, Λ=798.12Ha (Λ_1=236.267, Λ_2=561.8), cost = 34.4mHa, E_SOS: -22314.756Ha, gap: 174.4824Ha, ms/it: 11.11\n"}
+,{"stream_name":"stdout","time":1771.089930309,"data":"B@epoch 147000: ε_fro=39.4mHa, λ_eff=498.20Ha, Λ=798.34Ha (Λ_1=236.294, Λ_2=562.1), cost = 34.4mHa, E_SOS: -22314.795Ha, gap: 174.5215Ha, ms/it: 11.11\n"}
+,{"stream_name":"stdout","time":1771.08993616,"data":"B@epoch 148000: ε_fro=39.3mHa, λ_eff=498.38Ha, Λ=798.61Ha (Λ_1=236.344, Λ_2=562.3), cost = 34.3mHa, E_SOS: -22314.871Ha, gap: 174.5977Ha, ms/it: 11.12\n"}
+,{"stream_name":"stdout","time":1771.089941868,"data":"B@epoch 149000: ε_fro=39.3mHa, λ_eff=498.42Ha, Λ=798.78Ha (Λ_1=236.333, Λ_2=562.4), cost = 34.3mHa, E_SOS: -22314.854Ha, gap: 174.5801Ha, ms/it: 11.14\n"}
+,{"stream_name":"stdout","time":1771.089947582,"data":"FINAL {\"epsilon_fro\": 0.03922063857316971, \"Lambda\": 799.0177612304688, \"lambda_eff\": 498.44598388671875} 1704s\n"}
+,{"stream_name":"stdout","time":1771.091812914,"data":"started shape_7_143_50 on gpu 1\n"}
+,{"stream_name":"stdout","time":2041.09502862,"data":"finished shape_5_143_80 2010s\n"}
+,{"stream_name":"stdout","time":2041.095070606,"data":"$ grep -E \"epoch .*000:|FINAL|Error|Traceback\" /kaggle/working/shape_5_143_80.log | tail -8\n"}
+,{"stream_name":"stdout","time":2041.098037985,"data":"B@epoch 143000: ε_fro=43.7mHa, λ_eff=511.27Ha, Λ=835.83Ha (Λ_1=236.359, Λ_2=599.5), cost = 38.7mHa, E_SOS: -22314.885Ha, gap: 174.6113Ha, ms/it: 13.27\n"}
+,{"stream_name":"stdout","time":2041.098058035,"data":"B@epoch 144000: ε_fro=43.7mHa, λ_eff=511.26Ha, Λ=836.10Ha (Λ_1=236.305, Λ_2=599.8), cost = 38.7mHa, E_SOS: -22314.803Ha, gap: 174.5293Ha, ms/it: 13.31\n"}
+,{"stream_name":"stdout","time":2041.098246161,"data":"B@epoch 145000: ε_fro=43.6mHa, λ_eff=511.31Ha, Λ=836.41Ha (Λ_1=236.278, Λ_2=600.1), cost = 38.6mHa, E_SOS: -22314.762Ha, gap: 174.4883Ha, ms/it: 13.16\n"}
+,{"stream_name":"stdout","time":2041.098270197,"data":"B@epoch 146000: ε_fro=43.5mHa, λ_eff=511.61Ha, Λ=836.78Ha (Λ_1=236.365, Λ_2=600.4), cost = 38.5mHa, E_SOS: -22314.893Ha, gap: 174.6191Ha, ms/it: 13.08\n"}
+,{"stream_name":"stdout","time":2041.098275075,"data":"B@epoch 147000: ε_fro=43.5mHa, λ_eff=511.74Ha, Λ=837.09Ha (Λ_1=236.380, Λ_2=600.7), cost = 38.5mHa, E_SOS: -22314.916Ha, gap: 174.6426Ha, ms/it: 12.99\n"}
+,{"stream_name":"stdout","time":2041.09827931,"data":"B@epoch 148000: ε_fro=43.4mHa, λ_eff=511.70Ha, Λ=837.34Ha (Λ_1=236.311, Λ_2=601.0), cost = 38.4mHa, E_SOS: -22314.812Ha, gap: 174.5391Ha, ms/it: 12.98\n"}
+,{"stream_name":"stdout","time":2041.098282655,"data":"B@epoch 149000: ε_fro=43.4mHa, λ_eff=511.92Ha, Λ=837.66Ha (Λ_1=236.368, Λ_2=601.3), cost = 38.4mHa, E_SOS: -22314.898Ha, gap: 174.6250Ha, ms/it: 13.07\n"}
+,{"stream_name":"stdout","time":2041.098286493,"data":"FINAL {\"epsilon_fro\": 0.04332450032234192, \"Lambda\": 837.9208984375, \"lambda_eff\": 511.8691711425781} 1995s\n"}
+,{"stream_name":"stdout","time":3451.10774439,"data":"finished shape_7_143_50 1680s\n"}
+,{"stream_name":"stdout","time":3451.107799193,"data":"$ grep -E \"epoch .*000:|FINAL|Error|Traceback\" /kaggle/working/shape_7_143_50.log | tail -8\n"}
+,{"stream_name":"stdout","time":3451.110832749,"data":"B@epoch 143000: ε_fro=43.6mHa, λ_eff=515.67Ha, Λ=847.65Ha (Λ_1=236.659, Λ_2=611.0), cost = 38.6mHa, E_SOS: -22315.170Ha, gap: 174.8965Ha, ms/it: 10.74\n"}
+,{"stream_name":"stdout","time":3451.110854686,"data":"B@epoch 144000: ε_fro=43.6mHa, λ_eff=515.78Ha, Λ=848.13Ha (Λ_1=236.632, Λ_2=611.5), cost = 38.6mHa, E_SOS: -22315.129Ha, gap: 174.8555Ha, ms/it: 10.74\n"}
+,{"stream_name":"stdout","time":3451.110860265,"data":"B@epoch 145000: ε_fro=43.5mHa, λ_eff=515.96Ha, Λ=848.54Ha (Λ_1=236.657, Λ_2=611.9), cost = 38.5mHa, E_SOS: -22315.166Ha, gap: 174.8926Ha, ms/it: 10.74\n"}
+,{"stream_name":"stdout","time":3451.110865419,"data":"B@epoch 146000: ε_fro=43.4mHa, λ_eff=516.23Ha, Λ=849.08Ha (Λ_1=236.701, Λ_2=612.4), cost = 38.4mHa, E_SOS: -22315.232Ha, gap: 174.9590Ha, ms/it: 10.75\n"}
+,{"stream_name":"stdout","time":3451.110870317,"data":"B@epoch 147000: ε_fro=43.4mHa, λ_eff=516.34Ha, Λ=849.56Ha (Λ_1=236.671, Λ_2=612.9), cost = 38.4mHa, E_SOS: -22315.188Ha, gap: 174.9141Ha, ms/it: 10.76\n"}
+,{"stream_name":"stdout","time":3451.110875486,"data":"B@epoch 148000: ε_fro=43.3mHa, λ_eff=516.55Ha, Λ=850.03Ha (Λ_1=236.698, Λ_2=613.3), cost = 38.3mHa, E_SOS: -22315.229Ha, gap: 174.9551Ha, ms/it: 10.76\n"}
+,{"stream_name":"stdout","time":3451.110880694,"data":"B@epoch 149000: ε_fro=43.2mHa, λ_eff=516.61Ha, Λ=850.50Ha (Λ_1=236.650, Λ_2=613.8), cost = 38.2mHa, E_SOS: -22315.156Ha, gap: 174.8828Ha, ms/it: 10.74\n"}
+,{"stream_name":"stdout","time":3451.110885687,"data":"FINAL {\"epsilon_fro\": 0.04318811371922493, \"Lambda\": 850.9884643554688, \"lambda_eff\": 516.826904296875} 1648s\n"}
+,{"stream_name":"stdout","time":3451.111185687,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":3454.064079494,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3454.064116661,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3454.386777743,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3454.386803655,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3455.292166755,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3456.427901687,"data":"[NbConvertApp] Writing 288941 bytes to __results__.html\n"}
+]

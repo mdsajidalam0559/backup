@@ -1,0 +1,15 @@
+{
+  "id": "sajid0559/dqi-decoder-anatomy-where-the-toffolis-go",
+  "title": "DQI decoder anatomy: where the Toffolis go",
+  "code_file": "dqi_anatomy.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["syed3000/vqcc-own-circuit-portfolio"],
+  "competition_sources": ["google-verifiable-quantum-circuit-compilation"],
+  "kernel_sources": [],
+  "model_sources": []
+}

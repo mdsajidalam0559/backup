@@ -1,0 +1,98 @@
+[{"stream_name":"stdout","time":17.227874813,"data":"target built; tei (76, 76, 76, 76)\n"}
+,{"stream_name":"stdout","time":17.259037595,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":17.259063458,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":17.259069504,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":17.265819652,"data":"started 8_143_44 on gpu 0\n"}
+,{"stream_name":"stdout","time":17.266491654,"data":"started 6_143_64 on gpu 1\n"}
+,{"stream_name":"stdout","time":2177.272320504,"data":"== 8_143_44 exit 0\n"}
+,{"stream_name":"stdout","time":2177.283554505,"data":"(8,143,44) start error_2 40.9557 mHa, params 137,280\n"}
+,{"stream_name":"stdout","time":2177.283571563,"data":"step 1: accept, error_2 40.9505 mHa, lam 3.3e-02 (53 s)\n"}
+,{"stream_name":"stdout","time":2177.283575463,"data":"step 2: accept, error_2 40.9503 mHa, lam 1.1e-02 (101 s)\n"}
+,{"stream_name":"stdout","time":2177.283602573,"data":"step 3: accept, error_2 40.9501 mHa, lam 3.7e-03 (149 s)\n"}
+,{"stream_name":"stdout","time":2177.283607746,"data":"step 4: accept, error_2 40.9499 mHa, lam 1.2e-03 (197 s)\n"}
+,{"stream_name":"stdout","time":2177.283613555,"data":"step 5: accept, error_2 40.9497 mHa, lam 4.1e-04 (245 s)\n"}
+,{"stream_name":"stdout","time":2177.283618521,"data":"step 6: accept, error_2 40.9495 mHa, lam 1.4e-04 (294 s)\n"}
+,{"stream_name":"stdout","time":2177.283623193,"data":"step 7: accept, error_2 40.9493 mHa, lam 4.6e-05 (344 s)\n"}
+,{"stream_name":"stdout","time":2177.283628285,"data":"step 8: accept, error_2 40.9491 mHa, lam 1.5e-05 (393 s)\n"}
+,{"stream_name":"stdout","time":2177.28363279,"data":"step 9: accept, error_2 40.9489 mHa, lam 5.1e-06 (443 s)\n"}
+,{"stream_name":"stdout","time":2177.283637287,"data":"step 10: accept, error_2 40.9487 mHa, lam 1.7e-06 (492 s)\n"}
+,{"stream_name":"stdout","time":2177.283641843,"data":"step 11: accept, error_2 40.9485 mHa, lam 5.6e-07 (542 s)\n"}
+,{"stream_name":"stdout","time":2177.28364633,"data":"step 12: accept, error_2 40.9483 mHa, lam 1.9e-07 (591 s)\n"}
+,{"stream_name":"stdout","time":2177.283650834,"data":"step 13: accept, error_2 40.9481 mHa, lam 6.3e-08 (641 s)\n"}
+,{"stream_name":"stdout","time":2177.283661708,"data":"step 14: accept, error_2 40.9479 mHa, lam 2.1e-08 (691 s)\n"}
+,{"stream_name":"stdout","time":2177.283665155,"data":"step 15: accept, error_2 40.9477 mHa, lam 7.0e-09 (741 s)\n"}
+,{"stream_name":"stdout","time":2177.28366823,"data":"step 16: accept, error_2 40.9475 mHa, lam 2.3e-09 (790 s)\n"}
+,{"stream_name":"stdout","time":2177.283671195,"data":"step 17: accept, error_2 40.9473 mHa, lam 1.0e-09 (840 s)\n"}
+,{"stream_name":"stdout","time":2177.28367416,"data":"step 18: accept, error_2 40.9471 mHa, lam 1.0e-09 (889 s)\n"}
+,{"stream_name":"stdout","time":2177.283677127,"data":"step 19: accept, error_2 40.9469 mHa, lam 1.0e-09 (939 s)\n"}
+,{"stream_name":"stdout","time":2177.283680304,"data":"step 20: accept, error_2 40.9467 mHa, lam 1.0e-09 (989 s)\n"}
+,{"stream_name":"stdout","time":2177.283683386,"data":"step 21: accept, error_2 40.9465 mHa, lam 1.0e-09 (1038 s)\n"}
+,{"stream_name":"stdout","time":2177.283686418,"data":"step 22: accept, error_2 40.9463 mHa, lam 1.0e-09 (1088 s)\n"}
+,{"stream_name":"stdout","time":2177.28368942,"data":"step 23: accept, error_2 40.9461 mHa, lam 1.0e-09 (1137 s)\n"}
+,{"stream_name":"stdout","time":2177.2836925,"data":"step 24: accept, error_2 40.9459 mHa, lam 1.0e-09 (1187 s)\n"}
+,{"stream_name":"stdout","time":2177.283695508,"data":"step 25: accept, error_2 40.9457 mHa, lam 1.0e-09 (1236 s)\n"}
+,{"stream_name":"stdout","time":2177.283698511,"data":"step 26: accept, error_2 40.9455 mHa, lam 1.0e-09 (1286 s)\n"}
+,{"stream_name":"stdout","time":2177.283710494,"data":"step 27: accept, error_2 40.9453 mHa, lam 1.0e-09 (1335 s)\n"}
+,{"stream_name":"stdout","time":2177.283713184,"data":"step 28: accept, error_2 40.9451 mHa, lam 1.0e-09 (1385 s)\n"}
+,{"stream_name":"stdout","time":2177.28371556,"data":"step 29: accept, error_2 40.9449 mHa, lam 1.0e-09 (1435 s)\n"}
+,{"stream_name":"stdout","time":2177.283717956,"data":"step 30: accept, error_2 40.9448 mHa, lam 1.0e-09 (1484 s)\n"}
+,{"stream_name":"stdout","time":2177.283720347,"data":"step 31: accept, error_2 40.9446 mHa, lam 1.0e-09 (1534 s)\n"}
+,{"stream_name":"stdout","time":2177.28372282,"data":"step 32: accept, error_2 40.9444 mHa, lam 1.0e-09 (1583 s)\n"}
+,{"stream_name":"stdout","time":2177.283725171,"data":"step 33: accept, error_2 40.9442 mHa, lam 1.0e-09 (1633 s)\n"}
+,{"stream_name":"stdout","time":2177.283727567,"data":"step 34: accept, error_2 40.9440 mHa, lam 1.0e-09 (1683 s)\n"}
+,{"stream_name":"stdout","time":2177.283730756,"data":"step 35: accept, error_2 40.9438 mHa, lam 1.0e-09 (1732 s)\n"}
+,{"stream_name":"stdout","time":2177.283733273,"data":"step 36: accept, error_2 40.9436 mHa, lam 1.0e-09 (1782 s)\n"}
+,{"stream_name":"stdout","time":2177.283735616,"data":"step 37: accept, error_2 40.9434 mHa, lam 1.0e-09 (1831 s)\n"}
+,{"stream_name":"stdout","time":2177.283738002,"data":"step 38: accept, error_2 40.9432 mHa, lam 1.0e-09 (1881 s)\n"}
+,{"stream_name":"stdout","time":2177.283740346,"data":"step 39: accept, error_2 40.9430 mHa, lam 1.0e-09 (1930 s)\n"}
+,{"stream_name":"stdout","time":2177.283742818,"data":"step 40: accept, error_2 40.9428 mHa, lam 1.0e-09 (1980 s)\n"}
+,{"stream_name":"stdout","time":2177.284617203,"data":"== 6_143_64 exit 0\n"}
+,{"stream_name":"stdout","time":2177.28708646,"data":"(6,143,64) start error_2 39.2206 mHa, params 120,120\n"}
+,{"stream_name":"stdout","time":2177.287104302,"data":"step 1: accept, error_2 39.2065 mHa, lam 3.3e-02 (56 s)\n"}
+,{"stream_name":"stdout","time":2177.287108964,"data":"step 2: accept, error_2 39.2063 mHa, lam 1.1e-02 (108 s)\n"}
+,{"stream_name":"stdout","time":2177.287112638,"data":"step 3: accept, error_2 39.2061 mHa, lam 3.7e-03 (160 s)\n"}
+,{"stream_name":"stdout","time":2177.287116964,"data":"step 4: accept, error_2 39.2059 mHa, lam 1.2e-03 (213 s)\n"}
+,{"stream_name":"stdout","time":2177.287121049,"data":"step 5: accept, error_2 39.2057 mHa, lam 4.1e-04 (265 s)\n"}
+,{"stream_name":"stdout","time":2177.287125284,"data":"step 6: accept, error_2 39.2055 mHa, lam 1.4e-04 (317 s)\n"}
+,{"stream_name":"stdout","time":2177.287129489,"data":"step 7: accept, error_2 39.2053 mHa, lam 4.6e-05 (370 s)\n"}
+,{"stream_name":"stdout","time":2177.287133307,"data":"step 8: accept, error_2 39.2052 mHa, lam 1.5e-05 (422 s)\n"}
+,{"stream_name":"stdout","time":2177.287137378,"data":"step 9: accept, error_2 39.2050 mHa, lam 5.1e-06 (474 s)\n"}
+,{"stream_name":"stdout","time":2177.287141367,"data":"step 10: accept, error_2 39.2048 mHa, lam 1.7e-06 (527 s)\n"}
+,{"stream_name":"stdout","time":2177.287144887,"data":"step 11: accept, error_2 39.2046 mHa, lam 5.6e-07 (579 s)\n"}
+,{"stream_name":"stdout","time":2177.287148498,"data":"step 12: accept, error_2 39.2045 mHa, lam 1.9e-07 (631 s)\n"}
+,{"stream_name":"stdout","time":2177.28715191,"data":"step 13: accept, error_2 39.2043 mHa, lam 6.3e-08 (684 s)\n"}
+,{"stream_name":"stdout","time":2177.287155528,"data":"step 14: accept, error_2 39.2041 mHa, lam 2.1e-08 (736 s)\n"}
+,{"stream_name":"stdout","time":2177.287159057,"data":"step 15: accept, error_2 39.2039 mHa, lam 7.0e-09 (789 s)\n"}
+,{"stream_name":"stdout","time":2177.287162589,"data":"step 16: accept, error_2 39.2037 mHa, lam 2.3e-09 (841 s)\n"}
+,{"stream_name":"stdout","time":2177.287165949,"data":"step 17: accept, error_2 39.2036 mHa, lam 1.0e-09 (893 s)\n"}
+,{"stream_name":"stdout","time":2177.287183981,"data":"step 18: accept, error_2 39.2034 mHa, lam 1.0e-09 (946 s)\n"}
+,{"stream_name":"stdout","time":2177.287186497,"data":"step 19: accept, error_2 39.2032 mHa, lam 1.0e-09 (998 s)\n"}
+,{"stream_name":"stdout","time":2177.287188979,"data":"step 20: accept, error_2 39.2030 mHa, lam 1.0e-09 (1050 s)\n"}
+,{"stream_name":"stdout","time":2177.287191375,"data":"step 21: accept, error_2 39.2029 mHa, lam 1.0e-09 (1103 s)\n"}
+,{"stream_name":"stdout","time":2177.287193751,"data":"step 22: accept, error_2 39.2027 mHa, lam 1.0e-09 (1155 s)\n"}
+,{"stream_name":"stdout","time":2177.28719611,"data":"step 23: accept, error_2 39.2025 mHa, lam 1.0e-09 (1208 s)\n"}
+,{"stream_name":"stdout","time":2177.287198539,"data":"step 24: accept, error_2 39.2024 mHa, lam 1.0e-09 (1260 s)\n"}
+,{"stream_name":"stdout","time":2177.287200917,"data":"step 25: accept, error_2 39.2022 mHa, lam 1.0e-09 (1312 s)\n"}
+,{"stream_name":"stdout","time":2177.287203279,"data":"step 26: accept, error_2 39.2020 mHa, lam 1.0e-09 (1365 s)\n"}
+,{"stream_name":"stdout","time":2177.28720564,"data":"step 27: accept, error_2 39.2018 mHa, lam 1.0e-09 (1417 s)\n"}
+,{"stream_name":"stdout","time":2177.287208082,"data":"step 28: accept, error_2 39.2017 mHa, lam 1.0e-09 (1470 s)\n"}
+,{"stream_name":"stdout","time":2177.287210445,"data":"step 29: accept, error_2 39.2015 mHa, lam 1.0e-09 (1522 s)\n"}
+,{"stream_name":"stdout","time":2177.287212824,"data":"step 30: accept, error_2 39.2013 mHa, lam 1.0e-09 (1574 s)\n"}
+,{"stream_name":"stdout","time":2177.287215184,"data":"step 31: accept, error_2 39.2012 mHa, lam 1.0e-09 (1626 s)\n"}
+,{"stream_name":"stdout","time":2177.28721761,"data":"step 32: accept, error_2 39.2010 mHa, lam 1.0e-09 (1679 s)\n"}
+,{"stream_name":"stdout","time":2177.287219959,"data":"step 33: accept, error_2 39.2008 mHa, lam 1.0e-09 (1731 s)\n"}
+,{"stream_name":"stdout","time":2177.287222324,"data":"step 34: accept, error_2 39.2007 mHa, lam 1.0e-09 (1783 s)\n"}
+,{"stream_name":"stdout","time":2177.287225421,"data":"step 35: accept, error_2 39.2005 mHa, lam 1.0e-09 (1836 s)\n"}
+,{"stream_name":"stdout","time":2177.28722792,"data":"step 36: accept, error_2 39.2003 mHa, lam 1.0e-09 (1888 s)\n"}
+,{"stream_name":"stdout","time":2177.287230271,"data":"step 37: accept, error_2 39.2002 mHa, lam 1.0e-09 (1941 s)\n"}
+,{"stream_name":"stdout","time":2177.287232799,"data":"step 38: accept, error_2 39.2000 mHa, lam 1.0e-09 (1993 s)\n"}
+,{"stream_name":"stdout","time":2177.287235161,"data":"step 39: accept, error_2 39.1998 mHa, lam 1.0e-09 (2045 s)\n"}
+,{"stream_name":"stdout","time":2177.287237555,"data":"step 40: accept, error_2 39.1997 mHa, lam 1.0e-09 (2098 s)\n"}
+,{"stream_name":"stdout","time":2177.287449811,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":2179.68136841,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2179.681399148,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2180.013357103,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2180.013382778,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2181.066370497,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2182.147278658,"data":"[NbConvertApp] Writing 285516 bytes to __results__.html\n"}
+]

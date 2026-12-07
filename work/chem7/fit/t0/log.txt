@@ -1,0 +1,5 @@
+start shape (9, 127, 46): error_2 19.9992 mHa  D 0.36  phases lbfgs:100
+  lbfgs      50: error_2  18.9007 mHa  D   0.31  (14 s)
+  lbfgs     100: error_2  18.2937 mHa  D   0.38  (26 s)
+lbfgs x100: error_2  19.9992 ->  18.2937 mHa  shape (9, 127, 46)  (27 s)
+done shape (9, 127, 46): error_2 18.2937 mHa  D 0.38  (27 s)

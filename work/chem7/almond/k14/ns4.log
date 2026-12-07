@@ -1,0 +1,24 @@
+FOUND [0, 3, 6, 15, 21, 22] t 12: 38 non-silent fan-outs, nu 38, 283 plans [3 s]
+FOUND [0, 3, 6, 15, 21, 22] t 12: 38 non-silent fan-outs, nu 38, 76 plans [3 s]
+FOUND [7, 8, 15, 16, 19, 21] t 0: 38 non-silent fan-outs, nu 38, 12 plans [11 s]
+FOUND [6, 9, 10, 11, 17, 20] t 7: 40 non-silent fan-outs, nu 38, 489 plans [18 s]
+FOUND [6, 9, 10, 11, 17, 20] t 12: 40 non-silent fan-outs, nu 38, 559 plans [19 s]
+  50 subsets, 5 finds (31 s)
+FOUND [2, 5, 12, 15, 17, 22] t 1: 39 non-silent fan-outs, nu 38, 682 plans [36 s]
+FOUND [2, 5, 12, 15, 17, 22] t 7: 38 non-silent fan-outs, nu 38, 269 plans [37 s]
+FOUND [2, 5, 12, 15, 17, 22] t 10: 39 non-silent fan-outs, nu 38, 848 plans [38 s]
+FOUND [2, 5, 12, 15, 17, 22] t 6: 41 non-silent fan-outs, nu 38, 940 plans [40 s]
+FOUND [1, 6, 8, 11, 17, 18] t 5: 39 non-silent fan-outs, nu 38, 664 plans [48 s]
+FOUND [2, 9, 13, 15, 20, 21] t 11: 39 non-silent fan-outs, nu 38, 328 plans [52 s]
+FOUND [6, 7, 8, 14, 20, 21] t 3: 38 non-silent fan-outs, nu 38, 986 plans [67 s]
+FOUND [6, 7, 8, 14, 20, 21] t 3: 40 non-silent fan-outs, nu 38, 936 plans [69 s]
+FOUND [0, 1, 5, 9, 12, 15] t 2: 38 non-silent fan-outs, nu 38, 3 plans [72 s]
+  100 subsets, 14 finds (75 s)
+FOUND [4, 7, 8, 13, 16, 20] t 7: 39 non-silent fan-outs, nu 38, 16 plans [79 s]
+FOUND [0, 1, 2, 3, 8, 20] t 1: 39 non-silent fan-outs, nu 38, 24 plans [82 s]
+FOUND [4, 6, 10, 12, 16, 18] t 2: 38 non-silent fan-outs, nu 38, 501 plans [90 s]
+FOUND [8, 9, 11, 12, 16, 18] t 10: 38 non-silent fan-outs, nu 38, 4 plans [94 s]
+FOUND [5, 7, 10, 14, 15, 20] t 6: 38 non-silent fan-outs, nu 38, 84 plans [100 s]
+FOUND [5, 7, 10, 14, 15, 20] t 2: 39 non-silent fan-outs, nu 38, 355 plans [101 s]
+  150 subsets, 20 finds (112 s)
+DONE 150 subsets, 20 finds

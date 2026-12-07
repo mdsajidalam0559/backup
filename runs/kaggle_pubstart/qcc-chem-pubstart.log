@@ -1,0 +1,366 @@
+[{"stream_name":"stdout","time":1.209359392,"data":"name, memory.total [MiB]\n"}
+,{"stream_name":"stdout","time":1.209406171,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.209412715,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":6.778453334,"data":"started pub_5_143_90_greedy0 gpu 0 /usr/bin/python3 /kaggle/working/grow_prune.py --target 5,143,90 --merge greedy --seed 0 --out /kaggle/working/pub_5_143_90_greedy0 --init public --prune obsw --schedule geometric --sweeps 2 --dtype fp32 --fp64-frac 0.25 --stage-rtol 2e-3 --grow-seconds 300 --stages 40 --stage-seconds 110 --final-seconds 600 --polish-seconds 300 --device cuda --bench\n"}
+,{"stream_name":"stdout","time":6.779082821,"data":"started pub_6_143_64_greedy0 gpu 1 /usr/bin/python3 /kaggle/working/grow_prune.py --target 6,143,64 --merge greedy --seed 0 --out /kaggle/working/pub_6_143_64_greedy0 --init public --prune obsw --schedule geometric --sweeps 2 --dtype fp32 --fp64-frac 0.25 --stage-rtol 2e-3 --grow-seconds 300 --stages 40 --stage-seconds 110 --final-seconds 600 --polish-seconds 300 --device cuda\n"}
+,{"stream_name":"stdout","time":5676.808970446,"data":"== finished pub_5_143_90_greedy0 exit 0\n"}
+,{"stream_name":"stdout","time":5676.81659076,"data":"[     17s] STAGE grow_start shape R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] exact err 17.803 mHa  (total evals 0)\n"}
+,{"stream_name":"stdout","time":5676.816611604,"data":"[     19s] BENCH R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] fp64/gram: 16.10 evals/s, loss-\u003eerr 17.7996 mHa\n"}
+,{"stream_name":"stdout","time":5676.816617662,"data":"[     21s] BENCH R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] fp64/direct: 7.72 evals/s, loss-\u003eerr 17.7996 mHa\n"}
+,{"stream_name":"stdout","time":5676.816622564,"data":"[     22s] BENCH R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] fp32/direct: 71.15 evals/s, loss-\u003eerr 17.7996 mHa\n"}
+,{"stream_name":"stdout","time":5676.816633022,"data":"[     22s] BENCH R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] fp32/gram: 118.18 evals/s, loss-\u003eerr 16.5728 mHa\n"}
+,{"stream_name":"stdout","time":5676.816636593,"data":"[     22s] BENCH ratio fp32/direct : fp64/gram = 4.42x\n"}
+,{"stream_name":"stdout","time":5676.81663971,"data":"[    322s] STAGE grown shape R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] exact err 10.190 mHa  (total evals 10018)\n"}
+,{"stream_name":"stdout","time":5676.816656738,"data":"[    326s] shrink 1/40 -\u003e R=5 B=[143, 143, 276, 276, 276] C=[90, 90, 90, 90, 90]: after prune 27.330, after sweeps 23.153 mHa\n"}
+,{"stream_name":"stdout","time":5676.816662274,"data":"[    387s] STAGE shrink1 shape R=5 B=[143, 143, 276, 276, 276] C=[90, 90, 90, 90, 90] exact err 10.682 mHa  (total evals 12267)\n"}
+,{"stream_name":"stdout","time":5676.816667501,"data":"[    391s] shrink 2/40 -\u003e R=5 B=[143, 143, 267, 267, 267] C=[90, 90, 90, 90, 90]: after prune 34.613, after sweeps 29.719 mHa\n"}
+,{"stream_name":"stdout","time":5676.816673052,"data":"[    459s] STAGE shrink2 shape R=5 B=[143, 143, 267, 267, 267] C=[90, 90, 90, 90, 90] exact err 11.008 mHa  (total evals 14775)\n"}
+,{"stream_name":"stdout","time":5676.816677635,"data":"[    462s] shrink 3/40 -\u003e R=5 B=[143, 143, 258, 258, 258] C=[90, 90, 90, 90, 90]: after prune 46.257, after sweeps 38.048 mHa\n"}
+,{"stream_name":"stdout","time":5676.81668224,"data":"[    546s] STAGE shrink3 shape R=5 B=[143, 143, 258, 258, 258] C=[90, 90, 90, 90, 90] exact err 11.352 mHa  (total evals 17909)\n"}
+,{"stream_name":"stdout","time":5676.81668686,"data":"[    550s] shrink 4/40 -\u003e R=5 B=[143, 143, 250, 250, 250] C=[90, 90, 90, 90, 90]: after prune 45.315, after sweeps 37.498 mHa\n"}
+,{"stream_name":"stdout","time":5676.816691405,"data":"[    621s] STAGE shrink4 shape R=5 B=[143, 143, 250, 250, 250] C=[90, 90, 90, 90, 90] exact err 11.765 mHa  (total evals 20624)\n"}
+,{"stream_name":"stdout","time":5676.816709262,"data":"[    625s] shrink 5/40 -\u003e R=5 B=[143, 143, 242, 242, 242] C=[90, 90, 90, 90, 90]: after prune 52.062, after sweeps 42.658 mHa\n"}
+,{"stream_name":"stdout","time":5676.816713185,"data":"[    704s] STAGE shrink5 shape R=5 B=[143, 143, 242, 242, 242] C=[90, 90, 90, 90, 90] exact err 12.086 mHa  (total evals 23663)\n"}
+,{"stream_name":"stdout","time":5676.816715565,"data":"[    707s] shrink 6/40 -\u003e R=5 B=[143, 143, 235, 235, 235] C=[90, 90, 90, 90, 90]: after prune 51.270, after sweeps 40.658 mHa\n"}
+,{"stream_name":"stdout","time":5676.816717902,"data":"[    773s] STAGE shrink6 shape R=5 B=[143, 143, 235, 235, 235] C=[90, 90, 90, 90, 90] exact err 12.552 mHa  (total evals 26140)\n"}
+,{"stream_name":"stdout","time":5676.81672032,"data":"[    777s] shrink 7/40 -\u003e R=5 B=[143, 143, 228, 228, 228] C=[90, 90, 90, 90, 90]: after prune 63.245, after sweeps 48.383 mHa\n"}
+,{"stream_name":"stdout","time":5676.816722655,"data":"[    856s] STAGE shrink7 shape R=5 B=[143, 143, 228, 228, 228] C=[90, 90, 90, 90, 90] exact err 13.044 mHa  (total evals 29173)\n"}
+,{"stream_name":"stdout","time":5676.816724956,"data":"[    859s] shrink 8/40 -\u003e R=5 B=[143, 143, 222, 222, 222] C=[90, 90, 90, 90, 90]: after prune 67.077, after sweeps 50.876 mHa\n"}
+,{"stream_name":"stdout","time":5676.816727279,"data":"[    948s] STAGE shrink8 shape R=5 B=[143, 143, 222, 222, 222] C=[90, 90, 90, 90, 90] exact err 13.534 mHa  (total evals 32620)\n"}
+,{"stream_name":"stdout","time":5676.816729666,"data":"[    951s] shrink 9/40 -\u003e R=5 B=[143, 143, 216, 216, 216] C=[90, 90, 90, 90, 90]: after prune 75.208, after sweeps 60.611 mHa\n"}
+,{"stream_name":"stdout","time":5676.816731998,"data":"[   1052s] STAGE shrink9 shape R=5 B=[143, 143, 216, 216, 216] C=[90, 90, 90, 90, 90] exact err 14.143 mHa  (total evals 36544)\n"}
+,{"stream_name":"stdout","time":5676.816734676,"data":"[   1055s] shrink 10/40 -\u003e R=5 B=[143, 143, 211, 211, 211] C=[90, 90, 90, 90, 90]: after prune 75.213, after sweeps 53.972 mHa\n"}
+,{"stream_name":"stdout","time":5676.816749976,"data":"[   1137s] STAGE shrink10 shape R=5 B=[143, 143, 211, 211, 211] C=[90, 90, 90, 90, 90] exact err 14.788 mHa  (total evals 39690)\n"}
+,{"stream_name":"stdout","time":5676.816754637,"data":"[   1140s] shrink 11/40 -\u003e R=5 B=[143, 143, 206, 206, 206] C=[90, 90, 90, 90, 90]: after prune 82.240, after sweeps 56.768 mHa\n"}
+,{"stream_name":"stdout","time":5676.816758658,"data":"[   1212s] STAGE shrink11 shape R=5 B=[143, 143, 206, 206, 206] C=[90, 90, 90, 90, 90] exact err 15.401 mHa  (total evals 42460)\n"}
+,{"stream_name":"stdout","time":5676.816762732,"data":"[   1216s] shrink 12/40 -\u003e R=5 B=[143, 143, 201, 201, 201] C=[90, 90, 90, 90, 90]: after prune 87.739, after sweeps 67.288 mHa\n"}
+,{"stream_name":"stdout","time":5676.816766895,"data":"[   1292s] STAGE shrink12 shape R=5 B=[143, 143, 201, 201, 201] C=[90, 90, 90, 90, 90] exact err 16.037 mHa  (total evals 45409)\n"}
+,{"stream_name":"stdout","time":5676.816770484,"data":"[   1296s] shrink 13/40 -\u003e R=5 B=[143, 143, 197, 197, 197] C=[90, 90, 90, 90, 90]: after prune 79.961, after sweeps 59.778 mHa\n"}
+,{"stream_name":"stdout","time":5676.816774454,"data":"[   1360s] STAGE shrink13 shape R=5 B=[143, 143, 197, 197, 197] C=[90, 90, 90, 90, 90] exact err 16.517 mHa  (total evals 47876)\n"}
+,{"stream_name":"stdout","time":5676.816778055,"data":"[   1363s] shrink 14/40 -\u003e R=5 B=[143, 143, 193, 193, 193] C=[90, 90, 90, 90, 90]: after prune 88.423, after sweeps 58.579 mHa\n"}
+,{"stream_name":"stdout","time":5676.816781617,"data":"[   1443s] STAGE shrink14 shape R=5 B=[143, 143, 193, 193, 193] C=[90, 90, 90, 90, 90] exact err 16.808 mHa  (total evals 51010)\n"}
+,{"stream_name":"stdout","time":5676.816785143,"data":"[   1446s] shrink 15/40 -\u003e R=5 B=[143, 143, 189, 189, 189] C=[90, 90, 90, 90, 90]: after prune 83.883, after sweeps 56.429 mHa\n"}
+,{"stream_name":"stdout","time":5676.816792576,"data":"[   1505s] STAGE shrink15 shape R=5 B=[143, 143, 189, 189, 189] C=[90, 90, 90, 90, 90] exact err 17.594 mHa  (total evals 53269)\n"}
+,{"stream_name":"stdout","time":5676.816796246,"data":"[   1507s] shrink 16/40 -\u003e R=5 B=[143, 143, 185, 185, 185] C=[90, 90, 90, 90, 90]: after prune 92.165, after sweeps 49.403 mHa\n"}
+,{"stream_name":"stdout","time":5676.816799882,"data":"[   1581s] STAGE shrink16 shape R=5 B=[143, 143, 185, 185, 185] C=[90, 90, 90, 90, 90] exact err 17.999 mHa  (total evals 56110)\n"}
+,{"stream_name":"stdout","time":5676.816803501,"data":"[   1583s] shrink 17/40 -\u003e R=5 B=[143, 143, 182, 182, 182] C=[90, 90, 90, 90, 90]: after prune 80.769, after sweeps 59.666 mHa\n"}
+,{"stream_name":"stdout","time":5676.816807114,"data":"[   1652s] STAGE shrink17 shape R=5 B=[143, 143, 182, 182, 182] C=[90, 90, 90, 90, 90] exact err 18.430 mHa  (total evals 58841)\n"}
+,{"stream_name":"stdout","time":5676.81683084,"data":"[   1655s] shrink 18/40 -\u003e R=5 B=[143, 143, 179, 179, 179] C=[90, 90, 90, 90, 90]: after prune 84.610, after sweeps 54.180 mHa\n"}
+,{"stream_name":"stdout","time":5676.816837365,"data":"[   1701s] STAGE shrink18 shape R=5 B=[143, 143, 179, 179, 179] C=[90, 90, 90, 90, 90] exact err 19.059 mHa  (total evals 60587)\n"}
+,{"stream_name":"stdout","time":5676.81684107,"data":"[   1703s] shrink 19/40 -\u003e R=5 B=[143, 143, 176, 176, 176] C=[90, 90, 90, 90, 90]: after prune 90.258, after sweeps 62.109 mHa\n"}
+,{"stream_name":"stdout","time":5676.816844659,"data":"[   1760s] STAGE shrink19 shape R=5 B=[143, 143, 176, 176, 176] C=[90, 90, 90, 90, 90] exact err 19.471 mHa  (total evals 62797)\n"}
+,{"stream_name":"stdout","time":5676.816848268,"data":"[   1763s] shrink 20/40 -\u003e R=5 B=[143, 143, 173, 173, 173] C=[90, 90, 90, 90, 90]: after prune 97.641, after sweeps 66.970 mHa\n"}
+,{"stream_name":"stdout","time":5676.816851887,"data":"[   1810s] STAGE shrink20 shape R=5 B=[143, 143, 173, 173, 173] C=[90, 90, 90, 90, 90] exact err 19.998 mHa  (total evals 64640)\n"}
+,{"stream_name":"stdout","time":5676.816855413,"data":"[   1813s] shrink 21/40 -\u003e R=5 B=[143, 143, 170, 170, 170] C=[90, 90, 90, 90, 90]: after prune 102.571, after sweeps 69.549 mHa\n"}
+,{"stream_name":"stdout","time":5676.81685948,"data":"[   1884s] STAGE shrink21 shape R=5 B=[143, 143, 170, 170, 170] C=[90, 90, 90, 90, 90] exact err 20.480 mHa  (total evals 67483)\n"}
+,{"stream_name":"stdout","time":5676.816863046,"data":"[   1887s] shrink 22/40 -\u003e R=5 B=[143, 143, 168, 168, 168] C=[90, 90, 90, 90, 90]: after prune 86.639, after sweeps 56.296 mHa\n"}
+,{"stream_name":"stdout","time":5676.816866723,"data":"[   1932s] STAGE shrink22 shape R=5 B=[143, 143, 168, 168, 168] C=[90, 90, 90, 90, 90] exact err 21.031 mHa  (total evals 69222)\n"}
+,{"stream_name":"stdout","time":5676.816871841,"data":"[   1936s] shrink 23/40 -\u003e R=5 B=[143, 143, 166, 166, 166] C=[90, 90, 90, 90, 90]: after prune 77.555, after sweeps 47.469 mHa\n"}
+,{"stream_name":"stdout","time":5676.81687859,"data":"[   1978s] STAGE shrink23 shape R=5 B=[143, 143, 166, 166, 166] C=[90, 90, 90, 90, 90] exact err 21.646 mHa  (total evals 70849)\n"}
+,{"stream_name":"stdout","time":5676.816881119,"data":"[   1981s] shrink 24/40 -\u003e R=5 B=[143, 143, 164, 164, 164] C=[90, 90, 90, 90, 90]: after prune 85.415, after sweeps 63.115 mHa\n"}
+,{"stream_name":"stdout","time":5676.816883553,"data":"[   2050s] STAGE shrink24 shape R=5 B=[143, 143, 164, 164, 164] C=[90, 90, 90, 90, 90] exact err 22.011 mHa  (total evals 73599)\n"}
+,{"stream_name":"stdout","time":5676.816885948,"data":"[   2053s] shrink 25/40 -\u003e R=5 B=[143, 143, 162, 162, 162] C=[90, 90, 90, 90, 90]: after prune 83.000, after sweeps 50.646 mHa\n"}
+,{"stream_name":"stdout","time":5676.816891723,"data":"[   2098s] STAGE shrink25 shape R=5 B=[143, 143, 162, 162, 162] C=[90, 90, 90, 90, 90] exact err 22.506 mHa  (total evals 75334)\n"}
+,{"stream_name":"stdout","time":5676.816906585,"data":"[   2101s] shrink 26/40 -\u003e R=5 B=[143, 143, 160, 160, 160] C=[90, 90, 90, 90, 90]: after prune 88.738, after sweeps 65.772 mHa\n"}
+,{"stream_name":"stdout","time":5676.816910848,"data":"[   2171s] STAGE shrink26 shape R=5 B=[143, 143, 160, 160, 160] C=[90, 90, 90, 90, 90] exact err 22.718 mHa  (total evals 78072)\n"}
+,{"stream_name":"stdout","time":5676.816915234,"data":"[   2173s] shrink 27/40 -\u003e R=5 B=[143, 143, 158, 158, 158] C=[90, 90, 90, 90, 90]: after prune 83.651, after sweeps 52.293 mHa\n"}
+,{"stream_name":"stdout","time":5676.816919421,"data":"[   2211s] STAGE shrink27 shape R=5 B=[143, 143, 158, 158, 158] C=[90, 90, 90, 90, 90] exact err 23.306 mHa  (total evals 79496)\n"}
+,{"stream_name":"stdout","time":5676.816923338,"data":"[   2214s] shrink 28/40 -\u003e R=5 B=[143, 143, 156, 156, 156] C=[90, 90, 90, 90, 90]: after prune 83.533, after sweeps 53.902 mHa\n"}
+,{"stream_name":"stdout","time":5676.816926938,"data":"[   2256s] STAGE shrink28 shape R=5 B=[143, 143, 156, 156, 156] C=[90, 90, 90, 90, 90] exact err 23.953 mHa  (total evals 81128)\n"}
+,{"stream_name":"stdout","time":5676.816930515,"data":"[   2259s] shrink 29/40 -\u003e R=5 B=[143, 143, 155, 155, 155] C=[90, 90, 90, 90, 90]: after prune 58.597, after sweeps 32.537 mHa\n"}
+,{"stream_name":"stdout","time":5676.816934417,"data":"[   2302s] STAGE shrink29 shape R=5 B=[143, 143, 155, 155, 155] C=[90, 90, 90, 90, 90] exact err 24.067 mHa  (total evals 82759)\n"}
+,{"stream_name":"stdout","time":5676.816938095,"data":"[   2305s] shrink 30/40 -\u003e R=5 B=[143, 143, 154, 154, 154] C=[90, 90, 90, 90, 90]: after prune 55.859, after sweeps 41.095 mHa\n"}
+,{"stream_name":"stdout","time":5676.816941689,"data":"[   2338s] STAGE shrink30 shape R=5 B=[143, 143, 154, 154, 154] C=[90, 90, 90, 90, 90] exact err 24.453 mHa  (total evals 83979)\n"}
+,{"stream_name":"stdout","time":5676.816945173,"data":"[   2341s] shrink 31/40 -\u003e R=5 B=[143, 143, 153, 153, 153] C=[90, 90, 90, 90, 90]: after prune 66.980, after sweeps 39.965 mHa\n"}
+,{"stream_name":"stdout","time":5676.816948693,"data":"[   2370s] STAGE shrink31 shape R=5 B=[143, 143, 153, 153, 153] C=[90, 90, 90, 90, 90] exact err 24.659 mHa  (total evals 85047)\n"}
+,{"stream_name":"stdout","time":5676.8169522,"data":"[   2373s] shrink 32/40 -\u003e R=5 B=[143, 143, 152, 152, 152] C=[90, 90, 90, 90, 90]: after prune 70.830, after sweeps 47.755 mHa\n"}
+,{"stream_name":"stdout","time":5676.81695575,"data":"[   2418s] STAGE shrink32 shape R=5 B=[143, 143, 152, 152, 152] C=[90, 90, 90, 90, 90] exact err 24.798 mHa  (total evals 86779)\n"}
+,{"stream_name":"stdout","time":5676.81695928,"data":"[   2421s] shrink 33/40 -\u003e R=5 B=[143, 143, 151, 151, 151] C=[90, 90, 90, 90, 90]: after prune 68.464, after sweeps 44.206 mHa\n"}
+,{"stream_name":"stdout","time":5676.816962777,"data":"[   2459s] STAGE shrink33 shape R=5 B=[143, 143, 151, 151, 151] C=[90, 90, 90, 90, 90] exact err 25.053 mHa  (total evals 88213)\n"}
+,{"stream_name":"stdout","time":5676.816966303,"data":"[   2462s] shrink 34/40 -\u003e R=5 B=[143, 143, 150, 150, 150] C=[90, 90, 90, 90, 90]: after prune 71.882, after sweeps 48.378 mHa\n"}
+,{"stream_name":"stdout","time":5676.816969866,"data":"[   2491s] STAGE shrink34 shape R=5 B=[143, 143, 150, 150, 150] C=[90, 90, 90, 90, 90] exact err 25.357 mHa  (total evals 89319)\n"}
+,{"stream_name":"stdout","time":5676.816973386,"data":"[   2494s] shrink 35/40 -\u003e R=5 B=[143, 143, 149, 149, 149] C=[90, 90, 90, 90, 90]: after prune 75.827, after sweeps 55.229 mHa\n"}
+,{"stream_name":"stdout","time":5676.816981968,"data":"[   2532s] STAGE shrink35 shape R=5 B=[143, 143, 149, 149, 149] C=[90, 90, 90, 90, 90] exact err 25.600 mHa  (total evals 90747)\n"}
+,{"stream_name":"stdout","time":5676.816987273,"data":"[   2534s] shrink 36/40 -\u003e R=5 B=[143, 143, 148, 148, 148] C=[90, 90, 90, 90, 90]: after prune 76.475, after sweeps 42.191 mHa\n"}
+,{"stream_name":"stdout","time":5676.816991308,"data":"[   2570s] STAGE shrink36 shape R=5 B=[143, 143, 148, 148, 148] C=[90, 90, 90, 90, 90] exact err 25.805 mHa  (total evals 92072)\n"}
+,{"stream_name":"stdout","time":5676.816995142,"data":"[   2572s] shrink 37/40 -\u003e R=5 B=[143, 143, 147, 147, 147] C=[90, 90, 90, 90, 90]: after prune 77.385, after sweeps 53.048 mHa\n"}
+,{"stream_name":"stdout","time":5676.81699987,"data":"[   2607s] STAGE shrink37 shape R=5 B=[143, 143, 147, 147, 147] C=[90, 90, 90, 90, 90] exact err 25.980 mHa  (total evals 93390)\n"}
+,{"stream_name":"stdout","time":5676.817004245,"data":"[   2610s] shrink 38/40 -\u003e R=5 B=[143, 143, 146, 146, 146] C=[90, 90, 90, 90, 90]: after prune 80.781, after sweeps 58.519 mHa\n"}
+,{"stream_name":"stdout","time":5676.817008086,"data":"[   2639s] STAGE shrink38 shape R=5 B=[143, 143, 146, 146, 146] C=[90, 90, 90, 90, 90] exact err 26.289 mHa  (total evals 94448)\n"}
+,{"stream_name":"stdout","time":5676.817011995,"data":"[   2641s] shrink 39/40 -\u003e R=5 B=[143, 143, 145, 145, 145] C=[90, 90, 90, 90, 90]: after prune 83.792, after sweeps 52.721 mHa\n"}
+,{"stream_name":"stdout","time":5676.81701582,"data":"[   2688s] STAGE shrink39 shape R=5 B=[143, 143, 145, 145, 145] C=[90, 90, 90, 90, 90] exact err 26.325 mHa  (total evals 96288)\n"}
+,{"stream_name":"stdout","time":5676.817019697,"data":"[   2691s] shrink 40/40 -\u003e (5,143,90): after prune 111.793, after sweeps 73.065 mHa\n"}
+,{"stream_name":"stdout","time":5676.817023728,"data":"[   5341s] STAGE final shape (5,143,90) exact err 22.786 mHa  (total evals 170427)\n"}
+,{"stream_name":"stdout","time":5676.817027763,"data":"[   5643s] STAGE polish shape (5,143,90) exact err 22.786 mHa  (total evals 175545)\n"}
+,{"stream_name":"stdout","time":5676.817031068,"data":"[   5643s] FINAL (5, 143, 90) exact err 22.786 mHa, evals 175545, saved /kaggle/working/pub_5_143_90_greedy0/final_5_143_90.npz\n"}
+,{"stream_name":"stdout","time":5676.818073106,"data":"started pub_5_143_90_random1 gpu 0 /usr/bin/python3 /kaggle/working/grow_prune.py --target 5,143,90 --merge random --seed 1 --out /kaggle/working/pub_5_143_90_random1 --init public --prune obsw --schedule geometric --sweeps 2 --dtype fp32 --fp64-frac 0.25 --stage-rtol 2e-3 --grow-seconds 300 --stages 40 --stage-seconds 110 --final-seconds 600 --polish-seconds 300 --device cuda\n"}
+,{"stream_name":"stdout","time":5676.818090756,"data":"== finished pub_6_143_64_greedy0 exit 0\n"}
+,{"stream_name":"stdout","time":5676.820692186,"data":"[     13s] STAGE grow_start shape R=6 B=[143, 143, 143, 143, 286, 286] C=[64, 64, 64, 64, 88, 88] exact err 17.948 mHa  (total evals 0)\n"}
+,{"stream_name":"stdout","time":5676.820708675,"data":"[    316s] STAGE grown shape R=6 B=[143, 143, 143, 143, 286, 286] C=[64, 64, 64, 64, 88, 88] exact err 10.592 mHa  (total evals 9802)\n"}
+,{"stream_name":"stdout","time":5676.820713325,"data":"[    320s] shrink 1/40 -\u003e R=6 B=[143, 143, 143, 143, 276, 276] C=[64, 64, 64, 64, 86, 86]: after prune 24.541, after sweeps 22.176 mHa\n"}
+,{"stream_name":"stdout","time":5676.820717692,"data":"[    382s] STAGE shrink1 shape R=6 B=[143, 143, 143, 143, 276, 276] C=[64, 64, 64, 64, 86, 86] exact err 11.410 mHa  (total evals 12055)\n"}
+,{"stream_name":"stdout","time":5676.820722172,"data":"[    386s] shrink 2/40 -\u003e R=6 B=[143, 143, 143, 143, 267, 267] C=[64, 64, 64, 64, 84, 84]: after prune 31.365, after sweeps 25.968 mHa\n"}
+,{"stream_name":"stdout","time":5676.82072641,"data":"[    460s] STAGE shrink2 shape R=6 B=[143, 143, 143, 143, 267, 267] C=[64, 64, 64, 64, 84, 84] exact err 11.971 mHa  (total evals 14769)\n"}
+,{"stream_name":"stdout","time":5676.82073777,"data":"[    464s] shrink 3/40 -\u003e R=6 B=[143, 143, 143, 143, 258, 258] C=[64, 64, 64, 64, 82, 82]: after prune 40.750, after sweeps 33.511 mHa\n"}
+,{"stream_name":"stdout","time":5676.820742058,"data":"[    549s] STAGE shrink3 shape R=6 B=[143, 143, 143, 143, 258, 258] C=[64, 64, 64, 64, 82, 82] exact err 12.518 mHa  (total evals 17960)\n"}
+,{"stream_name":"stdout","time":5676.820745898,"data":"[    553s] shrink 4/40 -\u003e R=6 B=[143, 143, 143, 143, 250, 250] C=[64, 64, 64, 64, 80, 80]: after prune 39.268, after sweeps 33.009 mHa\n"}
+,{"stream_name":"stdout","time":5676.820749795,"data":"[    654s] STAGE shrink4 shape R=6 B=[143, 143, 143, 143, 250, 250] C=[64, 64, 64, 64, 80, 80] exact err 13.110 mHa  (total evals 21780)\n"}
+,{"stream_name":"stdout","time":5676.820753685,"data":"[    658s] shrink 5/40 -\u003e R=6 B=[143, 143, 143, 143, 242, 242] C=[64, 64, 64, 64, 78, 78]: after prune 43.422, after sweeps 36.424 mHa\n"}
+,{"stream_name":"stdout","time":5676.820757973,"data":"[    751s] STAGE shrink5 shape R=6 B=[143, 143, 143, 143, 242, 242] C=[64, 64, 64, 64, 78, 78] exact err 13.611 mHa  (total evals 25298)\n"}
+,{"stream_name":"stdout","time":5676.82076187,"data":"[    754s] shrink 6/40 -\u003e R=6 B=[143, 143, 143, 143, 235, 235] C=[64, 64, 64, 64, 77, 77]: after prune 48.345, after sweeps 39.850 mHa\n"}
+,{"stream_name":"stdout","time":5676.820765656,"data":"[    816s] STAGE shrink6 shape R=6 B=[143, 143, 143, 143, 235, 235] C=[64, 64, 64, 64, 77, 77] exact err 14.294 mHa  (total evals 27614)\n"}
+,{"stream_name":"stdout","time":5676.820769431,"data":"[    820s] shrink 7/40 -\u003e R=6 B=[143, 143, 143, 143, 228, 228] C=[64, 64, 64, 64, 76, 76]: after prune 46.055, after sweeps 38.057 mHa\n"}
+,{"stream_name":"stdout","time":5676.820774892,"data":"[    908s] STAGE shrink7 shape R=6 B=[143, 143, 143, 143, 228, 228] C=[64, 64, 64, 64, 76, 76] exact err 14.626 mHa  (total evals 30972)\n"}
+,{"stream_name":"stdout","time":5676.820778727,"data":"[    911s] shrink 8/40 -\u003e R=6 B=[143, 143, 143, 143, 222, 222] C=[64, 64, 64, 64, 75, 75]: after prune 56.429, after sweeps 47.846 mHa\n"}
+,{"stream_name":"stdout","time":5676.820782739,"data":"[    994s] STAGE shrink8 shape R=6 B=[143, 143, 143, 143, 222, 222] C=[64, 64, 64, 64, 75, 75] exact err 15.179 mHa  (total evals 34120)\n"}
+,{"stream_name":"stdout","time":5676.820787122,"data":"[    998s] shrink 9/40 -\u003e R=6 B=[143, 143, 143, 143, 216, 216] C=[64, 64, 64, 64, 74, 74]: after prune 64.806, after sweeps 48.500 mHa\n"}
+,{"stream_name":"stdout","time":5676.820791918,"data":"[   1089s] STAGE shrink9 shape R=6 B=[143, 143, 143, 143, 216, 216] C=[64, 64, 64, 64, 74, 74] exact err 15.512 mHa  (total evals 37588)\n"}
+,{"stream_name":"stdout","time":5676.820795716,"data":"[   1092s] shrink 10/40 -\u003e R=6 B=[143, 143, 143, 143, 211, 211] C=[64, 64, 64, 64, 73, 73]: after prune 65.057, after sweeps 47.027 mHa\n"}
+,{"stream_name":"stdout","time":5676.820799434,"data":"[   1167s] STAGE shrink10 shape R=6 B=[143, 143, 143, 143, 211, 211] C=[64, 64, 64, 64, 73, 73] exact err 15.999 mHa  (total evals 40435)\n"}
+,{"stream_name":"stdout","time":5676.820816801,"data":"[   1170s] shrink 11/40 -\u003e R=6 B=[143, 143, 143, 143, 206, 206] C=[64, 64, 64, 64, 72, 72]: after prune 60.932, after sweeps 40.812 mHa\n"}
+,{"stream_name":"stdout","time":5676.820823477,"data":"[   1245s] STAGE shrink11 shape R=6 B=[143, 143, 143, 143, 206, 206] C=[64, 64, 64, 64, 72, 72] exact err 16.542 mHa  (total evals 43270)\n"}
+,{"stream_name":"stdout","time":5676.820827711,"data":"[   1248s] shrink 12/40 -\u003e R=6 B=[143, 143, 143, 143, 201, 201] C=[64, 64, 64, 64, 71, 71]: after prune 64.642, after sweeps 47.281 mHa\n"}
+,{"stream_name":"stdout","time":5676.820835884,"data":"[   1317s] STAGE shrink12 shape R=6 B=[143, 143, 143, 143, 201, 201] C=[64, 64, 64, 64, 71, 71] exact err 17.172 mHa  (total evals 45902)\n"}
+,{"stream_name":"stdout","time":5676.820839962,"data":"[   1320s] shrink 13/40 -\u003e R=6 B=[143, 143, 143, 143, 197, 197] C=[64, 64, 64, 64, 70, 70]: after prune 66.781, after sweeps 42.215 mHa\n"}
+,{"stream_name":"stdout","time":5676.820843856,"data":"[   1386s] STAGE shrink13 shape R=6 B=[143, 143, 143, 143, 197, 197] C=[64, 64, 64, 64, 70, 70] exact err 17.578 mHa  (total evals 48431)\n"}
+,{"stream_name":"stdout","time":5676.820848418,"data":"[   1389s] shrink 14/40 -\u003e R=6 B=[143, 143, 143, 143, 193, 193] C=[64, 64, 64, 64, 69, 69]: after prune 70.615, after sweeps 55.402 mHa\n"}
+,{"stream_name":"stdout","time":5676.820852433,"data":"[   1463s] STAGE shrink14 shape R=6 B=[143, 143, 143, 143, 193, 193] C=[64, 64, 64, 64, 69, 69] exact err 18.102 mHa  (total evals 51266)\n"}
+,{"stream_name":"stdout","time":5676.820856619,"data":"[   1466s] shrink 15/40 -\u003e R=6 B=[143, 143, 143, 143, 189, 189] C=[64, 64, 64, 64, 68, 68]: after prune 76.912, after sweeps 47.484 mHa\n"}
+,{"stream_name":"stdout","time":5676.820860993,"data":"[   1550s] STAGE shrink15 shape R=6 B=[143, 143, 143, 143, 189, 189] C=[64, 64, 64, 64, 68, 68] exact err 18.448 mHa  (total evals 54522)\n"}
+,{"stream_name":"stdout","time":5676.820864908,"data":"[   1553s] shrink 16/40 -\u003e R=6 B=[143, 143, 143, 143, 185, 185] C=[64, 64, 64, 64, 67, 67]: after prune 73.360, after sweeps 40.387 mHa\n"}
+,{"stream_name":"stdout","time":5676.820869227,"data":"[   1629s] STAGE shrink16 shape R=6 B=[143, 143, 143, 143, 185, 185] C=[64, 64, 64, 64, 67, 67] exact err 19.056 mHa  (total evals 57477)\n"}
+,{"stream_name":"stdout","time":5676.820873148,"data":"[   1633s] shrink 17/40 -\u003e R=6 B=[143, 143, 143, 143, 182, 182] C=[64, 64, 64, 64, 66, 66]: after prune 66.537, after sweeps 45.441 mHa\n"}
+,{"stream_name":"stdout","time":5676.820877033,"data":"[   1698s] STAGE shrink17 shape R=6 B=[143, 143, 143, 143, 182, 182] C=[64, 64, 64, 64, 66, 66] exact err 19.476 mHa  (total evals 60005)\n"}
+,{"stream_name":"stdout","time":5676.820881825,"data":"[   1701s] shrink 18/40 -\u003e R=6 B=[143, 143, 143, 143, 179, 179] C=[64, 64, 64, 64, 65, 65]: after prune 70.561, after sweeps 50.847 mHa\n"}
+,{"stream_name":"stdout","time":5676.820886726,"data":"[   1750s] STAGE shrink18 shape R=6 B=[143, 143, 143, 143, 179, 179] C=[64, 64, 64, 64, 65, 65] exact err 20.187 mHa  (total evals 61855)\n"}
+,{"stream_name":"stdout","time":5676.820890505,"data":"[   1753s] shrink 19/40 -\u003e R=6 B=[143, 143, 143, 143, 176, 176] C=[64, 64, 64, 64, 64, 64]: after prune 67.168, after sweeps 51.409 mHa\n"}
+,{"stream_name":"stdout","time":5676.820894412,"data":"[   1833s] STAGE shrink19 shape R=6 B=[143, 143, 143, 143, 176, 176] C=[64, 64, 64, 64, 64, 64] exact err 20.345 mHa  (total evals 65119)\n"}
+,{"stream_name":"stdout","time":5676.820898159,"data":"[   1837s] shrink 20/40 -\u003e R=6 B=[143, 143, 143, 143, 173, 173] C=[64, 64, 64, 64, 64, 64]: after prune 70.571, after sweeps 46.652 mHa\n"}
+,{"stream_name":"stdout","time":5676.820901993,"data":"[   1880s] STAGE shrink20 shape R=6 B=[143, 143, 143, 143, 173, 173] C=[64, 64, 64, 64, 64, 64] exact err 20.781 mHa  (total evals 66870)\n"}
+,{"stream_name":"stdout","time":5676.820905871,"data":"[   1883s] shrink 21/40 -\u003e R=6 B=[143, 143, 143, 143, 170, 170] C=[64, 64, 64, 64, 64, 64]: after prune 72.748, after sweeps 45.712 mHa\n"}
+,{"stream_name":"stdout","time":5676.820910189,"data":"[   1932s] STAGE shrink21 shape R=6 B=[143, 143, 143, 143, 170, 170] C=[64, 64, 64, 64, 64, 64] exact err 21.018 mHa  (total evals 68823)\n"}
+,{"stream_name":"stdout","time":5676.820914374,"data":"[   1936s] shrink 22/40 -\u003e R=6 B=[143, 143, 143, 143, 168, 168] C=[64, 64, 64, 64, 64, 64]: after prune 63.993, after sweeps 43.682 mHa\n"}
+,{"stream_name":"stdout","time":5676.82092245,"data":"[   1972s] STAGE shrink22 shape R=6 B=[143, 143, 143, 143, 168, 168] C=[64, 64, 64, 64, 64, 64] exact err 21.256 mHa  (total evals 70203)\n"}
+,{"stream_name":"stdout","time":5676.820926473,"data":"[   1975s] shrink 23/40 -\u003e R=6 B=[143, 143, 143, 143, 166, 166] C=[64, 64, 64, 64, 64, 64]: after prune 67.865, after sweeps 44.826 mHa\n"}
+,{"stream_name":"stdout","time":5676.820930401,"data":"[   2018s] STAGE shrink23 shape R=6 B=[143, 143, 143, 143, 166, 166] C=[64, 64, 64, 64, 64, 64] exact err 21.390 mHa  (total evals 71942)\n"}
+,{"stream_name":"stdout","time":5676.820934261,"data":"[   2022s] shrink 24/40 -\u003e R=6 B=[143, 143, 143, 143, 164, 164] C=[64, 64, 64, 64, 64, 64]: after prune 71.994, after sweeps 49.550 mHa\n"}
+,{"stream_name":"stdout","time":5676.820938039,"data":"[   2058s] STAGE shrink24 shape R=6 B=[143, 143, 143, 143, 164, 164] C=[64, 64, 64, 64, 64, 64] exact err 21.651 mHa  (total evals 73367)\n"}
+,{"stream_name":"stdout","time":5676.820941912,"data":"[   2061s] shrink 25/40 -\u003e R=6 B=[143, 143, 143, 143, 162, 162] C=[64, 64, 64, 64, 64, 64]: after prune 76.116, after sweeps 49.756 mHa\n"}
+,{"stream_name":"stdout","time":5676.820946581,"data":"[   2108s] STAGE shrink25 shape R=6 B=[143, 143, 143, 143, 162, 162] C=[64, 64, 64, 64, 64, 64] exact err 21.736 mHa  (total evals 75219)\n"}
+,{"stream_name":"stdout","time":5676.820950531,"data":"[   2111s] shrink 26/40 -\u003e R=6 B=[143, 143, 143, 143, 160, 160] C=[64, 64, 64, 64, 64, 64]: after prune 71.109, after sweeps 55.250 mHa\n"}
+,{"stream_name":"stdout","time":5676.820954337,"data":"[   2165s] STAGE shrink26 shape R=6 B=[143, 143, 143, 143, 160, 160] C=[64, 64, 64, 64, 64, 64] exact err 21.927 mHa  (total evals 77383)\n"}
+,{"stream_name":"stdout","time":5676.820957958,"data":"[   2168s] shrink 27/40 -\u003e R=6 B=[143, 143, 143, 143, 158, 158] C=[64, 64, 64, 64, 64, 64]: after prune 75.470, after sweeps 52.854 mHa\n"}
+,{"stream_name":"stdout","time":5676.820961733,"data":"[   2207s] STAGE shrink27 shape R=6 B=[143, 143, 143, 143, 158, 158] C=[64, 64, 64, 64, 64, 64] exact err 22.215 mHa  (total evals 78916)\n"}
+,{"stream_name":"stdout","time":5676.820965486,"data":"[   2210s] shrink 28/40 -\u003e R=6 B=[143, 143, 143, 143, 156, 156] C=[64, 64, 64, 64, 64, 64]: after prune 78.508, after sweeps 56.687 mHa\n"}
+,{"stream_name":"stdout","time":5676.820970278,"data":"[   2243s] STAGE shrink28 shape R=6 B=[143, 143, 143, 143, 156, 156] C=[64, 64, 64, 64, 64, 64] exact err 22.422 mHa  (total evals 80192)\n"}
+,{"stream_name":"stdout","time":5676.820974099,"data":"[   2246s] shrink 29/40 -\u003e R=6 B=[143, 143, 143, 143, 155, 155] C=[64, 64, 64, 64, 64, 64]: after prune 57.378, after sweeps 25.964 mHa\n"}
+,{"stream_name":"stdout","time":5676.820978252,"data":"[   2269s] STAGE shrink29 shape R=6 B=[143, 143, 143, 143, 155, 155] C=[64, 64, 64, 64, 64, 64] exact err 22.650 mHa  (total evals 81036)\n"}
+,{"stream_name":"stdout","time":5676.820982015,"data":"[   2272s] shrink 30/40 -\u003e R=6 B=[143, 143, 143, 143, 154, 154] C=[64, 64, 64, 64, 64, 64]: after prune 59.096, after sweeps 48.406 mHa\n"}
+,{"stream_name":"stdout","time":5676.820985846,"data":"[   2315s] STAGE shrink30 shape R=6 B=[143, 143, 143, 143, 154, 154] C=[64, 64, 64, 64, 64, 64] exact err 22.609 mHa  (total evals 82776)\n"}
+,{"stream_name":"stdout","time":5676.820989815,"data":"[   2318s] shrink 31/40 -\u003e R=6 B=[143, 143, 143, 143, 153, 153] C=[64, 64, 64, 64, 64, 64]: after prune 60.031, after sweeps 50.878 mHa\n"}
+,{"stream_name":"stdout","time":5676.820993987,"data":"[   2345s] STAGE shrink31 shape R=6 B=[143, 143, 143, 143, 153, 153] C=[64, 64, 64, 64, 64, 64] exact err 22.830 mHa  (total evals 83788)\n"}
+,{"stream_name":"stdout","time":5676.821000833,"data":"[   2347s] shrink 32/40 -\u003e R=6 B=[143, 143, 143, 143, 152, 152] C=[64, 64, 64, 64, 64, 64]: after prune 61.069, after sweeps 30.466 mHa\n"}
+,{"stream_name":"stdout","time":5676.821004692,"data":"[   2384s] STAGE shrink32 shape R=6 B=[143, 143, 143, 143, 152, 152] C=[64, 64, 64, 64, 64, 64] exact err 22.896 mHa  (total evals 85223)\n"}
+,{"stream_name":"stdout","time":5676.82100852,"data":"[   2386s] shrink 33/40 -\u003e R=6 B=[143, 143, 143, 143, 151, 151] C=[64, 64, 64, 64, 64, 64]: after prune 52.829, after sweeps 28.186 mHa\n"}
+,{"stream_name":"stdout","time":5676.821013005,"data":"[   2409s] STAGE shrink33 shape R=6 B=[143, 143, 143, 143, 151, 151] C=[64, 64, 64, 64, 64, 64] exact err 22.987 mHa  (total evals 86068)\n"}
+,{"stream_name":"stdout","time":5676.821017165,"data":"[   2412s] shrink 34/40 -\u003e R=6 B=[143, 143, 143, 143, 150, 150] C=[64, 64, 64, 64, 64, 64]: after prune 49.804, after sweeps 30.657 mHa\n"}
+,{"stream_name":"stdout","time":5676.82102099,"data":"[   2435s] STAGE shrink34 shape R=6 B=[143, 143, 143, 143, 150, 150] C=[64, 64, 64, 64, 64, 64] exact err 23.115 mHa  (total evals 86919)\n"}
+,{"stream_name":"stdout","time":5676.821024918,"data":"[   2438s] shrink 35/40 -\u003e R=6 B=[143, 143, 143, 143, 149, 149] C=[64, 64, 64, 64, 64, 64]: after prune 49.438, after sweeps 32.930 mHa\n"}
+,{"stream_name":"stdout","time":5676.821028674,"data":"[   2466s] STAGE shrink35 shape R=6 B=[143, 143, 143, 143, 149, 149] C=[64, 64, 64, 64, 64, 64] exact err 23.189 mHa  (total evals 87979)\n"}
+,{"stream_name":"stdout","time":5676.821032585,"data":"[   2469s] shrink 36/40 -\u003e R=6 B=[143, 143, 143, 143, 148, 148] C=[64, 64, 64, 64, 64, 64]: after prune 49.129, after sweeps 34.045 mHa\n"}
+,{"stream_name":"stdout","time":5676.821036661,"data":"[   2525s] STAGE shrink36 shape R=6 B=[143, 143, 143, 143, 148, 148] C=[64, 64, 64, 64, 64, 64] exact err 22.940 mHa  (total evals 90238)\n"}
+,{"stream_name":"stdout","time":5676.821041227,"data":"[   2528s] shrink 37/40 -\u003e R=6 B=[143, 143, 143, 143, 147, 147] C=[64, 64, 64, 64, 64, 64]: after prune 46.146, after sweeps 36.589 mHa\n"}
+,{"stream_name":"stdout","time":5676.821045296,"data":"[   2552s] STAGE shrink37 shape R=6 B=[143, 143, 143, 143, 147, 147] C=[64, 64, 64, 64, 64, 64] exact err 23.116 mHa  (total evals 91137)\n"}
+,{"stream_name":"stdout","time":5676.821049403,"data":"[   2555s] shrink 38/40 -\u003e R=6 B=[143, 143, 143, 143, 146, 146] C=[64, 64, 64, 64, 64, 64]: after prune 55.096, after sweeps 32.040 mHa\n"}
+,{"stream_name":"stdout","time":5676.821053429,"data":"[   2578s] STAGE shrink38 shape R=6 B=[143, 143, 143, 143, 146, 146] C=[64, 64, 64, 64, 64, 64] exact err 23.370 mHa  (total evals 91981)\n"}
+,{"stream_name":"stdout","time":5676.821057829,"data":"[   2581s] shrink 39/40 -\u003e R=6 B=[143, 143, 143, 143, 145, 145] C=[64, 64, 64, 64, 64, 64]: after prune 61.346, after sweeps 37.436 mHa\n"}
+,{"stream_name":"stdout","time":5676.821062056,"data":"[   2613s] STAGE shrink39 shape R=6 B=[143, 143, 143, 143, 145, 145] C=[64, 64, 64, 64, 64, 64] exact err 23.395 mHa  (total evals 93204)\n"}
+,{"stream_name":"stdout","time":5676.821065826,"data":"[   2616s] shrink 40/40 -\u003e (6,143,64): after prune 86.903, after sweeps 59.489 mHa\n"}
+,{"stream_name":"stdout","time":5676.821069447,"data":"[   5347s] STAGE final shape (6,143,64) exact err 19.682 mHa  (total evals 174372)\n"}
+,{"stream_name":"stdout","time":5676.821073197,"data":"[   5650s] STAGE polish shape (6,143,64) exact err 19.642 mHa  (total evals 180177)\n"}
+,{"stream_name":"stdout","time":5676.821077559,"data":"[   5650s] FINAL (6, 143, 64) exact err 19.642 mHa, evals 180177, saved /kaggle/working/pub_6_143_64_greedy0/final_6_143_64.npz\n"}
+,{"stream_name":"stdout","time":5676.82158538,"data":"started pub_6_143_64_random1 gpu 1 /usr/bin/python3 /kaggle/working/grow_prune.py --target 6,143,64 --merge random --seed 1 --out /kaggle/working/pub_6_143_64_random1 --init public --prune obsw --schedule geometric --sweeps 2 --dtype fp32 --fp64-frac 0.25 --stage-rtol 2e-3 --grow-seconds 300 --stages 40 --stage-seconds 110 --final-seconds 600 --polish-seconds 300 --device cuda\n"}
+,{"stream_name":"stdout","time":11316.850001715,"data":"== finished pub_5_143_90_random1 exit 0\n"}
+,{"stream_name":"stdout","time":11316.853251944,"data":"[      5s] STAGE grow_start shape R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] exact err 17.990 mHa  (total evals 0)\n"}
+,{"stream_name":"stdout","time":11316.853274458,"data":"[    305s] STAGE grown shape R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] exact err 10.216 mHa  (total evals 9919)\n"}
+,{"stream_name":"stdout","time":11316.853279981,"data":"[    308s] shrink 1/40 -\u003e R=5 B=[143, 143, 276, 276, 276] C=[90, 90, 90, 90, 90]: after prune 30.895, after sweeps 25.289 mHa\n"}
+,{"stream_name":"stdout","time":11316.853285901,"data":"[    374s] STAGE shrink1 shape R=5 B=[143, 143, 276, 276, 276] C=[90, 90, 90, 90, 90] exact err 10.682 mHa  (total evals 12277)\n"}
+,{"stream_name":"stdout","time":11316.853290957,"data":"[    377s] shrink 2/40 -\u003e R=5 B=[143, 143, 267, 267, 267] C=[90, 90, 90, 90, 90]: after prune 38.143, after sweeps 31.214 mHa\n"}
+,{"stream_name":"stdout","time":11316.853295878,"data":"[    454s] STAGE shrink2 shape R=5 B=[143, 143, 267, 267, 267] C=[90, 90, 90, 90, 90] exact err 11.127 mHa  (total evals 15103)\n"}
+,{"stream_name":"stdout","time":11316.853300784,"data":"[    457s] shrink 3/40 -\u003e R=5 B=[143, 143, 258, 258, 258] C=[90, 90, 90, 90, 90]: after prune 48.514, after sweeps 35.515 mHa\n"}
+,{"stream_name":"stdout","time":11316.853305646,"data":"[    529s] STAGE shrink3 shape R=5 B=[143, 143, 258, 258, 258] C=[90, 90, 90, 90, 90] exact err 11.531 mHa  (total evals 17768)\n"}
+,{"stream_name":"stdout","time":11316.853310472,"data":"[    533s] shrink 4/40 -\u003e R=5 B=[143, 143, 250, 250, 250] C=[90, 90, 90, 90, 90]: after prune 59.187, after sweeps 42.666 mHa\n"}
+,{"stream_name":"stdout","time":11316.853315606,"data":"[    624s] STAGE shrink4 shape R=5 B=[143, 143, 250, 250, 250] C=[90, 90, 90, 90, 90] exact err 11.966 mHa  (total evals 21222)\n"}
+,{"stream_name":"stdout","time":11316.853320519,"data":"[    627s] shrink 5/40 -\u003e R=5 B=[143, 143, 242, 242, 242] C=[90, 90, 90, 90, 90]: after prune 60.817, after sweeps 45.187 mHa\n"}
+,{"stream_name":"stdout","time":11316.853325225,"data":"[    717s] STAGE shrink5 shape R=5 B=[143, 143, 242, 242, 242] C=[90, 90, 90, 90, 90] exact err 12.490 mHa  (total evals 24685)\n"}
+,{"stream_name":"stdout","time":11316.853331291,"data":"[    720s] shrink 6/40 -\u003e R=5 B=[143, 143, 235, 235, 235] C=[90, 90, 90, 90, 90]: after prune 74.720, after sweeps 57.403 mHa\n"}
+,{"stream_name":"stdout","time":11316.853340443,"data":"[    804s] STAGE shrink6 shape R=5 B=[143, 143, 235, 235, 235] C=[90, 90, 90, 90, 90] exact err 13.022 mHa  (total evals 27926)\n"}
+,{"stream_name":"stdout","time":11316.853343713,"data":"[    807s] shrink 7/40 -\u003e R=5 B=[143, 143, 228, 228, 228] C=[90, 90, 90, 90, 90]: after prune 83.107, after sweeps 54.258 mHa\n"}
+,{"stream_name":"stdout","time":11316.853347163,"data":"[    896s] STAGE shrink7 shape R=5 B=[143, 143, 228, 228, 228] C=[90, 90, 90, 90, 90] exact err 13.785 mHa  (total evals 31405)\n"}
+,{"stream_name":"stdout","time":11316.853351126,"data":"[    900s] shrink 8/40 -\u003e R=5 B=[143, 143, 222, 222, 222] C=[90, 90, 90, 90, 90]: after prune 69.241, after sweeps 48.599 mHa\n"}
+,{"stream_name":"stdout","time":11316.853354279,"data":"[    988s] STAGE shrink8 shape R=5 B=[143, 143, 222, 222, 222] C=[90, 90, 90, 90, 90] exact err 14.209 mHa  (total evals 34871)\n"}
+,{"stream_name":"stdout","time":11316.853366097,"data":"[    991s] shrink 9/40 -\u003e R=5 B=[143, 143, 216, 216, 216] C=[90, 90, 90, 90, 90]: after prune 81.386, after sweeps 57.533 mHa\n"}
+,{"stream_name":"stdout","time":11316.853368681,"data":"[   1072s] STAGE shrink9 shape R=5 B=[143, 143, 216, 216, 216] C=[90, 90, 90, 90, 90] exact err 14.904 mHa  (total evals 38015)\n"}
+,{"stream_name":"stdout","time":11316.853370999,"data":"[   1075s] shrink 10/40 -\u003e R=5 B=[143, 143, 211, 211, 211] C=[90, 90, 90, 90, 90]: after prune 85.754, after sweeps 52.986 mHa\n"}
+,{"stream_name":"stdout","time":11316.853373366,"data":"[   1147s] STAGE shrink10 shape R=5 B=[143, 143, 211, 211, 211] C=[90, 90, 90, 90, 90] exact err 15.300 mHa  (total evals 40753)\n"}
+,{"stream_name":"stdout","time":11316.853375776,"data":"[   1150s] shrink 11/40 -\u003e R=5 B=[143, 143, 206, 206, 206] C=[90, 90, 90, 90, 90]: after prune 89.285, after sweeps 46.905 mHa\n"}
+,{"stream_name":"stdout","time":11316.853378121,"data":"[   1231s] STAGE shrink11 shape R=5 B=[143, 143, 206, 206, 206] C=[90, 90, 90, 90, 90] exact err 15.772 mHa  (total evals 43966)\n"}
+,{"stream_name":"stdout","time":11316.853380461,"data":"[   1233s] shrink 12/40 -\u003e R=5 B=[143, 143, 201, 201, 201] C=[90, 90, 90, 90, 90]: after prune 100.954, after sweeps 71.225 mHa\n"}
+,{"stream_name":"stdout","time":11316.853382887,"data":"[   1315s] STAGE shrink12 shape R=5 B=[143, 143, 201, 201, 201] C=[90, 90, 90, 90, 90] exact err 16.583 mHa  (total evals 47131)\n"}
+,{"stream_name":"stdout","time":11316.853385216,"data":"[   1318s] shrink 13/40 -\u003e R=5 B=[143, 143, 197, 197, 197] C=[90, 90, 90, 90, 90]: after prune 99.917, after sweeps 67.167 mHa\n"}
+,{"stream_name":"stdout","time":11316.853387556,"data":"[   1404s] STAGE shrink13 shape R=5 B=[143, 143, 197, 197, 197] C=[90, 90, 90, 90, 90] exact err 17.100 mHa  (total evals 50554)\n"}
+,{"stream_name":"stdout","time":11316.853389958,"data":"[   1407s] shrink 14/40 -\u003e R=5 B=[143, 143, 193, 193, 193] C=[90, 90, 90, 90, 90]: after prune 103.848, after sweeps 68.553 mHa\n"}
+,{"stream_name":"stdout","time":11316.853392288,"data":"[   1474s] STAGE shrink14 shape R=5 B=[143, 143, 193, 193, 193] C=[90, 90, 90, 90, 90] exact err 17.656 mHa  (total evals 53128)\n"}
+,{"stream_name":"stdout","time":11316.853394729,"data":"[   1477s] shrink 15/40 -\u003e R=5 B=[143, 143, 189, 189, 189] C=[90, 90, 90, 90, 90]: after prune 100.240, after sweeps 69.206 mHa\n"}
+,{"stream_name":"stdout","time":11316.853397098,"data":"[   1549s] STAGE shrink15 shape R=5 B=[143, 143, 189, 189, 189] C=[90, 90, 90, 90, 90] exact err 18.275 mHa  (total evals 55972)\n"}
+,{"stream_name":"stdout","time":11316.853399721,"data":"[   1552s] shrink 16/40 -\u003e R=5 B=[143, 143, 185, 185, 185] C=[90, 90, 90, 90, 90]: after prune 108.329, after sweeps 75.424 mHa\n"}
+,{"stream_name":"stdout","time":11316.853402094,"data":"[   1610s] STAGE shrink16 shape R=5 B=[143, 143, 185, 185, 185] C=[90, 90, 90, 90, 90] exact err 19.060 mHa  (total evals 58285)\n"}
+,{"stream_name":"stdout","time":11316.853404443,"data":"[   1614s] shrink 17/40 -\u003e R=5 B=[143, 143, 182, 182, 182] C=[90, 90, 90, 90, 90]: after prune 106.115, after sweeps 70.141 mHa\n"}
+,{"stream_name":"stdout","time":11316.853406834,"data":"[   1680s] STAGE shrink17 shape R=5 B=[143, 143, 182, 182, 182] C=[90, 90, 90, 90, 90] exact err 19.399 mHa  (total evals 60912)\n"}
+,{"stream_name":"stdout","time":11316.853409176,"data":"[   1683s] shrink 18/40 -\u003e R=5 B=[143, 143, 179, 179, 179] C=[90, 90, 90, 90, 90]: after prune 103.467, after sweeps 73.417 mHa\n"}
+,{"stream_name":"stdout","time":11316.85341472,"data":"[   1737s] STAGE shrink18 shape R=5 B=[143, 143, 179, 179, 179] C=[90, 90, 90, 90, 90] exact err 19.926 mHa  (total evals 63018)\n"}
+,{"stream_name":"stdout","time":11316.853417105,"data":"[   1740s] shrink 19/40 -\u003e R=5 B=[143, 143, 176, 176, 176] C=[90, 90, 90, 90, 90]: after prune 107.870, after sweeps 68.524 mHa\n"}
+,{"stream_name":"stdout","time":11316.853421785,"data":"[   1798s] STAGE shrink19 shape R=5 B=[143, 143, 176, 176, 176] C=[90, 90, 90, 90, 90] exact err 20.501 mHa  (total evals 65293)\n"}
+,{"stream_name":"stdout","time":11316.853424296,"data":"[   1801s] shrink 20/40 -\u003e R=5 B=[143, 143, 173, 173, 173] C=[90, 90, 90, 90, 90]: after prune 113.847, after sweeps 68.819 mHa\n"}
+,{"stream_name":"stdout","time":11316.853426728,"data":"[   1863s] STAGE shrink20 shape R=5 B=[143, 143, 173, 173, 173] C=[90, 90, 90, 90, 90] exact err 21.166 mHa  (total evals 67774)\n"}
+,{"stream_name":"stdout","time":11316.853429054,"data":"[   1866s] shrink 21/40 -\u003e R=5 B=[143, 143, 170, 170, 170] C=[90, 90, 90, 90, 90]: after prune 113.267, after sweeps 80.045 mHa\n"}
+,{"stream_name":"stdout","time":11316.853431531,"data":"[   1921s] STAGE shrink21 shape R=5 B=[143, 143, 170, 170, 170] C=[90, 90, 90, 90, 90] exact err 21.823 mHa  (total evals 69929)\n"}
+,{"stream_name":"stdout","time":11316.853433861,"data":"[   1923s] shrink 22/40 -\u003e R=5 B=[143, 143, 168, 168, 168] C=[90, 90, 90, 90, 90]: after prune 101.441, after sweeps 58.767 mHa\n"}
+,{"stream_name":"stdout","time":11316.853436296,"data":"[   1969s] STAGE shrink22 shape R=5 B=[143, 143, 168, 168, 168] C=[90, 90, 90, 90, 90] exact err 22.414 mHa  (total evals 71683)\n"}
+,{"stream_name":"stdout","time":11316.853438641,"data":"[   1971s] shrink 23/40 -\u003e R=5 B=[143, 143, 166, 166, 166] C=[90, 90, 90, 90, 90]: after prune 104.692, after sweeps 73.167 mHa\n"}
+,{"stream_name":"stdout","time":11316.853441008,"data":"[   2050s] STAGE shrink23 shape R=5 B=[143, 143, 166, 166, 166] C=[90, 90, 90, 90, 90] exact err 22.360 mHa  (total evals 74846)\n"}
+,{"stream_name":"stdout","time":11316.853443775,"data":"[   2053s] shrink 24/40 -\u003e R=5 B=[143, 143, 164, 164, 164] C=[90, 90, 90, 90, 90]: after prune 90.969, after sweeps 67.071 mHa\n"}
+,{"stream_name":"stdout","time":11316.853446209,"data":"[   2091s] STAGE shrink24 shape R=5 B=[143, 143, 164, 164, 164] C=[90, 90, 90, 90, 90] exact err 23.032 mHa  (total evals 76323)\n"}
+,{"stream_name":"stdout","time":11316.853448536,"data":"[   2094s] shrink 25/40 -\u003e R=5 B=[143, 143, 162, 162, 162] C=[90, 90, 90, 90, 90]: after prune 101.059, after sweeps 74.668 mHa\n"}
+,{"stream_name":"stdout","time":11316.853450863,"data":"[   2150s] STAGE shrink25 shape R=5 B=[143, 143, 162, 162, 162] C=[90, 90, 90, 90, 90] exact err 23.321 mHa  (total evals 78530)\n"}
+,{"stream_name":"stdout","time":11316.853453191,"data":"[   2153s] shrink 26/40 -\u003e R=5 B=[143, 143, 160, 160, 160] C=[90, 90, 90, 90, 90]: after prune 101.039, after sweeps 71.528 mHa\n"}
+,{"stream_name":"stdout","time":11316.853455542,"data":"[   2203s] STAGE shrink26 shape R=5 B=[143, 143, 160, 160, 160] C=[90, 90, 90, 90, 90] exact err 23.932 mHa  (total evals 80476)\n"}
+,{"stream_name":"stdout","time":11316.853457869,"data":"[   2206s] shrink 27/40 -\u003e R=5 B=[143, 143, 158, 158, 158] C=[90, 90, 90, 90, 90]: after prune 111.528, after sweeps 64.543 mHa\n"}
+,{"stream_name":"stdout","time":11316.853460217,"data":"[   2251s] STAGE shrink27 shape R=5 B=[143, 143, 158, 158, 158] C=[90, 90, 90, 90, 90] exact err 24.422 mHa  (total evals 82227)\n"}
+,{"stream_name":"stdout","time":11316.853462548,"data":"[   2255s] shrink 28/40 -\u003e R=5 B=[143, 143, 156, 156, 156] C=[90, 90, 90, 90, 90]: after prune 117.292, after sweeps 72.301 mHa\n"}
+,{"stream_name":"stdout","time":11316.853464928,"data":"[   2311s] STAGE shrink28 shape R=5 B=[143, 143, 156, 156, 156] C=[90, 90, 90, 90, 90] exact err 24.950 mHa  (total evals 84426)\n"}
+,{"stream_name":"stdout","time":11316.853467272,"data":"[   2314s] shrink 29/40 -\u003e R=5 B=[143, 143, 155, 155, 155] C=[90, 90, 90, 90, 90]: after prune 84.632, after sweeps 67.542 mHa\n"}
+,{"stream_name":"stdout","time":11316.853471699,"data":"[   2346s] STAGE shrink29 shape R=5 B=[143, 143, 155, 155, 155] C=[90, 90, 90, 90, 90] exact err 25.335 mHa  (total evals 85591)\n"}
+,{"stream_name":"stdout","time":11316.853474135,"data":"[   2348s] shrink 30/40 -\u003e R=5 B=[143, 143, 154, 154, 154] C=[90, 90, 90, 90, 90]: after prune 89.014, after sweeps 61.207 mHa\n"}
+,{"stream_name":"stdout","time":11316.853476481,"data":"[   2391s] STAGE shrink30 shape R=5 B=[143, 143, 154, 154, 154] C=[90, 90, 90, 90, 90] exact err 25.543 mHa  (total evals 87221)\n"}
+,{"stream_name":"stdout","time":11316.853478802,"data":"[   2394s] shrink 31/40 -\u003e R=5 B=[143, 143, 153, 153, 153] C=[90, 90, 90, 90, 90]: after prune 87.799, after sweeps 69.303 mHa\n"}
+,{"stream_name":"stdout","time":11316.853481168,"data":"[   2429s] STAGE shrink31 shape R=5 B=[143, 143, 153, 153, 153] C=[90, 90, 90, 90, 90] exact err 25.936 mHa  (total evals 88544)\n"}
+,{"stream_name":"stdout","time":11316.853483696,"data":"[   2431s] shrink 32/40 -\u003e R=5 B=[143, 143, 152, 152, 152] C=[90, 90, 90, 90, 90]: after prune 91.871, after sweeps 45.426 mHa\n"}
+,{"stream_name":"stdout","time":11316.853486052,"data":"[   2466s] STAGE shrink32 shape R=5 B=[143, 143, 152, 152, 152] C=[90, 90, 90, 90, 90] exact err 26.126 mHa  (total evals 89867)\n"}
+,{"stream_name":"stdout","time":11316.853488388,"data":"[   2469s] shrink 33/40 -\u003e R=5 B=[143, 143, 151, 151, 151] C=[90, 90, 90, 90, 90]: after prune 87.286, after sweeps 46.517 mHa\n"}
+,{"stream_name":"stdout","time":11316.853490738,"data":"[   2521s] STAGE shrink33 shape R=5 B=[143, 143, 151, 151, 151] C=[90, 90, 90, 90, 90] exact err 26.472 mHa  (total evals 91926)\n"}
+,{"stream_name":"stdout","time":11316.853493148,"data":"[   2524s] shrink 34/40 -\u003e R=5 B=[143, 143, 150, 150, 150] C=[90, 90, 90, 90, 90]: after prune 84.412, after sweeps 60.733 mHa\n"}
+,{"stream_name":"stdout","time":11316.853495525,"data":"[   2551s] STAGE shrink34 shape R=5 B=[143, 143, 150, 150, 150] C=[90, 90, 90, 90, 90] exact err 26.758 mHa  (total evals 92885)\n"}
+,{"stream_name":"stdout","time":11316.853497853,"data":"[   2553s] shrink 35/40 -\u003e R=5 B=[143, 143, 149, 149, 149] C=[90, 90, 90, 90, 90]: after prune 92.748, after sweeps 60.591 mHa\n"}
+,{"stream_name":"stdout","time":11316.853500204,"data":"[   2599s] STAGE shrink35 shape R=5 B=[143, 143, 149, 149, 149] C=[90, 90, 90, 90, 90] exact err 27.226 mHa  (total evals 94628)\n"}
+,{"stream_name":"stdout","time":11316.853502566,"data":"[   2602s] shrink 36/40 -\u003e R=5 B=[143, 143, 148, 148, 148] C=[90, 90, 90, 90, 90]: after prune 85.925, after sweeps 54.308 mHa\n"}
+,{"stream_name":"stdout","time":11316.853504914,"data":"[   2632s] STAGE shrink36 shape R=5 B=[143, 143, 148, 148, 148] C=[90, 90, 90, 90, 90] exact err 27.706 mHa  (total evals 95740)\n"}
+,{"stream_name":"stdout","time":11316.85350724,"data":"[   2634s] shrink 37/40 -\u003e R=5 B=[143, 143, 147, 147, 147] C=[90, 90, 90, 90, 90]: after prune 96.275, after sweeps 40.635 mHa\n"}
+,{"stream_name":"stdout","time":11316.853509592,"data":"[   2656s] STAGE shrink37 shape R=5 B=[143, 143, 147, 147, 147] C=[90, 90, 90, 90, 90] exact err 28.022 mHa  (total evals 96484)\n"}
+,{"stream_name":"stdout","time":11316.853511902,"data":"[   2659s] shrink 38/40 -\u003e R=5 B=[143, 143, 146, 146, 146] C=[90, 90, 90, 90, 90]: after prune 98.711, after sweeps 71.523 mHa\n"}
+,{"stream_name":"stdout","time":11316.85351426,"data":"[   2704s] STAGE shrink38 shape R=5 B=[143, 143, 146, 146, 146] C=[90, 90, 90, 90, 90] exact err 28.108 mHa  (total evals 98218)\n"}
+,{"stream_name":"stdout","time":11316.853516585,"data":"[   2706s] shrink 39/40 -\u003e R=5 B=[143, 143, 145, 145, 145] C=[90, 90, 90, 90, 90]: after prune 96.746, after sweeps 59.556 mHa\n"}
+,{"stream_name":"stdout","time":11316.853518944,"data":"[   2738s] STAGE shrink39 shape R=5 B=[143, 143, 145, 145, 145] C=[90, 90, 90, 90, 90] exact err 28.430 mHa  (total evals 99431)\n"}
+,{"stream_name":"stdout","time":11316.853523737,"data":"[   2741s] shrink 40/40 -\u003e (5,143,90): after prune 143.343, after sweeps 98.981 mHa\n"}
+,{"stream_name":"stdout","time":11316.853526167,"data":"[   5324s] STAGE final shape (5,143,90) exact err 24.098 mHa  (total evals 170782)\n"}
+,{"stream_name":"stdout","time":11316.853528455,"data":"[   5626s] STAGE polish shape (5,143,90) exact err 24.059 mHa  (total evals 175289)\n"}
+,{"stream_name":"stdout","time":11316.85353071,"data":"[   5626s] FINAL (5, 143, 90) exact err 24.059 mHa, evals 175289, saved /kaggle/working/pub_5_143_90_random1/final_5_143_90.npz\n"}
+,{"stream_name":"stdout","time":11346.85458396,"data":"== finished pub_6_143_64_random1 exit 0\n"}
+,{"stream_name":"stdout","time":11346.857126694,"data":"[      5s] STAGE grow_start shape R=6 B=[143, 143, 143, 143, 286, 286] C=[64, 64, 64, 64, 88, 88] exact err 18.096 mHa  (total evals 0)\n"}
+,{"stream_name":"stdout","time":11346.857145588,"data":"[    309s] STAGE grown shape R=6 B=[143, 143, 143, 143, 286, 286] C=[64, 64, 64, 64, 88, 88] exact err 10.645 mHa  (total evals 9893)\n"}
+,{"stream_name":"stdout","time":11346.857150583,"data":"[    312s] shrink 1/40 -\u003e R=6 B=[143, 143, 143, 143, 276, 276] C=[64, 64, 64, 64, 86, 86]: after prune 30.109, after sweeps 25.153 mHa\n"}
+,{"stream_name":"stdout","time":11346.857155057,"data":"[    382s] STAGE shrink1 shape R=6 B=[143, 143, 143, 143, 276, 276] C=[64, 64, 64, 64, 86, 86] exact err 11.430 mHa  (total evals 12454)\n"}
+,{"stream_name":"stdout","time":11346.857159168,"data":"[    386s] shrink 2/40 -\u003e R=6 B=[143, 143, 143, 143, 267, 267] C=[64, 64, 64, 64, 84, 84]: after prune 35.612, after sweeps 29.516 mHa\n"}
+,{"stream_name":"stdout","time":11346.857163248,"data":"[    464s] STAGE shrink2 shape R=6 B=[143, 143, 143, 143, 267, 267] C=[64, 64, 64, 64, 84, 84] exact err 11.972 mHa  (total evals 15325)\n"}
+,{"stream_name":"stdout","time":11346.857167297,"data":"[    467s] shrink 3/40 -\u003e R=6 B=[143, 143, 143, 143, 258, 258] C=[64, 64, 64, 64, 82, 82]: after prune 47.791, after sweeps 39.266 mHa\n"}
+,{"stream_name":"stdout","time":11346.857171461,"data":"[    562s] STAGE shrink3 shape R=6 B=[143, 143, 143, 143, 258, 258] C=[64, 64, 64, 64, 82, 82] exact err 12.567 mHa  (total evals 18849)\n"}
+,{"stream_name":"stdout","time":11346.857175434,"data":"[    566s] shrink 4/40 -\u003e R=6 B=[143, 143, 143, 143, 250, 250] C=[64, 64, 64, 64, 80, 80]: after prune 51.215, after sweeps 39.056 mHa\n"}
+,{"stream_name":"stdout","time":11346.857179642,"data":"[    677s] STAGE shrink4 shape R=6 B=[143, 143, 143, 143, 250, 250] C=[64, 64, 64, 64, 80, 80] exact err 13.027 mHa  (total evals 23102)\n"}
+,{"stream_name":"stdout","time":11346.857183715,"data":"[    680s] shrink 5/40 -\u003e R=6 B=[143, 143, 143, 143, 242, 242] C=[64, 64, 64, 64, 78, 78]: after prune 57.724, after sweeps 45.840 mHa\n"}
+,{"stream_name":"stdout","time":11346.857187395,"data":"[    778s] STAGE shrink5 shape R=6 B=[143, 143, 143, 143, 242, 242] C=[64, 64, 64, 64, 78, 78] exact err 13.670 mHa  (total evals 26829)\n"}
+,{"stream_name":"stdout","time":11346.857191162,"data":"[    782s] shrink 6/40 -\u003e R=6 B=[143, 143, 143, 143, 235, 235] C=[64, 64, 64, 64, 77, 77]: after prune 59.765, after sweeps 48.609 mHa\n"}
+,{"stream_name":"stdout","time":11346.857194889,"data":"[    878s] STAGE shrink6 shape R=6 B=[143, 143, 143, 143, 235, 235] C=[64, 64, 64, 64, 77, 77] exact err 14.217 mHa  (total evals 30453)\n"}
+,{"stream_name":"stdout","time":11346.857198609,"data":"[    882s] shrink 7/40 -\u003e R=6 B=[143, 143, 143, 143, 228, 228] C=[64, 64, 64, 64, 76, 76]: after prune 63.378, after sweeps 44.266 mHa\n"}
+,{"stream_name":"stdout","time":11346.857202939,"data":"[    963s] STAGE shrink7 shape R=6 B=[143, 143, 143, 143, 228, 228] C=[64, 64, 64, 64, 76, 76] exact err 14.675 mHa  (total evals 33604)\n"}
+,{"stream_name":"stdout","time":11346.857219779,"data":"[    967s] shrink 8/40 -\u003e R=6 B=[143, 143, 143, 143, 222, 222] C=[64, 64, 64, 64, 75, 75]: after prune 62.450, after sweeps 48.042 mHa\n"}
+,{"stream_name":"stdout","time":11346.857222507,"data":"[   1049s] STAGE shrink8 shape R=6 B=[143, 143, 143, 143, 222, 222] C=[64, 64, 64, 64, 75, 75] exact err 15.189 mHa  (total evals 36753)\n"}
+,{"stream_name":"stdout","time":11346.857224886,"data":"[   1052s] shrink 9/40 -\u003e R=6 B=[143, 143, 143, 143, 216, 216] C=[64, 64, 64, 64, 74, 74]: after prune 67.236, after sweeps 44.802 mHa\n"}
+,{"stream_name":"stdout","time":11346.857227282,"data":"[   1130s] STAGE shrink9 shape R=6 B=[143, 143, 143, 143, 216, 216] C=[64, 64, 64, 64, 74, 74] exact err 15.723 mHa  (total evals 39696)\n"}
+,{"stream_name":"stdout","time":11346.857229735,"data":"[   1133s] shrink 10/40 -\u003e R=6 B=[143, 143, 143, 143, 211, 211] C=[64, 64, 64, 64, 73, 73]: after prune 63.471, after sweeps 43.603 mHa\n"}
+,{"stream_name":"stdout","time":11346.857232172,"data":"[   1215s] STAGE shrink10 shape R=6 B=[143, 143, 143, 143, 211, 211] C=[64, 64, 64, 64, 73, 73] exact err 16.179 mHa  (total evals 42851)\n"}
+,{"stream_name":"stdout","time":11346.857234554,"data":"[   1219s] shrink 11/40 -\u003e R=6 B=[143, 143, 143, 143, 206, 206] C=[64, 64, 64, 64, 72, 72]: after prune 66.358, after sweeps 43.647 mHa\n"}
+,{"stream_name":"stdout","time":11346.857236958,"data":"[   1284s] STAGE shrink11 shape R=6 B=[143, 143, 143, 143, 206, 206] C=[64, 64, 64, 64, 72, 72] exact err 16.829 mHa  (total evals 45315)\n"}
+,{"stream_name":"stdout","time":11346.857239405,"data":"[   1287s] shrink 12/40 -\u003e R=6 B=[143, 143, 143, 143, 201, 201] C=[64, 64, 64, 64, 71, 71]: after prune 72.861, after sweeps 39.427 mHa\n"}
+,{"stream_name":"stdout","time":11346.857241788,"data":"[   1387s] STAGE shrink12 shape R=6 B=[143, 143, 143, 143, 201, 201] C=[64, 64, 64, 64, 71, 71] exact err 17.001 mHa  (total evals 49189)\n"}
+,{"stream_name":"stdout","time":11346.857244156,"data":"[   1390s] shrink 13/40 -\u003e R=6 B=[143, 143, 143, 143, 197, 197] C=[64, 64, 64, 64, 70, 70]: after prune 58.182, after sweeps 40.445 mHa\n"}
+,{"stream_name":"stdout","time":11346.857263127,"data":"[   1444s] STAGE shrink13 shape R=6 B=[143, 143, 143, 143, 197, 197] C=[64, 64, 64, 64, 70, 70] exact err 17.824 mHa  (total evals 51244)\n"}
+,{"stream_name":"stdout","time":11346.857267452,"data":"[   1448s] shrink 14/40 -\u003e R=6 B=[143, 143, 143, 143, 193, 193] C=[64, 64, 64, 64, 69, 69]: after prune 71.115, after sweeps 50.845 mHa\n"}
+,{"stream_name":"stdout","time":11346.857271339,"data":"[   1519s] STAGE shrink14 shape R=6 B=[143, 143, 143, 143, 193, 193] C=[64, 64, 64, 64, 69, 69] exact err 18.206 mHa  (total evals 53975)\n"}
+,{"stream_name":"stdout","time":11346.857275898,"data":"[   1523s] shrink 15/40 -\u003e R=6 B=[143, 143, 143, 143, 189, 189] C=[64, 64, 64, 64, 68, 68]: after prune 78.249, after sweeps 51.414 mHa\n"}
+,{"stream_name":"stdout","time":11346.857279829,"data":"[   1601s] STAGE shrink15 shape R=6 B=[143, 143, 143, 143, 189, 189] C=[64, 64, 64, 64, 68, 68] exact err 18.611 mHa  (total evals 57027)\n"}
+,{"stream_name":"stdout","time":11346.857283985,"data":"[   1604s] shrink 16/40 -\u003e R=6 B=[143, 143, 143, 143, 185, 185] C=[64, 64, 64, 64, 67, 67]: after prune 85.135, after sweeps 57.124 mHa\n"}
+,{"stream_name":"stdout","time":11346.857288112,"data":"[   1668s] STAGE shrink16 shape R=6 B=[143, 143, 143, 143, 185, 185] C=[64, 64, 64, 64, 67, 67] exact err 19.218 mHa  (total evals 59501)\n"}
+,{"stream_name":"stdout","time":11346.857292151,"data":"[   1671s] shrink 17/40 -\u003e R=6 B=[143, 143, 143, 143, 182, 182] C=[64, 64, 64, 64, 66, 66]: after prune 79.386, after sweeps 47.911 mHa\n"}
+,{"stream_name":"stdout","time":11346.857299854,"data":"[   1725s] STAGE shrink17 shape R=6 B=[143, 143, 143, 143, 182, 182] C=[64, 64, 64, 64, 66, 66] exact err 19.865 mHa  (total evals 61553)\n"}
+,{"stream_name":"stdout","time":11346.857303585,"data":"[   1728s] shrink 18/40 -\u003e R=6 B=[143, 143, 143, 143, 179, 179] C=[64, 64, 64, 64, 65, 65]: after prune 78.631, after sweeps 58.191 mHa\n"}
+,{"stream_name":"stdout","time":11346.857307265,"data":"[   1799s] STAGE shrink18 shape R=6 B=[143, 143, 143, 143, 179, 179] C=[64, 64, 64, 64, 65, 65] exact err 19.984 mHa  (total evals 64293)\n"}
+,{"stream_name":"stdout","time":11346.85731093,"data":"[   1802s] shrink 19/40 -\u003e R=6 B=[143, 143, 143, 143, 176, 176] C=[64, 64, 64, 64, 64, 64]: after prune 77.398, after sweeps 57.289 mHa\n"}
+,{"stream_name":"stdout","time":11346.857314694,"data":"[   1846s] STAGE shrink19 shape R=6 B=[143, 143, 143, 143, 176, 176] C=[64, 64, 64, 64, 64, 64] exact err 20.527 mHa  (total evals 66045)\n"}
+,{"stream_name":"stdout","time":11346.857326867,"data":"[   1850s] shrink 20/40 -\u003e R=6 B=[143, 143, 143, 143, 173, 173] C=[64, 64, 64, 64, 64, 64]: after prune 82.692, after sweeps 49.786 mHa\n"}
+,{"stream_name":"stdout","time":11346.857329933,"data":"[   1916s] STAGE shrink20 shape R=6 B=[143, 143, 143, 143, 173, 173] C=[64, 64, 64, 64, 64, 64] exact err 20.680 mHa  (total evals 68733)\n"}
+,{"stream_name":"stdout","time":11346.857332388,"data":"[   1919s] shrink 21/40 -\u003e R=6 B=[143, 143, 143, 143, 170, 170] C=[64, 64, 64, 64, 64, 64]: after prune 80.788, after sweeps 63.763 mHa\n"}
+,{"stream_name":"stdout","time":11346.857334763,"data":"[   1979s] STAGE shrink21 shape R=6 B=[143, 143, 143, 143, 170, 170] C=[64, 64, 64, 64, 64, 64] exact err 21.072 mHa  (total evals 71103)\n"}
+,{"stream_name":"stdout","time":11346.857337112,"data":"[   1982s] shrink 22/40 -\u003e R=6 B=[143, 143, 143, 143, 168, 168] C=[64, 64, 64, 64, 64, 64]: after prune 70.106, after sweeps 42.441 mHa\n"}
+,{"stream_name":"stdout","time":11346.85733989,"data":"[   2021s] STAGE shrink22 shape R=6 B=[143, 143, 143, 143, 168, 168] C=[64, 64, 64, 64, 64, 64] exact err 21.383 mHa  (total evals 72651)\n"}
+,{"stream_name":"stdout","time":11346.857342358,"data":"[   2024s] shrink 23/40 -\u003e R=6 B=[143, 143, 143, 143, 166, 166] C=[64, 64, 64, 64, 64, 64]: after prune 63.988, after sweeps 37.917 mHa\n"}
+,{"stream_name":"stdout","time":11346.857344695,"data":"[   2089s] STAGE shrink23 shape R=6 B=[143, 143, 143, 143, 166, 166] C=[64, 64, 64, 64, 64, 64] exact err 21.334 mHa  (total evals 75271)\n"}
+,{"stream_name":"stdout","time":11346.857347195,"data":"[   2092s] shrink 24/40 -\u003e R=6 B=[143, 143, 143, 143, 164, 164] C=[64, 64, 64, 64, 64, 64]: after prune 68.383, after sweeps 36.293 mHa\n"}
+,{"stream_name":"stdout","time":11346.85736356,"data":"[   2130s] STAGE shrink24 shape R=6 B=[143, 143, 143, 143, 164, 164] C=[64, 64, 64, 64, 64, 64] exact err 21.684 mHa  (total evals 76756)\n"}
+,{"stream_name":"stdout","time":11346.85736747,"data":"[   2133s] shrink 25/40 -\u003e R=6 B=[143, 143, 143, 143, 162, 162] C=[64, 64, 64, 64, 64, 64]: after prune 65.882, after sweeps 36.837 mHa\n"}
+,{"stream_name":"stdout","time":11346.857371864,"data":"[   2169s] STAGE shrink25 shape R=6 B=[143, 143, 143, 143, 162, 162] C=[64, 64, 64, 64, 64, 64] exact err 21.942 mHa  (total evals 78191)\n"}
+,{"stream_name":"stdout","time":11346.857375929,"data":"[   2172s] shrink 26/40 -\u003e R=6 B=[143, 143, 143, 143, 160, 160] C=[64, 64, 64, 64, 64, 64]: after prune 65.254, after sweeps 37.571 mHa\n"}
+,{"stream_name":"stdout","time":11346.857379871,"data":"[   2207s] STAGE shrink26 shape R=6 B=[143, 143, 143, 143, 160, 160] C=[64, 64, 64, 64, 64, 64] exact err 22.290 mHa  (total evals 79559)\n"}
+,{"stream_name":"stdout","time":11346.857383961,"data":"[   2210s] shrink 27/40 -\u003e R=6 B=[143, 143, 143, 143, 158, 158] C=[64, 64, 64, 64, 64, 64]: after prune 76.448, after sweeps 50.416 mHa\n"}
+,{"stream_name":"stdout","time":11346.857390781,"data":"[   2251s] STAGE shrink27 shape R=6 B=[143, 143, 143, 143, 158, 158] C=[64, 64, 64, 64, 64, 64] exact err 22.602 mHa  (total evals 81191)\n"}
+,{"stream_name":"stdout","time":11346.857394333,"data":"[   2255s] shrink 28/40 -\u003e R=6 B=[143, 143, 143, 143, 156, 156] C=[64, 64, 64, 64, 64, 64]: after prune 75.686, after sweeps 51.039 mHa\n"}
+,{"stream_name":"stdout","time":11346.857398158,"data":"[   2296s] STAGE shrink28 shape R=6 B=[143, 143, 143, 143, 156, 156] C=[64, 64, 64, 64, 64, 64] exact err 22.756 mHa  (total evals 82830)\n"}
+,{"stream_name":"stdout","time":11346.857401317,"data":"[   2299s] shrink 29/40 -\u003e R=6 B=[143, 143, 143, 143, 155, 155] C=[64, 64, 64, 64, 64, 64]: after prune 55.354, after sweeps 32.923 mHa\n"}
+,{"stream_name":"stdout","time":11346.857405521,"data":"[   2322s] STAGE shrink29 shape R=6 B=[143, 143, 143, 143, 155, 155] C=[64, 64, 64, 64, 64, 64] exact err 22.870 mHa  (total evals 83681)\n"}
+,{"stream_name":"stdout","time":11346.857408935,"data":"[   2325s] shrink 30/40 -\u003e R=6 B=[143, 143, 143, 143, 154, 154] C=[64, 64, 64, 64, 64, 64]: after prune 57.300, after sweeps 36.681 mHa\n"}
+,{"stream_name":"stdout","time":11346.857412366,"data":"[   2348s] STAGE shrink30 shape R=6 B=[143, 143, 143, 143, 154, 154] C=[64, 64, 64, 64, 64, 64] exact err 23.032 mHa  (total evals 84523)\n"}
+,{"stream_name":"stdout","time":11346.857415753,"data":"[   2351s] shrink 31/40 -\u003e R=6 B=[143, 143, 143, 143, 153, 153] C=[64, 64, 64, 64, 64, 64]: after prune 60.173, after sweeps 33.628 mHa\n"}
+,{"stream_name":"stdout","time":11346.857419113,"data":"[   2376s] STAGE shrink31 shape R=6 B=[143, 143, 143, 143, 153, 153] C=[64, 64, 64, 64, 64, 64] exact err 23.113 mHa  (total evals 85477)\n"}
+,{"stream_name":"stdout","time":11346.857423008,"data":"[   2379s] shrink 32/40 -\u003e R=6 B=[143, 143, 143, 143, 152, 152] C=[64, 64, 64, 64, 64, 64]: after prune 60.493, after sweeps 37.026 mHa\n"}
+,{"stream_name":"stdout","time":11346.857426987,"data":"[   2422s] STAGE shrink32 shape R=6 B=[143, 143, 143, 143, 152, 152] C=[64, 64, 64, 64, 64, 64] exact err 23.083 mHa  (total evals 87220)\n"}
+,{"stream_name":"stdout","time":11346.857430795,"data":"[   2425s] shrink 33/40 -\u003e R=6 B=[143, 143, 143, 143, 151, 151] C=[64, 64, 64, 64, 64, 64]: after prune 60.332, after sweeps 31.200 mHa\n"}
+,{"stream_name":"stdout","time":11346.857434362,"data":"[   2466s] STAGE shrink33 shape R=6 B=[143, 143, 143, 143, 151, 151] C=[64, 64, 64, 64, 64, 64] exact err 23.255 mHa  (total evals 88852)\n"}
+,{"stream_name":"stdout","time":11346.857438013,"data":"[   2470s] shrink 34/40 -\u003e R=6 B=[143, 143, 143, 143, 150, 150] C=[64, 64, 64, 64, 64, 64]: after prune 62.441, after sweeps 42.107 mHa\n"}
+,{"stream_name":"stdout","time":11346.857441635,"data":"[   2492s] STAGE shrink34 shape R=6 B=[143, 143, 143, 143, 150, 150] C=[64, 64, 64, 64, 64, 64] exact err 23.454 mHa  (total evals 89696)\n"}
+,{"stream_name":"stdout","time":11346.857445283,"data":"[   2495s] shrink 35/40 -\u003e R=6 B=[143, 143, 143, 143, 149, 149] C=[64, 64, 64, 64, 64, 64]: after prune 64.545, after sweeps 39.257 mHa\n"}
+,{"stream_name":"stdout","time":11346.857448895,"data":"[   2537s] STAGE shrink35 shape R=6 B=[143, 143, 143, 143, 149, 149] C=[64, 64, 64, 64, 64, 64] exact err 23.530 mHa  (total evals 91423)\n"}
+,{"stream_name":"stdout","time":11346.857452577,"data":"[   2540s] shrink 36/40 -\u003e R=6 B=[143, 143, 143, 143, 148, 148] C=[64, 64, 64, 64, 64, 64]: after prune 64.302, after sweeps 39.911 mHa\n"}
+,{"stream_name":"stdout","time":11346.857456172,"data":"[   2565s] STAGE shrink36 shape R=6 B=[143, 143, 143, 143, 148, 148] C=[64, 64, 64, 64, 64, 64] exact err 23.803 mHa  (total evals 92380)\n"}
+,{"stream_name":"stdout","time":11346.85746335,"data":"[   2568s] shrink 37/40 -\u003e R=6 B=[143, 143, 143, 143, 147, 147] C=[64, 64, 64, 64, 64, 64]: after prune 63.500, after sweeps 36.565 mHa\n"}
+,{"stream_name":"stdout","time":11346.857467044,"data":"[   2606s] STAGE shrink37 shape R=6 B=[143, 143, 143, 143, 147, 147] C=[64, 64, 64, 64, 64, 64] exact err 23.812 mHa  (total evals 93905)\n"}
+,{"stream_name":"stdout","time":11346.857470873,"data":"[   2610s] shrink 38/40 -\u003e R=6 B=[143, 143, 143, 143, 146, 146] C=[64, 64, 64, 64, 64, 64]: after prune 63.140, after sweeps 39.279 mHa\n"}
+,{"stream_name":"stdout","time":11346.857478195,"data":"[   2639s] STAGE shrink38 shape R=6 B=[143, 143, 143, 143, 146, 146] C=[64, 64, 64, 64, 64, 64] exact err 24.128 mHa  (total evals 95065)\n"}
+,{"stream_name":"stdout","time":11346.857481063,"data":"[   2642s] shrink 39/40 -\u003e R=6 B=[143, 143, 143, 143, 145, 145] C=[64, 64, 64, 64, 64, 64]: after prune 65.537, after sweeps 54.879 mHa\n"}
+,{"stream_name":"stdout","time":11346.857483459,"data":"[   2699s] STAGE shrink39 shape R=6 B=[143, 143, 143, 143, 145, 145] C=[64, 64, 64, 64, 64, 64] exact err 23.913 mHa  (total evals 97380)\n"}
+,{"stream_name":"stdout","time":11346.857485826,"data":"[   2702s] shrink 40/40 -\u003e (6,143,64): after prune 80.872, after sweeps 61.348 mHa\n"}
+,{"stream_name":"stdout","time":11346.857488108,"data":"[   5337s] STAGE final shape (6,143,64) exact err 20.351 mHa  (total evals 178278)\n"}
+,{"stream_name":"stdout","time":11346.857490437,"data":"[   5640s] STAGE polish shape (6,143,64) exact err 20.306 mHa  (total evals 184091)\n"}
+,{"stream_name":"stdout","time":11346.85749274,"data":"[   5640s] FINAL (6, 143, 64) exact err 20.306 mHa, evals 184091, saved /kaggle/working/pub_6_143_64_random1/final_6_143_64.npz\n"}
+,{"stream_name":"stdout","time":11376.857689669,"data":"\n"}
+,{"stream_name":"stdout","time":11376.857731252,"data":"==== SUMMARY (exact error on the full packed M, mHa) ====\n"}
+,{"stream_name":"stdout","time":11376.858384202,"data":"pub_5_143_90_greedy0 exit 0 | grow_start=17.80 grown=10.19 shrink1=10.68 shrink2=11.01 shrink3=11.35 shrink4=11.76 shrink5=12.09 shrink6=12.55 shrink7=13.04 shrink8=13.53 shrink9=14.14 shrink10=14.79 shrink11=15.40 shrink12=16.04 shrink13=16.52 shrink14=16.81 shrink15=17.59 shrink16=18.00 shrink17=18.43 shrink18=19.06 shrink19=19.47 shrink20=20.00 shrink21=20.48 shrink22=21.03 shrink23=21.65 shrink24=22.01 shrink25=22.51 shrink26=22.72 shrink27=23.31 shrink28=23.95 shrink29=24.07 shrink30=24.45 shrink31=24.66 shrink32=24.80 shrink33=25.05 shrink34=25.36 shrink35=25.60 shrink36=25.80 shrink37=25.98 shrink38=26.29 shrink39=26.32 final=22.79 polish=22.79\n"}
+,{"stream_name":"stdout","time":11376.858705172,"data":"pub_6_143_64_greedy0 exit 0 | grow_start=17.95 grown=10.59 shrink1=11.41 shrink2=11.97 shrink3=12.52 shrink4=13.11 shrink5=13.61 shrink6=14.29 shrink7=14.63 shrink8=15.18 shrink9=15.51 shrink10=16.00 shrink11=16.54 shrink12=17.17 shrink13=17.58 shrink14=18.10 shrink15=18.45 shrink16=19.06 shrink17=19.48 shrink18=20.19 shrink19=20.34 shrink20=20.78 shrink21=21.02 shrink22=21.26 shrink23=21.39 shrink24=21.65 shrink25=21.74 shrink26=21.93 shrink27=22.22 shrink28=22.42 shrink29=22.65 shrink30=22.61 shrink31=22.83 shrink32=22.90 shrink33=22.99 shrink34=23.11 shrink35=23.19 shrink36=22.94 shrink37=23.12 shrink38=23.37 shrink39=23.40 final=19.68 polish=19.64\n"}
+,{"stream_name":"stdout","time":11376.859036708,"data":"pub_5_143_90_random1 exit 0 | grow_start=17.99 grown=10.22 shrink1=10.68 shrink2=11.13 shrink3=11.53 shrink4=11.97 shrink5=12.49 shrink6=13.02 shrink7=13.78 shrink8=14.21 shrink9=14.90 shrink10=15.30 shrink11=15.77 shrink12=16.58 shrink13=17.10 shrink14=17.66 shrink15=18.27 shrink16=19.06 shrink17=19.40 shrink18=19.93 shrink19=20.50 shrink20=21.17 shrink21=21.82 shrink22=22.41 shrink23=22.36 shrink24=23.03 shrink25=23.32 shrink26=23.93 shrink27=24.42 shrink28=24.95 shrink29=25.33 shrink30=25.54 shrink31=25.94 shrink32=26.13 shrink33=26.47 shrink34=26.76 shrink35=27.23 shrink36=27.71 shrink37=28.02 shrink38=28.11 shrink39=28.43 final=24.10 polish=24.06\n"}
+,{"stream_name":"stdout","time":11376.859281573,"data":"pub_6_143_64_random1 exit 0 | grow_start=18.10 grown=10.65 shrink1=11.43 shrink2=11.97 shrink3=12.57 shrink4=13.03 shrink5=13.67 shrink6=14.22 shrink7=14.68 shrink8=15.19 shrink9=15.72 shrink10=16.18 shrink11=16.83 shrink12=17.00 shrink13=17.82 shrink14=18.21 shrink15=18.61 shrink16=19.22 shrink17=19.87 shrink18=19.98 shrink19=20.53 shrink20=20.68 shrink21=21.07 shrink22=21.38 shrink23=21.33 shrink24=21.68 shrink25=21.94 shrink26=22.29 shrink27=22.60 shrink28=22.76 shrink29=22.87 shrink30=23.03 shrink31=23.11 shrink32=23.08 shrink33=23.25 shrink34=23.45 shrink35=23.53 shrink36=23.80 shrink37=23.81 shrink38=24.13 shrink39=23.91 final=20.35 polish=20.31\n"}
+,{"stream_name":"stdout","time":11376.859290876,"data":"ALL DONE\n"}
+,{"stream_name":"stderr","time":11379.219248601,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":11379.219295109,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":11379.454905434,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":11379.454930851,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":11380.212266456,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":11381.095454822,"data":"[NbConvertApp] Writing 294024 bytes to __results__.html\n"}
+]

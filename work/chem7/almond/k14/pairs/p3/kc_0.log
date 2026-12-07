@@ -1,0 +1,3 @@
+k14 group [10, 11, 12, 13]: wires [(2, 2), (2, 3), (2, 4), (2, 5)], |V| 32, usable dead cells by output [61, 61, 61, 61], blocks 40
+  compensated through the pool: unknowns by output [61, 61, 61, 61]
+  m = 6 relations: consistent on 0 of 6 draws; inconsistent equations per draw min 42 median 45; unknowns 420, equations about 456

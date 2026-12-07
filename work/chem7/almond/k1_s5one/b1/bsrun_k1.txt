@@ -1,0 +1,16 @@
+k 1 D [13, 14, 15]: 303104 blocks sampled, rank histogram {74: 13, 75: 303091}; 13 distinct blocks of rank <= 74; 22 s
+pfile /home/sajid/Work/google_quantum_ai/work/chem7/almond/k1_s5one/b1/in_k1/k1bs1_D13-14-15.json: block ranks [74, 74, 74, 74] (codim bounds [16, 16, 16, 16]), 4 low-rank blocks in a direct sum; run r58_chem_kept_c2a.py --pfile /home/sajid/Work/google_quantum_ai/work/chem7/almond/k1_s5one/b1/in_k1/k1bs1_D13-14-15.json --rep 4 --D 13,14,15
+09:21:10Z k1 k1bs1_D13-14-15.json seed 0 effort 1: stage A 149 codim [15, 15, 16, 16]
+09:21:20Z k1 k1bs1_D13-14-15.json seed 1 effort 1: stage A 149 codim [16, 15, 15, 16]
+09:21:32Z k1 k1bs1_D13-14-15.json seed 2 effort 1: stage A 149 codim [15, 15, 16, 16]
+k 1 D [13, 14, 15]: 303104 blocks sampled, rank histogram {74: 16, 75: 303088}; 16 distinct blocks of rank <= 74; 19 s
+pfile /home/sajid/Work/google_quantum_ai/work/chem7/almond/k1_s5one/b1/in_k1/k1bs2_D13-14-15.json: block ranks [74, 74, 74, 74] (codim bounds [16, 16, 16, 16]), 4 low-rank blocks in a direct sum; run r58_chem_kept_c2a.py --pfile /home/sajid/Work/google_quantum_ai/work/chem7/almond/k1_s5one/b1/in_k1/k1bs2_D13-14-15.json --rep 4 --D 13,14,15
+09:22:02Z k1 k1bs2_D13-14-15.json seed 0 effort 1: stage A 149 codim [15, 15, 16, 16]
+09:22:13Z k1 k1bs2_D13-14-15.json seed 1 effort 1: stage A 149 codim [15, 15, 16, 16]
+09:22:24Z k1 k1bs2_D13-14-15.json seed 2 effort 1: stage A 149 codim [15, 15, 16, 16]
+k 1 D [13, 14, 15]: 303104 blocks sampled, rank histogram {74: 12, 75: 303092}; 12 distinct blocks of rank <= 74; 19 s
+pfile /home/sajid/Work/google_quantum_ai/work/chem7/almond/k1_s5one/b1/in_k1/k1bs3_D13-14-15.json: block ranks [74, 74, 74, 74] (codim bounds [16, 16, 16, 16]), 4 low-rank blocks in a direct sum; run r58_chem_kept_c2a.py --pfile /home/sajid/Work/google_quantum_ai/work/chem7/almond/k1_s5one/b1/in_k1/k1bs3_D13-14-15.json --rep 4 --D 13,14,15
+09:22:58Z k1 k1bs3_D13-14-15.json seed 0 effort 1: stage A 149 codim [15, 15, 16, 16]
+09:23:13Z k1 k1bs3_D13-14-15.json seed 1 effort 1: stage A 149 codim [16, 15, 15, 16]
+09:23:27Z k1 k1bs3_D13-14-15.json seed 2 effort 1: stage A 149 codim [15, 15, 16, 16]
+09:23:41Z rc=0 k1bs1_D13-14-15_s0e1_bl: EMITTED k 1 on the 68-AND cache: 253 Toffolis = infra 74 + 179 ANDs (149 stage A + 8 helpers + 22 point), qubits 128; every wire checked on every RUN address (rows < 1219) by the pre-pass

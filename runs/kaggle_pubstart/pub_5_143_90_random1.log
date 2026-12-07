@@ -1,0 +1,279 @@
+[      1s] loaded init public: (8,143,44) err 20.000 mHa
+[      1s] merge groups 2+4 (pooled OBS prune cost nan)
+[      1s] merge groups 1+4 (pooled OBS prune cost nan)
+[      1s] merge groups 1+3 (pooled OBS prune cost nan)
+[      5s] padded columns to >= 90: 17.990 mHa
+[      5s] STAGE grow_start shape R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] exact err 17.990 mHa  (total evals 0)
+[     66s]   grow [fp32/direct] evals=2417 (40.1/s) err~11.961
+[    127s]   grow [fp32/direct] evals=4803 (39.7/s) err~11.063
+[    187s]   grow [fp32/direct] evals=7171 (39.6/s) err~10.559
+[    231s]   grow [fp32/direct] done: 8908 evals in 225s = 39.53 evals/s
+[    293s]   grow [fp64/gram] evals=855 (13.7/s) err~10.225
+[    305s]   grow [fp64/gram] done: 1011 evals in 74s = 13.72 evals/s
+[    305s] STAGE grown shape R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90] exact err 10.216 mHa  (total evals 9919)
+[    308s] shrink 1/40 -> R=5 B=[143, 143, 276, 276, 276] C=[90, 90, 90, 90, 90]: after prune 30.895, after sweeps 25.289 mHa
+[    366s]   stage1 [fp32/direct] done: 2252 evals in 58s = 38.98 evals/s
+[    373s]   stage1 [fp64/gram] done: 106 evals in 7s = 14.67 evals/s
+[    374s] STAGE shrink1 shape R=5 B=[143, 143, 276, 276, 276] C=[90, 90, 90, 90, 90] exact err 10.682 mHa  (total evals 12277)
+[    377s] shrink 2/40 -> R=5 B=[143, 143, 267, 267, 267] C=[90, 90, 90, 90, 90]: after prune 38.143, after sweeps 31.214 mHa
+[    437s]   stage2 [fp32/direct] evals=2358 (39.3/s) err~11.227
+[    446s]   stage2 [fp32/direct] done: 2719 evals in 69s = 39.38 evals/s
+[    454s]   stage2 [fp64/gram] done: 107 evals in 7s = 14.78 evals/s
+[    454s] STAGE shrink2 shape R=5 B=[143, 143, 267, 267, 267] C=[90, 90, 90, 90, 90] exact err 11.127 mHa  (total evals 15103)
+[    457s] shrink 3/40 -> R=5 B=[143, 143, 258, 258, 258] C=[90, 90, 90, 90, 90]: after prune 48.514, after sweeps 35.515 mHa
+[    518s]   stage3 [fp32/direct] evals=2404 (39.3/s) err~11.584
+[    522s]   stage3 [fp32/direct] done: 2558 evals in 65s = 39.40 evals/s
+[    529s]   stage3 [fp64/gram] done: 107 evals in 7s = 14.71 evals/s
+[    529s] STAGE shrink3 shape R=5 B=[143, 143, 258, 258, 258] C=[90, 90, 90, 90, 90] exact err 11.531 mHa  (total evals 17768)
+[    533s] shrink 4/40 -> R=5 B=[143, 143, 250, 250, 250] C=[90, 90, 90, 90, 90]: after prune 59.187, after sweeps 42.666 mHa
+[    593s]   stage4 [fp32/direct] evals=2417 (40.2/s) err~12.238
+[    616s]   stage4 [fp32/direct] done: 3347 evals in 83s = 40.12 evals/s
+[    623s]   stage4 [fp64/gram] done: 107 evals in 7s = 15.04 evals/s
+[    624s] STAGE shrink4 shape R=5 B=[143, 143, 250, 250, 250] C=[90, 90, 90, 90, 90] exact err 11.966 mHa  (total evals 21222)
+[    627s] shrink 5/40 -> R=5 B=[143, 143, 242, 242, 242] C=[90, 90, 90, 90, 90]: after prune 60.817, after sweeps 45.187 mHa
+[    688s]   stage5 [fp32/direct] evals=2473 (40.4/s) err~12.759
+[    710s]   stage5 [fp32/direct] done: 3357 evals in 83s = 40.52 evals/s
+[    717s]   stage5 [fp64/gram] done: 106 evals in 7s = 14.98 evals/s
+[    717s] STAGE shrink5 shape R=5 B=[143, 143, 242, 242, 242] C=[90, 90, 90, 90, 90] exact err 12.490 mHa  (total evals 24685)
+[    720s] shrink 6/40 -> R=5 B=[143, 143, 235, 235, 235] C=[90, 90, 90, 90, 90]: after prune 74.720, after sweeps 57.403 mHa
+[    780s]   stage6 [fp32/direct] evals=2461 (41.0/s) err~13.229
+[    797s]   stage6 [fp32/direct] done: 3135 evals in 77s = 40.90 evals/s
+[    804s]   stage6 [fp64/gram] done: 106 evals in 7s = 15.16 evals/s
+[    804s] STAGE shrink6 shape R=5 B=[143, 143, 235, 235, 235] C=[90, 90, 90, 90, 90] exact err 13.022 mHa  (total evals 27926)
+[    807s] shrink 7/40 -> R=5 B=[143, 143, 228, 228, 228] C=[90, 90, 90, 90, 90]: after prune 83.107, after sweeps 54.258 mHa
+[    867s]   stage7 [fp32/direct] evals=2486 (41.0/s) err~14.093
+[    889s]   stage7 [fp32/direct] done: 3372 evals in 82s = 41.04 evals/s
+[    896s]   stage7 [fp64/gram] done: 107 evals in 7s = 15.16 evals/s
+[    896s] STAGE shrink7 shape R=5 B=[143, 143, 228, 228, 228] C=[90, 90, 90, 90, 90] exact err 13.785 mHa  (total evals 31405)
+[    900s] shrink 8/40 -> R=5 B=[143, 143, 222, 222, 222] C=[90, 90, 90, 90, 90]: after prune 69.241, after sweeps 48.599 mHa
+[    960s]   stage8 [fp32/direct] evals=2524 (41.7/s) err~14.493
+[    981s]   stage8 [fp32/direct] done: 3359 evals in 81s = 41.28 evals/s
+[    988s]   stage8 [fp64/gram] done: 107 evals in 7s = 15.26 evals/s
+[    988s] STAGE shrink8 shape R=5 B=[143, 143, 222, 222, 222] C=[90, 90, 90, 90, 90] exact err 14.209 mHa  (total evals 34871)
+[    991s] shrink 9/40 -> R=5 B=[143, 143, 216, 216, 216] C=[90, 90, 90, 90, 90]: after prune 81.386, after sweeps 57.533 mHa
+[   1052s]   stage9 [fp32/direct] evals=2519 (41.2/s) err~15.091
+[   1065s]   stage9 [fp32/direct] done: 3039 evals in 74s = 41.10 evals/s
+[   1072s]   stage9 [fp64/gram] done: 105 evals in 7s = 15.14 evals/s
+[   1072s] STAGE shrink9 shape R=5 B=[143, 143, 216, 216, 216] C=[90, 90, 90, 90, 90] exact err 14.904 mHa  (total evals 38015)
+[   1075s] shrink 10/40 -> R=5 B=[143, 143, 211, 211, 211] C=[90, 90, 90, 90, 90]: after prune 85.754, after sweeps 52.986 mHa
+[   1136s]   stage10 [fp32/direct] evals=2474 (41.1/s) err~15.370
+[   1139s]   stage10 [fp32/direct] done: 2630 evals in 64s = 41.15 evals/s
+[   1146s]   stage10 [fp64/gram] done: 108 evals in 7s = 15.35 evals/s
+[   1147s] STAGE shrink10 shape R=5 B=[143, 143, 211, 211, 211] C=[90, 90, 90, 90, 90] exact err 15.300 mHa  (total evals 40753)
+[   1150s] shrink 11/40 -> R=5 B=[143, 143, 206, 206, 206] C=[90, 90, 90, 90, 90]: after prune 89.285, after sweeps 46.905 mHa
+[   1211s]   stage11 [fp32/direct] evals=2583 (42.3/s) err~15.971
+[   1223s]   stage11 [fp32/direct] done: 3104 evals in 74s = 42.10 evals/s
+[   1230s]   stage11 [fp64/gram] done: 109 evals in 7s = 15.42 evals/s
+[   1231s] STAGE shrink11 shape R=5 B=[143, 143, 206, 206, 206] C=[90, 90, 90, 90, 90] exact err 15.772 mHa  (total evals 43966)
+[   1233s] shrink 12/40 -> R=5 B=[143, 143, 201, 201, 201] C=[90, 90, 90, 90, 90]: after prune 100.954, after sweeps 71.225 mHa
+[   1294s]   stage12 [fp32/direct] evals=2479 (41.3/s) err~16.804
+[   1307s]   stage12 [fp32/direct] done: 3057 evals in 74s = 41.32 evals/s
+[   1315s]   stage12 [fp64/gram] done: 108 evals in 7s = 15.32 evals/s
+[   1315s] STAGE shrink12 shape R=5 B=[143, 143, 201, 201, 201] C=[90, 90, 90, 90, 90] exact err 16.583 mHa  (total evals 47131)
+[   1318s] shrink 13/40 -> R=5 B=[143, 143, 197, 197, 197] C=[90, 90, 90, 90, 90]: after prune 99.917, after sweeps 67.167 mHa
+[   1378s]   stage13 [fp32/direct] evals=2535 (42.2/s) err~17.404
+[   1397s]   stage13 [fp32/direct] done: 3316 evals in 80s = 41.70 evals/s
+[   1404s]   stage13 [fp64/gram] done: 107 evals in 7s = 15.40 evals/s
+[   1404s] STAGE shrink13 shape R=5 B=[143, 143, 197, 197, 197] C=[90, 90, 90, 90, 90] exact err 17.100 mHa  (total evals 50554)
+[   1407s] shrink 14/40 -> R=5 B=[143, 143, 193, 193, 193] C=[90, 90, 90, 90, 90]: after prune 103.848, after sweeps 68.553 mHa
+[   1467s]   stage14 [fp32/direct] done: 2467 evals in 60s = 41.34 evals/s
+[   1474s]   stage14 [fp64/gram] done: 107 evals in 7s = 15.41 evals/s
+[   1474s] STAGE shrink14 shape R=5 B=[143, 143, 193, 193, 193] C=[90, 90, 90, 90, 90] exact err 17.656 mHa  (total evals 53128)
+[   1477s] shrink 15/40 -> R=5 B=[143, 143, 189, 189, 189] C=[90, 90, 90, 90, 90]: after prune 100.240, after sweeps 69.206 mHa
+[   1538s]   stage15 [fp32/direct] evals=2582 (42.3/s) err~18.363
+[   1542s]   stage15 [fp32/direct] done: 2736 evals in 65s = 42.28 evals/s
+[   1549s]   stage15 [fp64/gram] done: 108 evals in 7s = 15.74 evals/s
+[   1549s] STAGE shrink15 shape R=5 B=[143, 143, 189, 189, 189] C=[90, 90, 90, 90, 90] exact err 18.275 mHa  (total evals 55972)
+[   1552s] shrink 16/40 -> R=5 B=[143, 143, 185, 185, 185] C=[90, 90, 90, 90, 90]: after prune 108.329, after sweeps 75.424 mHa
+[   1604s]   stage16 [fp32/direct] done: 2206 evals in 52s = 42.46 evals/s
+[   1610s]   stage16 [fp64/gram] done: 107 evals in 7s = 15.83 evals/s
+[   1610s] STAGE shrink16 shape R=5 B=[143, 143, 185, 185, 185] C=[90, 90, 90, 90, 90] exact err 19.060 mHa  (total evals 58285)
+[   1614s] shrink 17/40 -> R=5 B=[143, 143, 182, 182, 182] C=[90, 90, 90, 90, 90]: after prune 106.115, after sweeps 70.141 mHa
+[   1673s]   stage17 [fp32/direct] done: 2522 evals in 59s = 42.56 evals/s
+[   1679s]   stage17 [fp64/gram] done: 105 evals in 7s = 15.76 evals/s
+[   1680s] STAGE shrink17 shape R=5 B=[143, 143, 182, 182, 182] C=[90, 90, 90, 90, 90] exact err 19.399 mHa  (total evals 60912)
+[   1683s] shrink 18/40 -> R=5 B=[143, 143, 179, 179, 179] C=[90, 90, 90, 90, 90]: after prune 103.467, after sweeps 73.417 mHa
+[   1730s]   stage18 [fp32/direct] done: 1999 evals in 47s = 42.37 evals/s
+[   1736s]   stage18 [fp64/gram] done: 107 evals in 7s = 15.84 evals/s
+[   1737s] STAGE shrink18 shape R=5 B=[143, 143, 179, 179, 179] C=[90, 90, 90, 90, 90] exact err 19.926 mHa  (total evals 63018)
+[   1740s] shrink 19/40 -> R=5 B=[143, 143, 176, 176, 176] C=[90, 90, 90, 90, 90]: after prune 107.870, after sweeps 68.524 mHa
+[   1791s]   stage19 [fp32/direct] done: 2165 evals in 51s = 42.42 evals/s
+[   1798s]   stage19 [fp64/gram] done: 110 evals in 7s = 15.90 evals/s
+[   1798s] STAGE shrink19 shape R=5 B=[143, 143, 176, 176, 176] C=[90, 90, 90, 90, 90] exact err 20.501 mHa  (total evals 65293)
+[   1801s] shrink 20/40 -> R=5 B=[143, 143, 173, 173, 173] C=[90, 90, 90, 90, 90]: after prune 113.847, after sweeps 68.819 mHa
+[   1857s]   stage20 [fp32/direct] done: 2377 evals in 55s = 42.99 evals/s
+[   1863s]   stage20 [fp64/gram] done: 104 evals in 7s = 15.79 evals/s
+[   1863s] STAGE shrink20 shape R=5 B=[143, 143, 173, 173, 173] C=[90, 90, 90, 90, 90] exact err 21.166 mHa  (total evals 67774)
+[   1866s] shrink 21/40 -> R=5 B=[143, 143, 170, 170, 170] C=[90, 90, 90, 90, 90]: after prune 113.267, after sweeps 80.045 mHa
+[   1914s]   stage21 [fp32/direct] done: 2051 evals in 48s = 43.18 evals/s
+[   1920s]   stage21 [fp64/gram] done: 104 evals in 7s = 15.32 evals/s
+[   1921s] STAGE shrink21 shape R=5 B=[143, 143, 170, 170, 170] C=[90, 90, 90, 90, 90] exact err 21.823 mHa  (total evals 69929)
+[   1923s] shrink 22/40 -> R=5 B=[143, 143, 168, 168, 168] C=[90, 90, 90, 90, 90]: after prune 101.441, after sweeps 58.767 mHa
+[   1962s]   stage22 [fp32/direct] done: 1644 evals in 38s = 42.88 evals/s
+[   1968s]   stage22 [fp64/gram] done: 110 evals in 7s = 15.89 evals/s
+[   1969s] STAGE shrink22 shape R=5 B=[143, 143, 168, 168, 168] C=[90, 90, 90, 90, 90] exact err 22.414 mHa  (total evals 71683)
+[   1971s] shrink 23/40 -> R=5 B=[143, 143, 166, 166, 166] C=[90, 90, 90, 90, 90]: after prune 104.692, after sweeps 73.167 mHa
+[   2032s]   stage23 [fp32/direct] evals=2587 (42.5/s) err~22.604
+[   2043s]   stage23 [fp32/direct] done: 3055 evals in 72s = 42.54 evals/s
+[   2050s]   stage23 [fp64/gram] done: 108 evals in 7s = 15.97 evals/s
+[   2050s] STAGE shrink23 shape R=5 B=[143, 143, 166, 166, 166] C=[90, 90, 90, 90, 90] exact err 22.360 mHa  (total evals 74846)
+[   2053s] shrink 24/40 -> R=5 B=[143, 143, 164, 164, 164] C=[90, 90, 90, 90, 90]: after prune 90.969, after sweeps 67.071 mHa
+[   2084s]   stage24 [fp32/direct] done: 1372 evals in 32s = 43.46 evals/s
+[   2091s]   stage24 [fp64/gram] done: 105 evals in 7s = 15.86 evals/s
+[   2091s] STAGE shrink24 shape R=5 B=[143, 143, 164, 164, 164] C=[90, 90, 90, 90, 90] exact err 23.032 mHa  (total evals 76323)
+[   2094s] shrink 25/40 -> R=5 B=[143, 143, 162, 162, 162] C=[90, 90, 90, 90, 90]: after prune 101.059, after sweeps 74.668 mHa
+[   2143s]   stage25 [fp32/direct] done: 2102 evals in 49s = 42.99 evals/s
+[   2149s]   stage25 [fp64/gram] done: 105 evals in 7s = 15.92 evals/s
+[   2150s] STAGE shrink25 shape R=5 B=[143, 143, 162, 162, 162] C=[90, 90, 90, 90, 90] exact err 23.321 mHa  (total evals 78530)
+[   2153s] shrink 26/40 -> R=5 B=[143, 143, 160, 160, 160] C=[90, 90, 90, 90, 90]: after prune 101.039, after sweeps 71.528 mHa
+[   2196s]   stage26 [fp32/direct] done: 1839 evals in 43s = 42.47 evals/s
+[   2203s]   stage26 [fp64/gram] done: 107 evals in 7s = 16.03 evals/s
+[   2203s] STAGE shrink26 shape R=5 B=[143, 143, 160, 160, 160] C=[90, 90, 90, 90, 90] exact err 23.932 mHa  (total evals 80476)
+[   2206s] shrink 27/40 -> R=5 B=[143, 143, 158, 158, 158] C=[90, 90, 90, 90, 90]: after prune 111.528, after sweeps 64.543 mHa
+[   2244s]   stage27 [fp32/direct] done: 1641 evals in 38s = 43.06 evals/s
+[   2251s]   stage27 [fp64/gram] done: 110 evals in 7s = 16.08 evals/s
+[   2251s] STAGE shrink27 shape R=5 B=[143, 143, 158, 158, 158] C=[90, 90, 90, 90, 90] exact err 24.422 mHa  (total evals 82227)
+[   2255s] shrink 28/40 -> R=5 B=[143, 143, 156, 156, 156] C=[90, 90, 90, 90, 90]: after prune 117.292, after sweeps 72.301 mHa
+[   2304s]   stage28 [fp32/direct] done: 2091 evals in 50s = 42.07 evals/s
+[   2311s]   stage28 [fp64/gram] done: 108 evals in 7s = 16.08 evals/s
+[   2311s] STAGE shrink28 shape R=5 B=[143, 143, 156, 156, 156] C=[90, 90, 90, 90, 90] exact err 24.950 mHa  (total evals 84426)
+[   2314s] shrink 29/40 -> R=5 B=[143, 143, 155, 155, 155] C=[90, 90, 90, 90, 90]: after prune 84.632, after sweeps 67.542 mHa
+[   2339s]   stage29 [fp32/direct] done: 1058 evals in 25s = 42.29 evals/s
+[   2346s]   stage29 [fp64/gram] done: 107 evals in 7s = 16.08 evals/s
+[   2346s] STAGE shrink29 shape R=5 B=[143, 143, 155, 155, 155] C=[90, 90, 90, 90, 90] exact err 25.335 mHa  (total evals 85591)
+[   2348s] shrink 30/40 -> R=5 B=[143, 143, 154, 154, 154] C=[90, 90, 90, 90, 90]: after prune 89.014, after sweeps 61.207 mHa
+[   2384s]   stage30 [fp32/direct] done: 1521 evals in 36s = 42.38 evals/s
+[   2391s]   stage30 [fp64/gram] done: 109 evals in 7s = 16.11 evals/s
+[   2391s] STAGE shrink30 shape R=5 B=[143, 143, 154, 154, 154] C=[90, 90, 90, 90, 90] exact err 25.543 mHa  (total evals 87221)
+[   2394s] shrink 31/40 -> R=5 B=[143, 143, 153, 153, 153] C=[90, 90, 90, 90, 90]: after prune 87.799, after sweeps 69.303 mHa
+[   2422s]   stage31 [fp32/direct] done: 1218 evals in 28s = 44.08 evals/s
+[   2429s]   stage31 [fp64/gram] done: 105 evals in 7s = 15.79 evals/s
+[   2429s] STAGE shrink31 shape R=5 B=[143, 143, 153, 153, 153] C=[90, 90, 90, 90, 90] exact err 25.936 mHa  (total evals 88544)
+[   2431s] shrink 32/40 -> R=5 B=[143, 143, 152, 152, 152] C=[90, 90, 90, 90, 90]: after prune 91.871, after sweeps 45.426 mHa
+[   2459s]   stage32 [fp32/direct] done: 1216 evals in 28s = 43.42 evals/s
+[   2466s]   stage32 [fp64/gram] done: 107 evals in 7s = 16.01 evals/s
+[   2466s] STAGE shrink32 shape R=5 B=[143, 143, 152, 152, 152] C=[90, 90, 90, 90, 90] exact err 26.126 mHa  (total evals 89867)
+[   2469s] shrink 33/40 -> R=5 B=[143, 143, 151, 151, 151] C=[90, 90, 90, 90, 90]: after prune 87.286, after sweeps 46.517 mHa
+[   2514s]   stage33 [fp32/direct] done: 1949 evals in 45s = 43.70 evals/s
+[   2521s]   stage33 [fp64/gram] done: 110 evals in 7s = 16.12 evals/s
+[   2521s] STAGE shrink33 shape R=5 B=[143, 143, 151, 151, 151] C=[90, 90, 90, 90, 90] exact err 26.472 mHa  (total evals 91926)
+[   2524s] shrink 34/40 -> R=5 B=[143, 143, 150, 150, 150] C=[90, 90, 90, 90, 90]: after prune 84.412, after sweeps 60.733 mHa
+[   2544s]   stage34 [fp32/direct] done: 851 evals in 20s = 42.74 evals/s
+[   2550s]   stage34 [fp64/gram] done: 108 evals in 7s = 15.99 evals/s
+[   2551s] STAGE shrink34 shape R=5 B=[143, 143, 150, 150, 150] C=[90, 90, 90, 90, 90] exact err 26.758 mHa  (total evals 92885)
+[   2553s] shrink 35/40 -> R=5 B=[143, 143, 149, 149, 149] C=[90, 90, 90, 90, 90]: after prune 92.748, after sweeps 60.591 mHa
+[   2592s]   stage35 [fp32/direct] done: 1636 evals in 38s = 42.71 evals/s
+[   2598s]   stage35 [fp64/gram] done: 107 evals in 7s = 16.08 evals/s
+[   2599s] STAGE shrink35 shape R=5 B=[143, 143, 149, 149, 149] C=[90, 90, 90, 90, 90] exact err 27.226 mHa  (total evals 94628)
+[   2602s] shrink 36/40 -> R=5 B=[143, 143, 148, 148, 148] C=[90, 90, 90, 90, 90]: after prune 85.925, after sweeps 54.308 mHa
+[   2625s]   stage36 [fp32/direct] done: 1006 evals in 23s = 43.49 evals/s
+[   2631s]   stage36 [fp64/gram] done: 106 evals in 7s = 15.99 evals/s
+[   2632s] STAGE shrink36 shape R=5 B=[143, 143, 148, 148, 148] C=[90, 90, 90, 90, 90] exact err 27.706 mHa  (total evals 95740)
+[   2634s] shrink 37/40 -> R=5 B=[143, 143, 147, 147, 147] C=[90, 90, 90, 90, 90]: after prune 96.275, after sweeps 40.635 mHa
+[   2649s]   stage37 [fp32/direct] done: 635 evals in 15s = 43.41 evals/s
+[   2656s]   stage37 [fp64/gram] done: 109 evals in 7s = 16.11 evals/s
+[   2656s] STAGE shrink37 shape R=5 B=[143, 143, 147, 147, 147] C=[90, 90, 90, 90, 90] exact err 28.022 mHa  (total evals 96484)
+[   2659s] shrink 38/40 -> R=5 B=[143, 143, 146, 146, 146] C=[90, 90, 90, 90, 90]: after prune 98.711, after sweeps 71.523 mHa
+[   2696s]   stage38 [fp32/direct] done: 1626 evals in 38s = 43.25 evals/s
+[   2703s]   stage38 [fp64/gram] done: 108 evals in 7s = 15.45 evals/s
+[   2704s] STAGE shrink38 shape R=5 B=[143, 143, 146, 146, 146] C=[90, 90, 90, 90, 90] exact err 28.108 mHa  (total evals 98218)
+[   2706s] shrink 39/40 -> R=5 B=[143, 143, 145, 145, 145] C=[90, 90, 90, 90, 90]: after prune 96.746, after sweeps 59.556 mHa
+[   2731s]   stage39 [fp32/direct] done: 1104 evals in 25s = 43.87 evals/s
+[   2738s]   stage39 [fp64/gram] done: 109 evals in 7s = 16.01 evals/s
+[   2738s] STAGE shrink39 shape R=5 B=[143, 143, 145, 145, 145] C=[90, 90, 90, 90, 90] exact err 28.430 mHa  (total evals 99431)
+[   2741s] shrink 40/40 -> (5,143,90): after prune 143.343, after sweeps 98.981 mHa
+[   2801s]   stage40 [fp32/direct] evals=2628 (43.6/s) err~28.731
+[   2862s]   stage40 [fp32/direct] evals=5248 (43.5/s) err~27.794
+[   2922s]   stage40 [fp32/direct] evals=7837 (43.3/s) err~27.149
+[   2982s]   stage40 [fp32/direct] evals=10435 (43.3/s) err~26.626
+[   3043s]   stage40 [fp32/direct] evals=13010 (43.2/s) err~26.275
+[   3103s]   stage40 [fp32/direct] evals=15621 (43.2/s) err~26.026
+[   3164s]   stage40 [fp32/direct] evals=18227 (43.1/s) err~25.808
+[   3225s]   stage40 [fp32/direct] evals=20835 (43.1/s) err~25.589
+[   3285s]   stage40 [fp32/direct] evals=23385 (43.0/s) err~25.397
+[   3346s]   stage40 [fp32/direct] evals=25986 (43.0/s) err~25.216
+[   3407s]   stage40 [fp32/direct] evals=28587 (43.0/s) err~25.071
+[   3468s]   stage40 [fp32/direct] evals=31188 (42.9/s) err~24.930
+[   3528s]   stage40 [fp32/direct] evals=33789 (42.9/s) err~24.798
+[   3589s]   stage40 [fp32/direct] evals=36390 (42.9/s) err~24.692
+[   3650s]   stage40 [fp32/direct] evals=38991 (42.9/s) err~24.602
+[   3711s]   stage40 [fp32/direct] evals=41592 (42.9/s) err~24.525
+[   3772s]   stage40 [fp32/direct] evals=44193 (42.9/s) err~24.463
+[   3833s]   stage40 [fp32/direct] evals=46743 (42.8/s) err~24.412
+[   3894s]   stage40 [fp32/direct] evals=49344 (42.8/s) err~24.369
+[   3922s]   stage40 [fp32/direct] done: 50578 evals in 1181s = 42.82 evals/s
+[   3986s]   stage40 [fp64/gram] evals=951 (15.0/s) err~24.342
+[   4046s]   stage40 [fp64/gram] evals=1848 (14.9/s) err~24.331
+[   4106s]   stage40 [fp64/gram] evals=2742 (14.9/s) err~24.322
+[   4166s]   stage40 [fp64/gram] evals=3633 (14.9/s) err~24.314
+[   4230s]   stage40 [fp64/gram] evals=4577 (14.9/s) err~24.305
+[   4290s]   stage40 [fp64/gram] evals=5469 (14.9/s) err~24.297
+[   4350s]   stage40 [fp64/gram] evals=6364 (14.9/s) err~24.290
+[   4414s]   stage40 [fp64/gram] evals=7300 (14.9/s) err~24.281
+[   4474s]   stage40 [fp64/gram] evals=8189 (14.9/s) err~24.272
+[   4537s]   stage40 [fp64/gram] evals=9119 (14.8/s) err~24.261
+[   4599s]   stage40 [fp64/gram] evals=10047 (14.8/s) err~24.247
+[   4662s]   stage40 [fp64/gram] evals=10974 (14.8/s) err~24.232
+[   4725s]   stage40 [fp64/gram] evals=11905 (14.8/s) err~24.217
+[   4789s]   stage40 [fp64/gram] evals=12846 (14.8/s) err~24.203
+[   4852s]   stage40 [fp64/gram] evals=13781 (14.8/s) err~24.190
+[   4915s]   stage40 [fp64/gram] evals=14719 (14.8/s) err~24.176
+[   4978s]   stage40 [fp64/gram] evals=15655 (14.8/s) err~24.163
+[   5039s]   stage40 [fp64/gram] evals=16549 (14.8/s) err~24.151
+[   5102s]   stage40 [fp64/gram] evals=17488 (14.8/s) err~24.138
+[   5165s]   stage40 [fp64/gram] evals=18416 (14.8/s) err~24.125
+[   5228s]   stage40 [fp64/gram] evals=19360 (14.8/s) err~24.112
+[   5288s]   stage40 [fp64/gram] evals=20252 (14.8/s) err~24.101
+[   5323s]   stage40 [fp64/gram] done: 20773 evals in 1401s = 14.83 evals/s
+[   5324s] STAGE final shape (5,143,90) exact err 24.098 mHa  (total evals 170782)
+[   5384s]   polish [fp64/gram] evals=910 (15.0/s) err~24.086
+[   5444s]   polish [fp64/gram] evals=1805 (15.0/s) err~24.077
+[   5505s]   polish [fp64/gram] evals=2710 (14.9/s) err~24.070
+[   5566s]   polish [fp64/gram] evals=3614 (14.9/s) err~24.062
+[   5626s]   polish [fp64/gram] evals=4507 (14.9/s) err~24.055
+[   5626s]   polish [fp64/gram] done: 4507 evals in 302s = 14.91 evals/s
+[   5626s] STAGE polish shape (5,143,90) exact err 24.059 mHa  (total evals 175289)
+[   5626s] FINAL (5, 143, 90) exact err 24.059 mHa, evals 175289, saved /kaggle/working/pub_5_143_90_random1/final_5_143_90.npz
+HIST {"stage": "grow_start", "shape": "R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90]", "error_mHa": 17.99010550026496, "evals": 0, "elapsed_s": 4.738549470901489}
+HIST {"stage": "grown", "shape": "R=5 B=[143, 143, 286, 286, 286] C=[90, 90, 90, 90, 90]", "error_mHa": 10.215692737989318, "evals": 9919, "elapsed_s": 304.9688513278961}
+HIST {"stage": "shrink1", "shape": "R=5 B=[143, 143, 276, 276, 276] C=[90, 90, 90, 90, 90]", "error_mHa": 10.681746769121583, "evals": 12277, "elapsed_s": 373.6215193271637}
+HIST {"stage": "shrink2", "shape": "R=5 B=[143, 143, 267, 267, 267] C=[90, 90, 90, 90, 90]", "error_mHa": 11.126776390264189, "evals": 15103, "elapsed_s": 453.8574585914612}
+HIST {"stage": "shrink3", "shape": "R=5 B=[143, 143, 258, 258, 258] C=[90, 90, 90, 90, 90]", "error_mHa": 11.53058111388753, "evals": 17768, "elapsed_s": 529.4594683647156}
+HIST {"stage": "shrink4", "shape": "R=5 B=[143, 143, 250, 250, 250] C=[90, 90, 90, 90, 90]", "error_mHa": 11.965728657835605, "evals": 21222, "elapsed_s": 623.5245110988617}
+HIST {"stage": "shrink5", "shape": "R=5 B=[143, 143, 242, 242, 242] C=[90, 90, 90, 90, 90]", "error_mHa": 12.490248561992923, "evals": 24685, "elapsed_s": 716.7780525684357}
+HIST {"stage": "shrink6", "shape": "R=5 B=[143, 143, 235, 235, 235] C=[90, 90, 90, 90, 90]", "error_mHa": 13.022286484838515, "evals": 27926, "elapsed_s": 803.7974648475647}
+HIST {"stage": "shrink7", "shape": "R=5 B=[143, 143, 228, 228, 228] C=[90, 90, 90, 90, 90]", "error_mHa": 13.78487347483865, "evals": 31405, "elapsed_s": 896.2368438243866}
+HIST {"stage": "shrink8", "shape": "R=5 B=[143, 143, 222, 222, 222] C=[90, 90, 90, 90, 90]", "error_mHa": 14.208871929275753, "evals": 34871, "elapsed_s": 988.2331681251526}
+HIST {"stage": "shrink9", "shape": "R=5 B=[143, 143, 216, 216, 216] C=[90, 90, 90, 90, 90]", "error_mHa": 14.903777569912018, "evals": 38015, "elapsed_s": 1072.3310449123383}
+HIST {"stage": "shrink10", "shape": "R=5 B=[143, 143, 211, 211, 211] C=[90, 90, 90, 90, 90]", "error_mHa": 15.300244735641302, "evals": 40753, "elapsed_s": 1146.6043684482574}
+HIST {"stage": "shrink11", "shape": "R=5 B=[143, 143, 206, 206, 206] C=[90, 90, 90, 90, 90]", "error_mHa": 15.771690137450758, "evals": 43966, "elapsed_s": 1230.5323059558868}
+HIST {"stage": "shrink12", "shape": "R=5 B=[143, 143, 201, 201, 201] C=[90, 90, 90, 90, 90]", "error_mHa": 16.582873201743514, "evals": 47131, "elapsed_s": 1314.751076221466}
+HIST {"stage": "shrink13", "shape": "R=5 B=[143, 143, 197, 197, 197] C=[90, 90, 90, 90, 90]", "error_mHa": 17.10001162672288, "evals": 50554, "elapsed_s": 1404.3862788677216}
+HIST {"stage": "shrink14", "shape": "R=5 B=[143, 143, 193, 193, 193] C=[90, 90, 90, 90, 90]", "error_mHa": 17.65616673312916, "evals": 53128, "elapsed_s": 1474.1066451072693}
+HIST {"stage": "shrink15", "shape": "R=5 B=[143, 143, 189, 189, 189] C=[90, 90, 90, 90, 90]", "error_mHa": 18.27497842079448, "evals": 55972, "elapsed_s": 1548.7361109256744}
+HIST {"stage": "shrink16", "shape": "R=5 B=[143, 143, 185, 185, 185] C=[90, 90, 90, 90, 90]", "error_mHa": 19.060358331482238, "evals": 58285, "elapsed_s": 1610.475831270218}
+HIST {"stage": "shrink17", "shape": "R=5 B=[143, 143, 182, 182, 182] C=[90, 90, 90, 90, 90]", "error_mHa": 19.398953794045593, "evals": 60912, "elapsed_s": 1679.6268274784088}
+HIST {"stage": "shrink18", "shape": "R=5 B=[143, 143, 179, 179, 179] C=[90, 90, 90, 90, 90]", "error_mHa": 19.926269241479392, "evals": 63018, "elapsed_s": 1736.6839225292206}
+HIST {"stage": "shrink19", "shape": "R=5 B=[143, 143, 176, 176, 176] C=[90, 90, 90, 90, 90]", "error_mHa": 20.5012946363826, "evals": 65293, "elapsed_s": 1797.8501253128052}
+HIST {"stage": "shrink20", "shape": "R=5 B=[143, 143, 173, 173, 173] C=[90, 90, 90, 90, 90]", "error_mHa": 21.16594088720951, "evals": 67774, "elapsed_s": 1863.3359472751617}
+HIST {"stage": "shrink21", "shape": "R=5 B=[143, 143, 170, 170, 170] C=[90, 90, 90, 90, 90]", "error_mHa": 21.823045721513104, "evals": 69929, "elapsed_s": 1920.5331158638}
+HIST {"stage": "shrink22", "shape": "R=5 B=[143, 143, 168, 168, 168] C=[90, 90, 90, 90, 90]", "error_mHa": 22.41357551114145, "evals": 71683, "elapsed_s": 1968.6097235679626}
+HIST {"stage": "shrink23", "shape": "R=5 B=[143, 143, 166, 166, 166] C=[90, 90, 90, 90, 90]", "error_mHa": 22.36001018306368, "evals": 74846, "elapsed_s": 2050.0087990760803}
+HIST {"stage": "shrink24", "shape": "R=5 B=[143, 143, 164, 164, 164] C=[90, 90, 90, 90, 90]", "error_mHa": 23.03180748351263, "evals": 76323, "elapsed_s": 2091.039458990097}
+HIST {"stage": "shrink25", "shape": "R=5 B=[143, 143, 162, 162, 162] C=[90, 90, 90, 90, 90]", "error_mHa": 23.321163569502207, "evals": 78530, "elapsed_s": 2149.687294483185}
+HIST {"stage": "shrink26", "shape": "R=5 B=[143, 143, 160, 160, 160] C=[90, 90, 90, 90, 90]", "error_mHa": 23.93199673456375, "evals": 80476, "elapsed_s": 2202.8424661159515}
+HIST {"stage": "shrink27", "shape": "R=5 B=[143, 143, 158, 158, 158] C=[90, 90, 90, 90, 90]", "error_mHa": 24.421814359214967, "evals": 82227, "elapsed_s": 2250.949953317642}
+HIST {"stage": "shrink28", "shape": "R=5 B=[143, 143, 156, 156, 156] C=[90, 90, 90, 90, 90]", "error_mHa": 24.950231322464234, "evals": 84426, "elapsed_s": 2311.1200363636017}
+HIST {"stage": "shrink29", "shape": "R=5 B=[143, 143, 155, 155, 155] C=[90, 90, 90, 90, 90]", "error_mHa": 25.33479062578248, "evals": 85591, "elapsed_s": 2345.6575231552124}
+HIST {"stage": "shrink30", "shape": "R=5 B=[143, 143, 154, 154, 154] C=[90, 90, 90, 90, 90]", "error_mHa": 25.54326614897972, "evals": 87221, "elapsed_s": 2391.3137187957764}
+HIST {"stage": "shrink31", "shape": "R=5 B=[143, 143, 153, 153, 153] C=[90, 90, 90, 90, 90]", "error_mHa": 25.936499812835507, "evals": 88544, "elapsed_s": 2428.7301845550537}
+HIST {"stage": "shrink32", "shape": "R=5 B=[143, 143, 152, 152, 152] C=[90, 90, 90, 90, 90]", "error_mHa": 26.125795081854623, "evals": 89867, "elapsed_s": 2466.211882352829}
+HIST {"stage": "shrink33", "shape": "R=5 B=[143, 143, 151, 151, 151] C=[90, 90, 90, 90, 90]", "error_mHa": 26.471570816173504, "evals": 91926, "elapsed_s": 2520.815692424774}
+HIST {"stage": "shrink34", "shape": "R=5 B=[143, 143, 150, 150, 150] C=[90, 90, 90, 90, 90]", "error_mHa": 26.75797910652562, "evals": 92885, "elapsed_s": 2550.587600708008}
+HIST {"stage": "shrink35", "shape": "R=5 B=[143, 143, 149, 149, 149] C=[90, 90, 90, 90, 90]", "error_mHa": 27.22625376549419, "evals": 94628, "elapsed_s": 2598.637414932251}
+HIST {"stage": "shrink36", "shape": "R=5 B=[143, 143, 148, 148, 148] C=[90, 90, 90, 90, 90]", "error_mHa": 27.705616369940707, "evals": 95740, "elapsed_s": 2631.514021873474}
+HIST {"stage": "shrink37", "shape": "R=5 B=[143, 143, 147, 147, 147] C=[90, 90, 90, 90, 90]", "error_mHa": 28.022226713844766, "evals": 96484, "elapsed_s": 2655.895327091217}
+HIST {"stage": "shrink38", "shape": "R=5 B=[143, 143, 146, 146, 146] C=[90, 90, 90, 90, 90]", "error_mHa": 28.10809688393087, "evals": 98218, "elapsed_s": 2703.538878440857}
+HIST {"stage": "shrink39", "shape": "R=5 B=[143, 143, 145, 145, 145] C=[90, 90, 90, 90, 90]", "error_mHa": 28.42983643177064, "evals": 99431, "elapsed_s": 2738.344539165497}
+HIST {"stage": "final", "shape": "(5,143,90)", "error_mHa": 24.097909200745292, "evals": 170782, "elapsed_s": 5323.648277282715}
+HIST {"stage": "polish", "shape": "(5,143,90)", "error_mHa": 24.059375451690155, "evals": 175289, "elapsed_s": 5626.043056726456}
