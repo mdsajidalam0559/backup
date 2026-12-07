@@ -1,0 +1,19 @@
+37-qubit invsqrt (rithvikredrouthu, external/pub33102/unz/invsqrt.kmb; text base.kmx).  Result: NO verified exact saving;
+no best.kmb written.  Checker: sim.py (all 3,133,452 x, per-x outcomes zero/one/rand x3; self-check PASS, 1406.31 tof/shot).
+
+T gadgets (13 T-class Z_POW):
+ * ops 223/232/234 (unconditioned): T^dag on q31=[x<4], T on q0, T^dag on q0^q31  ==  -pi/2 * [x in {2,3}]
+   (= -pi/2*[x<4]*x1, a controlled-S).  Needs a product: {2,3}, {1}, {2}, {3} are never affine-available
+   (findset.py, all ops); [x<4] is affine only up to op 13341, rotations start at 13675; no rotation value equals
+   (or complements) any T value (rotvals.py); no rotation value with the right x<4 pattern is affine while [x<4] is
+   live (rotearly.py).  So the round-1 trick (merge into a rotation / rebuild from held indicators) does not apply.
+ * op 16641: T^dag on v with NOT v = {1,2,4..7,16..63}; no rotation on v / NOT v.
+ * 3 conditional CS gadgets (if b743) at 32662, 34341, 35289: S-sandwich around a CCX = conditional CCZ(q_old,A,B)
+   at 3T * P(b743).  A*B is never affine (csgad.py, from b743's last write to the end; b743 can be copied into a
+   fresh bit, so the window runs to the end); q_old*A*B is never quadratic (cs_quad.py).
+Toffoli-level: A/B span tests (analyze.py: 0 sites; 2 never-active gates, cost 0 already); CCZ quadratic at own time
+ on active lanes (ccz_own.py + ccz_exact.py: 4 sampled hits, all outcome-dependent artefacts); 45 phase-only CCX
+ gadgets: phase quadratic at own time (gadown.py: 0) or at any level-0 time within 3000 ops (gadany.py: 0); CCZ at
+ level-0 moved-phase (quadany3.py: 0); single deletions 20000..60767 (deltest.py: 176 phase-only, only zero-delta one
+ is the never-active CCZ 34969); 0..20000 stopped early, no hit; condition narrowing (condnarrow.py: 0); LEND:
+ lend.py + match.py (0), relay.py (0), lendaff.py relaxed (0); dead writes 0; same-target CCX windows full rank.

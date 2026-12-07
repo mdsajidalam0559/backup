@@ -1,0 +1,60 @@
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 1, "i": 1, "dimC": 20, "N": 14, "ok": true, "sec": 1.3}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 0, "i": 0, "dimC": 20, "N": 14, "ok": true, "sec": 1.9}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 2, "i": 2, "dimC": 20, "N": 14, "ok": true, "sec": 2.2}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 4, "i": 4, "dimC": 20, "N": 14, "ok": true, "sec": 1.8}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 6, "i": 6, "dimC": 20, "N": 14, "ok": true, "sec": 1.7}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 5, "i": 5, "dimC": 20, "N": 14, "ok": true, "sec": 2.3}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 3, "i": 3, "dimC": 20, "N": 15, "ok": true, "sec": 4.3}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 7, "i": 7, "dimC": 20, "N": 14, "ok": true, "sec": 1.7}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 8, "i": 8, "dimC": 20, "N": 14, "ok": true, "sec": 1.5}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "random", "seed": 9, "i": 9, "dimC": 20, "N": 14, "ok": true, "sec": 1.7}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 0, "i": 10, "dimC": 24, "N": 18, "ok": true, "sec": 6.7}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 1, "i": 11, "dimC": 24, "N": 18, "ok": true, "sec": 7.1}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 2, "i": 12, "dimC": 24, "N": 18, "ok": true, "sec": 6.5}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 3, "i": 13, "dimC": 24, "N": 18, "ok": true, "sec": 6.1}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 5, "i": 15, "dimC": 24, "N": 17, "ok": true, "sec": 1.5}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 8, "i": 18, "dimC": 24, "N": 17, "ok": true, "sec": 2.2}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 4, "i": 14, "dimC": 24, "N": 18, "ok": true, "sec": 7.1}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 7, "i": 17, "dimC": 24, "N": 18, "ok": true, "sec": 6.3}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 6, "i": 16, "dimC": 24, "N": 18, "ok": true, "sec": 7.3}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "random", "seed": 9, "i": 19, "dimC": 24, "N": 18, "ok": true, "sec": 7.7}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "random", "seed": 1, "i": 21, "dimC": 40, "N": 26, "ok": true, "sec": 6.5}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "random", "seed": 0, "i": 20, "dimC": 40, "N": 26, "ok": true, "sec": 7.1}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "random", "seed": 2, "i": 22, "dimC": 40, "N": 26, "ok": true, "sec": 6.5}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "random", "seed": 3, "i": 23, "dimC": 40, "N": 26, "ok": true, "sec": 7.0}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "random", "seed": 5, "i": 25, "dimC": 40, "N": 26, "ok": true, "sec": 6.3}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "random", "seed": 4, "i": 24, "dimC": 40, "N": 26, "ok": true, "sec": 6.7}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "random", "seed": 0, "i": 26, "dimC": 52, "N": 35, "ok": true, "sec": 11.5}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "random", "seed": 1, "i": 27, "dimC": 52, "N": 35, "ok": true, "sec": 11.9}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "random", "seed": 2, "i": 28, "dimC": 52, "N": 35, "ok": true, "sec": 12.2}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 11, "seed": 0, "i": 32, "dimC": 20, "N": 11, "ok": true, "sec": 0.3}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "random", "seed": 3, "i": 29, "dimC": 52, "N": 35, "ok": true, "sec": 12.8}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 11, "seed": 1, "i": 33, "dimC": 20, "N": 11, "ok": true, "sec": 0.6}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 11, "seed": 3, "i": 35, "dimC": 20, "N": 11, "ok": true, "sec": 0.4}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 11, "seed": 2, "i": 34, "dimC": 20, "N": 12, "ok": true, "sec": 1.4}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 12, "seed": 0, "i": 37, "dimC": 20, "N": 13, "ok": true, "sec": 0.9}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 11, "seed": 4, "i": 36, "dimC": 19, "N": 12, "ok": true, "sec": 1.7}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 12, "seed": 1, "i": 38, "dimC": 20, "N": 11, "ok": true, "sec": 0.5}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 12, "seed": 3, "i": 40, "dimC": 20, "N": 14, "ok": true, "sec": 2.7}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 12, "seed": 2, "i": 39, "dimC": 20, "N": 14, "ok": true, "sec": 3.8}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 14, "seed": 0, "i": 42, "dimC": 24, "N": 15, "ok": true, "sec": 1.8}
+{"kind": "greedy", "dims": [8, 4, 20], "T": "planted", "Np": 12, "seed": 4, "i": 41, "dimC": 19, "N": 13, "ok": true, "sec": 2.7}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 14, "seed": 2, "i": 44, "dimC": 24, "N": 16, "ok": true, "sec": 2.4}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 14, "seed": 1, "i": 43, "dimC": 24, "N": 14, "ok": true, "sec": 3.0}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 14, "seed": 3, "i": 45, "dimC": 24, "N": 14, "ok": true, "sec": 1.4}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 15, "seed": 1, "i": 47, "dimC": 24, "N": 15, "ok": true, "sec": 2.7}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 15, "seed": 0, "i": 46, "dimC": 24, "N": 17, "ok": true, "sec": 5.9}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 15, "seed": 3, "i": 49, "dimC": 24, "N": 15, "ok": true, "sec": 1.5}
+{"kind": "greedy", "dims": [10, 4, 24], "T": "planted", "Np": 15, "seed": 2, "i": 48, "dimC": 24, "N": 17, "ok": true, "sec": 4.5}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "planted", "Np": 23, "seed": 0, "i": 50, "dimC": 40, "N": 25, "ok": true, "sec": 8.5}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "planted", "Np": 23, "seed": 1, "i": 51, "dimC": 40, "N": 26, "ok": true, "sec": 11.1}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "planted", "Np": 23, "seed": 2, "i": 52, "dimC": 40, "N": 25, "ok": true, "sec": 5.9}
+{"kind": "greedy", "dims": [20, 6, 90], "T": "random", "seed": 0, "i": 30, "dimC": 90, "N": 54, "ok": true, "sec": 50.7}
+{"kind": "greedy", "dims": [20, 6, 90], "T": "random", "seed": 1, "i": 31, "dimC": 90, "N": 54, "ok": true, "sec": 50.5}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "planted", "Np": 24, "seed": 1, "i": 54, "dimC": 40, "N": 26, "ok": true, "sec": 15.7}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "planted", "Np": 24, "seed": 2, "i": 55, "dimC": 40, "N": 26, "ok": true, "sec": 11.8}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "planted", "Np": 32, "seed": 0, "i": 56, "dimC": 52, "N": 35, "ok": true, "sec": 11.3}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "planted", "Np": 32, "seed": 1, "i": 57, "dimC": 52, "N": 35, "ok": true, "sec": 13.0}
+{"kind": "greedy", "dims": [12, 5, 40], "T": "planted", "Np": 24, "seed": 0, "i": 53, "dimC": 40, "N": 26, "ok": true, "sec": 31.2}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "planted", "Np": 33, "seed": 0, "i": 58, "dimC": 52, "N": 35, "ok": true, "sec": 9.7}
+{"kind": "greedy", "dims": [16, 5, 52], "T": "planted", "Np": 33, "seed": 1, "i": 59, "dimC": 52, "N": 35, "ok": true, "sec": 10.3}

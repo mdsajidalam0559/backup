@@ -1,0 +1,18 @@
+N=1 m=57 cov=0 seed
+N=2 m=55 cov=0 seed
+N=3 m=53 cov=0 seed
+N=4 m=51 cov=0 seed
+N=5 m=49 cov=0 seed
+N=6 m=47 cov=0 seed
+N=7 m=45 cov=0 seed
+N=8 m=43 cov=0 seed
+N=9 m=41 cov=0 seed
+N=10 m=39 cov=0 seed
+N=11 m=37 cov=0 seed
+N=12 m=35 cov=0 seed
+N=13 m=33 cov=0 seed
+N=14 m=31 cov=0 seed
+N=15 m=29 cov=0 seed
+N=16 m=27 cov=0 seed
+N=17 m=26 cov=1 dir votes=7 got 1 nd=300 t=7
+N=18 m=25 cov=2 dir votes=29 got 1 nd=300 t=9

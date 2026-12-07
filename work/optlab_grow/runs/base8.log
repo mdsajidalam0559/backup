@@ -1,0 +1,46 @@
+[      5s] seed (8,143,44) after weight sweeps: 3120.979 mHa
+[      5s] STAGE grow_start shape (8,143,44) exact err 3120.979 mHa  (total evals 0)
+/home/sajid/Work/google_quantum_ai/work/optlab_grow/grow_prune.py:196: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  l = float(o.step(closure))
+[     71s]   grow evals=311 err~199.108
+[    136s]   grow evals=624 err~121.157
+[    203s]   grow evals=938 err~96.049
+[    268s]   grow evals=1249 err~82.455
+[    333s]   grow evals=1557 err~74.132
+[    395s]   grow evals=1867 err~68.385
+[    461s]   grow evals=2179 err~63.804
+[    524s]   grow evals=2493 err~60.280
+[    588s]   grow evals=2809 err~57.411
+[    650s]   grow evals=3123 err~55.088
+[    711s]   grow evals=3437 err~53.190
+[    773s]   grow evals=3748 err~51.566
+[    837s]   grow evals=4059 err~50.138
+[    906s]   grow evals=4372 err~48.876
+[    969s]   grow evals=4685 err~47.749
+[   1030s]   grow evals=5002 err~46.751
+[   1097s]   grow evals=5315 err~45.855
+[   1157s]   grow evals=5526 err~45.316
+[   1217s]   grow evals=5735 err~44.826
+[   1286s]   grow evals=6001 err~44.252
+[   1354s]   grow evals=6210 err~43.826
+[   1432s]   grow evals=6418 err~43.421
+[   1494s]   grow evals=6577 err~43.138
+[   1567s]   grow evals=6785 err~42.770
+[   1644s]   grow evals=6995 err~42.423
+[   1717s]   grow evals=7205 err~42.099
+[   1794s]   grow evals=7416 err~41.787
+[   1870s]   grow evals=7624 err~41.498
+[   1949s]   grow evals=7831 err~41.207
+[   2022s]   grow evals=8040 err~40.936
+[   2084s]   grow evals=8198 err~40.742
+[   2149s]   grow evals=8353 err~40.549
+[   2230s]   grow evals=8565 err~40.288
+[   2310s]   grow evals=8773 err~40.036
+[   2372s]   grow evals=8931 err~39.854
+[   2410s] STAGE grown shape (8,143,44) exact err 39.682 mHa  (total evals 9035)
+[   2410s] STAGE final shape (8,143,44) exact err 39.682 mHa  (total evals 9035)
+[   2411s] FINAL (8, 143, 44) exact err 39.682 mHa, evals 9035, saved runs/base8/final_8_143_44.npz
+HIST {"stage": "grow_start", "shape": "(8,143,44)", "error_mHa": 3120.979277288564, "evals": 0, "elapsed_s": 5.286453723907471}
+HIST {"stage": "grown", "shape": "(8,143,44)", "error_mHa": 39.6819663624126, "evals": 9035, "elapsed_s": 2410.0394117832184}
+HIST {"stage": "final", "shape": "(8,143,44)", "error_mHa": 39.6819663624126, "evals": 9035, "elapsed_s": 2410.3715255260468}

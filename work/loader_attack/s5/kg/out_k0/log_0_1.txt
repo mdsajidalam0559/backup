@@ -1,0 +1,31 @@
+N=1 m=57 cov=0 seed
+N=2 m=55 cov=0 seed
+N=3 m=53 cov=0 seed
+N=4 m=51 cov=0 seed
+N=5 m=49 cov=0 seed
+N=6 m=47 cov=0 seed
+N=7 m=45 cov=0 seed
+N=8 m=43 cov=0 seed
+N=9 m=41 cov=0 seed
+N=10 m=39 cov=0 seed
+N=11 m=37 cov=0 seed
+N=12 m=36 cov=1 dir votes=1 got 1 nd=126 t=1
+N=13 m=35 cov=2 dir votes=1 got 1 nd=63 t=1
+N=14 m=34 cov=3 dir votes=1 got 1 nd=63 t=1
+N=15 m=33 cov=4 dir votes=2 got 1 nd=300 t=1
+N=16 m=32 cov=5 dir votes=2 got 1 nd=300 t=1
+N=17 m=31 cov=6 dir votes=4 got 1 nd=300 t=2
+N=18 m=30 cov=7 dir votes=1 got 1 nd=300 t=2
+N=19 m=29 cov=8 dir votes=2 got 1 nd=300 t=2
+N=20 m=28 cov=9 dir votes=4 got 1 nd=300 t=2
+N=22 m=27 cov=12 dir votes=2 got 2 nd=300 t=3
+N=24 m=26 cov=15 dir votes=2 got 2 nd=300 t=3
+N=26 m=25 cov=18 dir votes=3 got 2 nd=300 t=3
+N=29 m=24 cov=23 dir votes=3 got 3 nd=300 t=4
+N=32 m=23 cov=28 dir votes=3 got 3 nd=300 t=5
+N=37 m=22 cov=37 dir votes=5 got 5 nd=300 t=7
+N=44 m=21 cov=50 dir votes=7 got 7 nd=300 t=9
+N=57 m=20 cov=75 dir votes=13 got 13 nd=300 t=14
+N=82 m=19 cov=124 dir votes=28 got 25 nd=300 t=25
+N=96 m=18 cov=151 dir votes=68 got 14 nd=300 t=49
+FINAL N 96 cov 151 m 18

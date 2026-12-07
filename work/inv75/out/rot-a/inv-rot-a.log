@@ -1,0 +1,88 @@
+[{"stream_name":"stdout","time":4.016429852,"data":"chunk 0 1s\n"}
+,{"stream_name":"stdout","time":4.502556289,"data":"chunk 524288 2s\n"}
+,{"stream_name":"stdout","time":5.027859654,"data":"chunk 1048576 2s\n"}
+,{"stream_name":"stdout","time":5.539788591,"data":"chunk 1572864 3s\n"}
+,{"stream_name":"stdout","time":6.061065467,"data":"chunk 2097152 3s\n"}
+,{"stream_name":"stdout","time":6.558726254,"data":"chunk 2621440 4s\n"}
+,{"stream_name":"stdout","time":8.658308077000001,"data":"base min margin 53936452 worst ratio 0.9989875177643798 x 3878\n"}
+,{"stream_name":"stdout","time":9.993312249,"data":"  it 0 active 20000 LP 5.393651e+07 exact -4.066638e+09 viol 182923\n"}
+,{"stream_name":"stdout","time":11.806079013,"data":"  it 1 active 40000 LP 5.393651e+07 exact -3.691469e+10 viol 51809\n"}
+,{"stream_name":"stdout","time":14.850766531,"data":"  it 2 active 60000 LP 5.393651e+07 exact -4.018810e+10 viol 168\n"}
+,{"stream_name":"stdout","time":17.728865469,"data":"  it 3 active 60168 LP 5.393651e+07 exact 5.393650e+07 viol 0\n"}
+,{"stream_name":"stdout","time":17.730557209,"data":"LP full: min margin 53936505 LP bound 5.393651e+07 ratio 1.0000009826378642 T saved 0.000\n"}
+,{"stream_name":"stdout","time":17.98055382,"data":"saved\n"}
+,{"stream_name":"stdout","time":17.98058486,"data":"removal tests (angle -\u003e nearest multiple of 1/4 half-turn); dToffEq = change in rotation+T cost / 4\n"}
+,{"stream_name":"stdout","time":183.430674391,"data":" rot 0 -\u003e 7/4: infeasible (min -1847544098304108393)\n"}
+,{"stream_name":"stdout","time":199.281083861,"data":" rot 0 -\u003e 2: infeasible (min -1051171012)\n"}
+,{"stream_name":"stdout","time":223.351759986,"data":" rot 1 -\u003e 0: infeasible (min -17115266312)\n"}
+,{"stream_name":"stdout","time":468.159810504,"data":" rot 1 -\u003e 1/4: infeasible (min -1921535532222016511)\n"}
+,{"stream_name":"stdout","time":609.665274244,"data":" rot 2 -\u003e 7/4: infeasible (min -1650718223189886692)\n"}
+,{"stream_name":"stdout","time":630.325590718,"data":" rot 2 -\u003e 2: infeasible (min -6248039788528)\n"}
+,{"stream_name":"stdout","time":822.201746538,"data":" rot 3 -\u003e 7/4: infeasible (min -1665711084791349611)\n"}
+,{"stream_name":"stdout","time":849.427996118,"data":" rot 3 -\u003e 2: infeasible (min -366697006623)\n"}
+,{"stream_name":"stdout","time":1027.149002684,"data":" rot 4 -\u003e 7/4: infeasible (min -1670866433039207691)\n"}
+,{"stream_name":"stdout","time":1185.568716669,"data":" rot 4 -\u003e 2: infeasible (min -1633245096819346)\n"}
+,{"stream_name":"stdout","time":1364.344721983,"data":" rot 5 -\u003e 7/4: infeasible (min -1680983748810878257)\n"}
+,{"stream_name":"stdout","time":1389.212589234,"data":" rot 5 -\u003e 2: infeasible (min -102551425909108)\n"}
+,{"stream_name":"stdout","time":1493.159025673,"data":" rot 6 -\u003e 7/4: infeasible (min -1224718126478219261)\n"}
+,{"stream_name":"stdout","time":1573.642185648,"data":" rot 6 -\u003e 2: infeasible (min -408239359222957795)\n"}
+,{"stream_name":"stdout","time":1711.579685343,"data":" rot 7 -\u003e 7/4: infeasible (min -1667528214858002677)\n"}
+,{"stream_name":"stdout","time":1811.965770202,"data":" rot 7 -\u003e 2: infeasible (min -26468658913405313)\n"}
+,{"stream_name":"stdout","time":1901.084874522,"data":" rot 8 -\u003e 7/4: infeasible (min -1427776520017348747)\n"}
+,{"stream_name":"stdout","time":2014.711151318,"data":" rot 8 -\u003e 2: infeasible (min -203968021392888108)\n"}
+,{"stream_name":"stdout","time":2158.504286485,"data":" rot 9 -\u003e 7/4: infeasible (min -1665945579420711507)\n"}
+,{"stream_name":"stdout","time":2287.305974444,"data":" rot 9 -\u003e 2: infeasible (min -13117622882560488)\n"}
+,{"stream_name":"stdout","time":2416.308325577,"data":" rot 10 -\u003e 7/4: infeasible (min -1537228660942056165)\n"}
+,{"stream_name":"stdout","time":2446.678300114,"data":" rot 10 -\u003e 2: infeasible (min -466985733)\n"}
+,{"stream_name":"stdout","time":2701.26131251,"data":" rot 11 -\u003e 7/4: infeasible (min -1537228625469974389)\n"}
+,{"stream_name":"stdout","time":2722.021194517,"data":" rot 11 -\u003e 2: infeasible (min -8524234012)\n"}
+,{"stream_name":"stdout","time":3048.721946886,"data":" rot 12 -\u003e 7/4: infeasible (min -1537225707758559325)\n"}
+,{"stream_name":"stdout","time":3091.064023173,"data":" rot 12 -\u003e 2: infeasible (min -2919487589490)\n"}
+,{"stream_name":"stdout","time":3536.69294837,"data":" rot 13 -\u003e 7/4: infeasible (min -1537228478401187571)\n"}
+,{"stream_name":"stdout","time":3576.480695745,"data":" rot 13 -\u003e 2: infeasible (min -178439120993)\n"}
+,{"stream_name":"stdout","time":3730.717158811,"data":" rot 14 -\u003e 7/4: infeasible (min -1655160065623883936)\n"}
+,{"stream_name":"stdout","time":3759.712280752,"data":" rot 14 -\u003e 2: infeasible (min -808536694166630)\n"}
+,{"stream_name":"stdout","time":3760.90906061,"data":" rot 15 -\u003e 7/4: infeasible (min None)\n"}
+,{"stream_name":"stdout","time":3780.217631621,"data":" rot 15 -\u003e 2: infeasible (min -50646809216340)\n"}
+,{"stream_name":"stdout","time":3988.249970411,"data":" rot 16 -\u003e 7/4: infeasible (min -1665331021371368278)\n"}
+,{"stream_name":"stdout","time":3997.141993792,"data":" rot 16 -\u003e 2: infeasible (min -54117893)\n"}
+,{"stream_name":"stdout","time":4025.457232891,"data":" rot 17 -\u003e 7/4: infeasible (min None)\n"}
+,{"stream_name":"stdout","time":4038.743642194,"data":" rot 17 -\u003e 2: infeasible (min -2083800583)\n"}
+,{"stream_name":"stdout","time":4262.315070266,"data":" rot 18 -\u003e 7/4: infeasible (min -1613531601976051393)\n"}
+,{"stream_name":"stdout","time":4286.751973759,"data":" rot 18 -\u003e 2: infeasible (min -39177943487)\n"}
+,{"stream_name":"stdout","time":4491.229711945,"data":" rot 19 -\u003e 7/4: infeasible (min -1537227929785047476)\n"}
+,{"stream_name":"stdout","time":4521.997278588,"data":" rot 19 -\u003e 2: infeasible (min -709908705947)\n"}
+,{"stream_name":"stdout","time":4706.993855777,"data":" rot 20 -\u003e 7/4: infeasible (min -1655580090942822461)\n"}
+,{"stream_name":"stdout","time":4723.987116267,"data":" rot 20 -\u003e 2: infeasible (min -12584534282519)\n"}
+,{"stream_name":"stdout","time":4892.858010637,"data":" rot 21 -\u003e 7/4: infeasible (min -1669886897908289091)\n"}
+,{"stream_name":"stdout","time":4903.745378058,"data":" rot 21 -\u003e 2: infeasible (min -203828391609190)\n"}
+,{"stream_name":"stdout","time":5003.686390657,"data":" rot 22 -\u003e 7/4: infeasible (min -831363418444738621)\n"}
+,{"stream_name":"stdout","time":5091.058850904,"data":" rot 22 -\u003e 2: infeasible (min -831363412368071031)\n"}
+,{"stream_name":"stdout","time":5179.267863642,"data":" rot 23 -\u003e 7/4: infeasible (min -1627544852062319016)\n"}
+,{"stream_name":"stdout","time":5303.964957694,"data":" rot 23 -\u003e 2: infeasible (min -52501410406666065)\n"}
+,{"stream_name":"stdout","time":5481.048686156,"data":" rot 24 -\u003e 7/4: infeasible (min -1670452198955360990)\n"}
+,{"stream_name":"stdout","time":5621.680089433,"data":" rot 24 -\u003e 2: infeasible (min -3268933330730303)\n"}
+,{"stream_name":"stdout","time":5622.768425388,"data":" rot 25 -\u003e 7/4: infeasible (min None)\n"}
+,{"stream_name":"stdout","time":5782.322419295,"data":" rot 25 -\u003e 2: infeasible (min -6590961816028759)\n"}
+,{"stream_name":"stdout","time":5883.422714455,"data":" rot 26 -\u003e 7/4: infeasible (min -1501426367669105735)\n"}
+,{"stream_name":"stdout","time":5986.90184732,"data":" rot 26 -\u003e 2: infeasible (min -100095048512206060)\n"}
+,{"stream_name":"stdout","time":6122.69830233,"data":" rot 27 -\u003e 7/4: infeasible (min -1537228630306573876)\n"}
+,{"stream_name":"stdout","time":6132.272254451,"data":" rot 27 -\u003e 2: infeasible (min -189921964)\n"}
+,{"stream_name":"stdout","time":6317.052997623,"data":" rot 28 -\u003e 7/4: infeasible (min -1537228628612204701)\n"}
+,{"stream_name":"stdout","time":6337.362297883,"data":" rot 28 -\u003e 2: infeasible (min -4214090524)\n"}
+,{"stream_name":"stdout","time":6562.062726703,"data":" rot 29 -\u003e 7/4: infeasible (min -1537228540968781999)\n"}
+,{"stream_name":"stdout","time":6588.189684266,"data":" rot 29 -\u003e 2: infeasible (min -86801640295)\n"}
+,{"stream_name":"stdout","time":6730.331368959,"data":" rot 30 -\u003e 7/4: infeasible (min -1537227168734485542)\n"}
+,{"stream_name":"stdout","time":6776.720514029,"data":" rot 30 -\u003e 2: infeasible (min -1461308728084)\n"}
+,{"stream_name":"stdout","time":6928.310276951,"data":" rot 31 -\u003e 7/4: infeasible (min -1654433163553758185)\n"}
+,{"stream_name":"stdout","time":6956.300707388,"data":" rot 31 -\u003e 2: infeasible (min -25186922158209)\n"}
+,{"stream_name":"stdout","time":6957.488951436,"data":" rot 32 -\u003e 7/4: infeasible (min None)\n"}
+,{"stream_name":"stdout","time":6971.844607433,"data":" rot 32 -\u003e 2: infeasible (min -406160885299762)\n"}
+,{"stream_name":"stdout","time":6971.844648033,"data":"done 6969s\n"}
+,{"stream_name":"stderr","time":6974.470690255,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6974.470726395,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6974.803131899,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6974.803166179,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6977.024564848,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6978.046672719,"data":"[NbConvertApp] Writing 347426 bytes to __results__.html\n"}
+]

@@ -1,0 +1,8 @@
+START esat.py 14 47 2400 00:55:55
+k14 N=47 dead=0 fix=[] vars 845245; solving (limit 2400s cpu)...
+result None wall 892s
+END esat.py 14 47 2400 rc=0 01:10:55
+START esat.py 14 46 2400 dead 01:10:55
+k14 N=46 dead=134 fix=[] vars 827410; solving (limit 2400s cpu)...
+result None wall 878s
+END esat.py 14 46 2400 dead rc=0 01:25:41

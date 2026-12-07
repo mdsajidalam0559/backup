@@ -1,0 +1,674 @@
+6 CCX q22 q18 q23 :: FAIL unrepairable diff at HMR b1 (op 34)
+50 CCX q22 q14 q25 :: FAIL unrepairable diff at HMR b3 (op 78)
+72 CCX q22 q12 q26 :: FAIL unrepairable diff at HMR b4 (op 100)
+28 CCX q22 q16 q24 :: FAIL unrepairable diff at HMR b2 (op 56)
+116 CCX q22 q8 q28 :: FAIL unrepairable diff at HMR b6 (op 144)
+94 CCX q22 q10 q27 :: FAIL unrepairable diff at HMR b5 (op 122)
+7472 CCX q3 q16 q19 if b524 :: outcome-dependent phase
+8414 CCX q28 q3 q19 :: {'min_base': 53936452, 'min_new': -32667044112, 'n_changed': 1999, 'xs_changed': [68, 69, 70, 71, 73, 80, 81, 82, 85, 90], 'worst_changed': -32667044112}
+8423 CCX q28 q7 q19 :: {'min_base': 53936452, 'min_new': -8244638592056, 'n_changed': 2033, 'xs_changed': [67, 68, 74, 80, 83, 85, 88, 89, 91, 94], 'worst_changed': -8244638592056}
+8428 CCX q28 q11 q19 :: {'min_base': 53936452, 'min_new': -8794388799661, 'n_changed': 2022, 'xs_changed': [5, 8, 10, 12, 13, 15, 18, 21, 24, 26], 'worst_changed': -8794388799661}
+8442 CCX q20 q7 q18 :: {'min_base': 53936452, 'min_new': -459611300618, 'n_changed': 32, 'xs_changed': [2, 4, 5, 7, 8, 10, 12, 13, 19, 20], 'worst_changed': -459611300618}
+8455 CCX q28 q30 q19 :: {'min_base': 53936452, 'min_new': -2111059972106806, 'n_changed': 2018, 'xs_changed': [65, 66, 68, 69, 70, 71, 72, 75, 76, 78], 'worst_changed': -2111059972106806}
+8486 CCX q32 q33 q19 :: FAIL unrepairable diff at HMR b551 (op 8509)
+8487 CCX q19 q21 q18 :: FAIL unrepairable diff at HMR b551 (op 8509)
+8460 CCX q28 q22 q19 :: outcome-dependent phase
+8474 CCX q20 q30 q18 :: {'min_base': 53936452, 'min_new': -140672813927870, 'n_changed': 32, 'xs_changed': [2, 3, 5, 7, 8, 10, 11, 17, 18, 21], 'worst_changed': -140672813927870}
+8525 CCX q19 q28 q18 :: FAIL unrepairable diff at HMR b554 (op 8641)
+8493 CCX q20 q22 q19 :: outcome-dependent phase
+8496 CCX q28 q18 q19 :: {'min_base': 53936452, 'min_new': -540431961400758981, 'n_changed': 1830, 'xs_changed': [67, 68, 71, 72, 76, 77, 81, 82, 83, 87], 'worst_changed': -540431961400758981}
+8502 CCX q20 q18 q19 :: {'min_base': 53936452, 'min_new': -36028764733796005, 'n_changed': 33, 'xs_changed': [2, 4, 6, 7, 8, 10, 12, 16, 19, 21], 'worst_changed': -36028764733796005}
+8616 CCX q19 q21 q18 :: FAIL unrepairable diff at HMR b554 (op 8641)
+8583 CCZ q18 q17 q14 if b525 :: outcome-dependent phase
+8625 CCX q20 q34 q19 :: outcome-dependent phase
+8628 CCX q28 q18 q19 :: {'min_base': 53936452, 'min_new': -270215978646707175, 'n_changed': 2075, 'xs_changed': [265, 266, 267, 268, 269, 270, 271, 272, 282, 283], 'worst_changed': -270215978646707175}
+8634 CCX q20 q18 q19 :: {'min_base': 53936452, 'min_new': -18014365225888635, 'n_changed': 130, 'xs_changed': [3, 6, 8, 11, 13, 15, 16, 18, 21, 23], 'worst_changed': -18014365225888635}
+8659 CCX q28 q2 q19 :: {'min_base': 53936452, 'min_new': -15044574779, 'n_changed': 2011, 'xs_changed': [258, 262, 263, 270, 272, 273, 275, 276, 277, 279], 'worst_changed': -15044574779}
+8670 CCX q28 q6 q19 :: {'min_base': 53936452, 'min_new': -4123109622768, 'n_changed': 2024, 'xs_changed': [262, 266, 268, 272, 273, 274, 277, 278, 282, 285], 'worst_changed': -4123109622768}
+8675 CCX q28 q10 q19 :: {'min_base': 53936452, 'min_new': -4397996368944, 'n_changed': 2101, 'xs_changed': [2, 3, 6, 7, 11, 17, 18, 19, 20, 21], 'worst_changed': -4397996368944}
+8689 CCX q20 q6 q18 :: {'min_base': 53936452, 'min_new': -268900450120, 'n_changed': 129, 'xs_changed': [2, 6, 8, 9, 10, 13, 14, 16, 17, 19], 'worst_changed': -268900450120}
+8702 CCX q28 q26 q19 :: {'min_base': 53936452, 'min_new': -1055530078228465, 'n_changed': 2002, 'xs_changed': [260, 262, 264, 265, 266, 269, 271, 272, 274, 276], 'worst_changed': -1055530078228465}
+8776 CCX q33 q28 q20 :: FAIL unrepairable diff at HMR b562 (op 8819)
+8707 CCX q28 q34 q19 :: outcome-dependent phase
+8721 CCX q20 q26 q18 :: {'min_base': 53936452, 'min_new': -70356918416510, 'n_changed': 124, 'xs_changed': [2, 3, 5, 6, 8, 11, 12, 13, 14, 15], 'worst_changed': -70356918416510}
+8796 CCX q20 q19 q18 :: FAIL unrepairable diff at HMR b562 (op 8819)
+8801 CCX q20 q6 q19 :: FAIL unrepairable diff at HMR b562 (op 8819)
+8783 CCX q28 q2 q19 :: {'min_base': 53936452, 'min_new': -3896096071, 'n_changed': 1312, 'xs_changed': [1, 3, 7, 10, 11, 15, 5902, 6585, 7023, 7145], 'worst_changed': -3896096071}
+8834 CCX q28 q34 q19 :: FAIL unrepairable diff at HMR b564 (op 8863)
+8838 CCX q20 q19 q18 :: FAIL unrepairable diff at HMR b564 (op 8863)
+8843 CCX q20 q26 q19 :: FAIL unrepairable diff at HMR b564 (op 8863)
+8807 CCX q28 q18 q19 :: {'min_base': 53936452, 'min_new': -1030320514480, 'n_changed': 1337, 'xs_changed': [1, 2, 6, 7, 8, 12, 14, 15, 4105, 4730], 'worst_changed': -1030320514480}
+8882 CCX q32 q33 q19 :: FAIL unrepairable diff at HMR b566 (op 8928)
+8885 CCX q19 q21 q18 :: FAIL unrepairable diff at HMR b566 (op 8928)
+8896 CCX q28 q34 q18 :: FAIL unrepairable diff at HMR b566 (op 8928)
+8897 CCX q20 q18 q19 :: FAIL unrepairable diff at HMR b566 (op 8928)
+8849 CCX q28 q18 q19 :: {'min_base': 53936452, 'min_new': -299066769994971, 'n_changed': 1314, 'xs_changed': [2, 5, 8, 10, 11, 14, 15, 4730, 5902, 6585], 'worst_changed': -299066769994971}
+8903 CCX q20 q34 q18 :: FAIL unrepairable diff at HMR b566 (op 8928)
+8908 CCX q20 q18 q19 :: FAIL unrepairable diff at HMR b566 (op 8928)
+8915 CCX q20 q34 q18 :: FAIL unrepairable diff at HMR b566 (op 8928)
+8970 CCX q19 q28 q20 :: FAIL unrepairable diff at HMR b571 (op 9014)
+8971 CCX q19 q21 q18 :: FAIL unrepairable diff at HMR b570 (op 8984)
+8921 CCX q20 q18 q19 :: {'min_base': 53936452, 'min_new': -4503593289376578, 'n_changed': 211, 'xs_changed': [1, 4, 5, 9, 10, 15, 16, 17, 18, 19], 'worst_changed': -4503593289376578}
+8979 CCX q28 q22 q18 :: FAIL unrepairable diff at HMR b571 (op 9014)
+8952 CCX q28 q20 q19 if b569 :: outcome-dependent phase
+8980 CCX q20 q18 q19 :: FAIL unrepairable diff at HMR b571 (op 9014)
+8994 CCX q20 q19 q18 :: FAIL unrepairable diff at HMR b571 (op 9014)
+8999 CCX q20 q22 q19 :: FAIL unrepairable diff at HMR b571 (op 9014)
+9008 CCX q28 q19 q18 :: FAIL unrepairable diff at HMR b572 (op 9016)
+9051 CCX q20 q7 q19 :: FAIL unrepairable diff at HMR b577 (op 9083)
+9056 CCX q28 q19 q18 :: FAIL unrepairable diff at HMR b576 (op 9074)
+9035 CCZ q32 q33 q21 if b574 :: outcome-dependent phase
+9097 CCX q20 q30 q19 :: FAIL unrepairable diff at HMR b580 (op 9129)
+9040 CCX q28 q3 q19 :: {'min_base': 53936452, 'min_new': -8512696364, 'n_changed': 1890, 'xs_changed': [1026, 1027, 1030, 1032, 1033, 1038, 1042, 1045, 1048, 1049], 'worst_changed': -8512696364}
+9102 CCX q28 q19 q18 :: FAIL unrepairable diff at HMR b579 (op 9120)
+9062 CCX q28 q18 q19 :: {'min_base': 53936452, 'min_new': -2060554100416, 'n_changed': 1896, 'xs_changed': [1025, 1026, 1027, 1029, 1031, 1033, 1034, 1037, 1039, 1041], 'worst_changed': -2060554100416}
+9108 CCX q28 q18 q19 :: {'min_base': 53936452, 'min_new': -527765508695198, 'n_changed': 1853, 'xs_changed': [2, 3, 1025, 1026, 1029, 1030, 1033, 1034, 1037, 1039], 'worst_changed': -527765508695198}
+9537 CCZ q34 q19 q36 if b586 :: outcome-dependent phase
+9784 CCX q18 q29 q22 if b1879 :: outcome-dependent phase
+9903 CCX q17 q29 q22 if b1872 :: outcome-dependent phase
+9924 CCX q19 q31 q22 if b1868 :: outcome-dependent phase
+9955 CCX q17 q29 q22 if b1877 :: outcome-dependent phase
+10092 CCX q16 q29 q22 if b1859 :: outcome-dependent phase
+10098 CCX q17 q23 q36 if b1859 :: outcome-dependent phase
+10128 CCX q19 q25 q22 if b1855 :: outcome-dependent phase
+10159 CCX q16 q29 q22 if b1865 :: outcome-dependent phase
+10165 CCX q17 q23 q36 if b1865 :: outcome-dependent phase
+10347 CCX q15 q29 q22 if b1822 :: outcome-dependent phase
+10353 CCX q16 q23 q36 if b1822 :: outcome-dependent phase
+10359 CCX q17 q31 q35 if b1822 :: outcome-dependent phase
+10398 CCX q19 q0 q22 if b1819 :: outcome-dependent phase
+10429 CCX q15 q29 q22 if b1829 :: outcome-dependent phase
+10435 CCX q16 q23 q36 if b1829 :: outcome-dependent phase
+10441 CCX q17 q31 q35 if b1829 :: outcome-dependent phase
+10532 CCX q15 q29 q22 if b1811 :: outcome-dependent phase
+10573 CCX q16 q23 q36 if b1842 :: outcome-dependent phase
+10579 CCX q17 q31 q35 if b1842 :: outcome-dependent phase
+10618 CCX q19 q0 q36 if b1839 :: outcome-dependent phase
+10658 CCX q16 q23 q36 if b1850 :: outcome-dependent phase
+10664 CCX q17 q31 q35 if b1850 :: outcome-dependent phase
+10879 CCX q14 q29 q22 if b1732 :: outcome-dependent phase
+10885 CCX q15 q23 q36 if b1732 :: outcome-dependent phase
+10891 CCX q16 q31 q35 if b1732 :: outcome-dependent phase
+10930 CCX q18 q0 q22 if b1729 :: outcome-dependent phase
+10936 CCX q19 q1 q36 if b1729 :: outcome-dependent phase
+10976 CCX q14 q29 q22 if b1740 :: outcome-dependent phase
+10982 CCX q15 q23 q36 if b1740 :: outcome-dependent phase
+10988 CCX q16 q31 q35 if b1740 :: outcome-dependent phase
+11056 CCX q18 q0 q36 if b1724 :: outcome-dependent phase
+11097 CCX q14 q29 q22 if b1752 :: outcome-dependent phase
+11103 CCX q15 q23 q36 if b1752 :: outcome-dependent phase
+11109 CCX q16 q31 q35 if b1752 :: outcome-dependent phase
+11148 CCX q19 q1 q22 if b1748 :: outcome-dependent phase
+11188 CCX q14 q29 q22 if b1760 :: outcome-dependent phase
+11194 CCX q15 q23 q36 if b1760 :: outcome-dependent phase
+11200 CCX q16 q31 q35 if b1760 :: outcome-dependent phase
+11315 CCX q14 q29 q36 if b1768 :: outcome-dependent phase
+11356 CCX q15 q23 q22 if b1777 :: outcome-dependent phase
+11362 CCX q16 q31 q35 if b1777 :: outcome-dependent phase
+11401 CCX q18 q0 q22 if b1774 :: outcome-dependent phase
+11410 CCZ q19 q1 q2 if b1774 :: outcome-dependent phase
+11447 CCX q15 q23 q22 if b1785 :: outcome-dependent phase
+11453 CCX q16 q31 q35 if b1785 :: outcome-dependent phase
+11521 CCX q14 q29 q36 if b1769 :: outcome-dependent phase
+11543 CCX q18 q0 q22 if b1793 :: outcome-dependent phase
+11583 CCX q15 q23 q22 if b1798 :: outcome-dependent phase
+11589 CCX q16 q31 q35 if b1798 :: outcome-dependent phase
+11628 CCX q18 q0 q22 if b1794 :: outcome-dependent phase
+11643 CCZ q19 q1 q2 if b1794 :: outcome-dependent phase
+11680 CCX q15 q23 q22 if b1806 :: outcome-dependent phase
+11686 CCX q16 q31 q35 if b1806 :: outcome-dependent phase
+11913 CCX q14 q23 q22 if b1638 :: outcome-dependent phase
+11921 CCX q15 q31 q36 if b1638 :: outcome-dependent phase
+11927 CCX q16 q25 q35 if b1638 :: outcome-dependent phase
+11969 CCX q18 q1 q22 if b1635 :: outcome-dependent phase
+11975 CCX q19 q2 q36 if b1635 :: outcome-dependent phase
+12016 CCX q14 q23 q22 if b1646 :: outcome-dependent phase
+12024 CCX q15 q31 q36 if b1646 :: outcome-dependent phase
+12030 CCX q16 q25 q35 if b1646 :: outcome-dependent phase
+12101 CCX q18 q1 q36 if b1630 :: outcome-dependent phase
+12143 CCX q14 q23 q22 if b1658 :: outcome-dependent phase
+12151 CCX q15 q31 q36 if b1658 :: outcome-dependent phase
+12157 CCX q16 q25 q35 if b1658 :: outcome-dependent phase
+12199 CCX q19 q2 q22 if b1654 :: outcome-dependent phase
+12240 CCX q14 q23 q22 if b1666 :: outcome-dependent phase
+12248 CCX q15 q31 q36 if b1666 :: outcome-dependent phase
+12254 CCX q16 q25 q35 if b1666 :: outcome-dependent phase
+12373 CCX q14 q23 q36 if b1674 :: outcome-dependent phase
+12419 CCX q15 q31 q22 if b1683 :: outcome-dependent phase
+12425 CCX q16 q25 q35 if b1683 :: outcome-dependent phase
+12467 CCX q18 q1 q22 if b1680 :: outcome-dependent phase
+12476 CCZ q19 q2 q3 if b1680 :: outcome-dependent phase
+12516 CCX q15 q31 q22 if b1691 :: outcome-dependent phase
+12522 CCX q16 q25 q35 if b1691 :: outcome-dependent phase
+12594 CCX q14 q23 q36 if b1675 :: outcome-dependent phase
+12618 CCX q18 q1 q22 if b1699 :: outcome-dependent phase
+12661 CCX q15 q31 q22 if b1704 :: outcome-dependent phase
+12667 CCX q16 q25 q35 if b1704 :: outcome-dependent phase
+12709 CCX q18 q1 q22 if b1700 :: outcome-dependent phase
+12724 CCZ q19 q2 q3 if b1700 :: outcome-dependent phase
+12764 CCX q15 q31 q22 if b1712 :: outcome-dependent phase
+12770 CCX q16 q25 q35 if b1712 :: outcome-dependent phase
+13001 CCX q14 q31 q22 if b1544 :: outcome-dependent phase
+13009 CCX q15 q25 q36 if b1544 :: outcome-dependent phase
+13015 CCX q16 q0 q35 if b1544 :: outcome-dependent phase
+13057 CCX q18 q2 q22 if b1541 :: outcome-dependent phase
+13063 CCX q19 q3 q36 if b1541 :: outcome-dependent phase
+13104 CCX q14 q31 q22 if b1552 :: outcome-dependent phase
+13112 CCX q15 q25 q36 if b1552 :: outcome-dependent phase
+13118 CCX q16 q0 q35 if b1552 :: outcome-dependent phase
+13189 CCX q18 q2 q36 if b1536 :: outcome-dependent phase
+13231 CCX q14 q31 q22 if b1564 :: outcome-dependent phase
+13239 CCX q15 q25 q36 if b1564 :: outcome-dependent phase
+13245 CCX q16 q0 q35 if b1564 :: outcome-dependent phase
+13287 CCX q19 q3 q22 if b1560 :: outcome-dependent phase
+13328 CCX q14 q31 q22 if b1572 :: outcome-dependent phase
+13336 CCX q15 q25 q36 if b1572 :: outcome-dependent phase
+13342 CCX q16 q0 q35 if b1572 :: outcome-dependent phase
+13461 CCX q14 q31 q36 if b1580 :: outcome-dependent phase
+13507 CCX q15 q25 q22 if b1589 :: outcome-dependent phase
+13513 CCX q16 q0 q35 if b1589 :: outcome-dependent phase
+13555 CCX q18 q2 q22 if b1586 :: outcome-dependent phase
+13564 CCZ q19 q3 q4 if b1586 :: outcome-dependent phase
+13604 CCX q15 q25 q22 if b1597 :: outcome-dependent phase
+13610 CCX q16 q0 q35 if b1597 :: outcome-dependent phase
+13682 CCX q14 q31 q36 if b1581 :: outcome-dependent phase
+13706 CCX q18 q2 q22 if b1605 :: outcome-dependent phase
+13749 CCX q15 q25 q22 if b1610 :: outcome-dependent phase
+13755 CCX q16 q0 q35 if b1610 :: outcome-dependent phase
+13797 CCX q18 q2 q22 if b1606 :: outcome-dependent phase
+13812 CCZ q19 q3 q4 if b1606 :: outcome-dependent phase
+13852 CCX q15 q25 q22 if b1618 :: outcome-dependent phase
+13858 CCX q16 q0 q35 if b1618 :: outcome-dependent phase
+14089 CCX q14 q25 q22 if b1450 :: outcome-dependent phase
+14097 CCX q15 q0 q36 if b1450 :: outcome-dependent phase
+14103 CCX q16 q1 q35 if b1450 :: outcome-dependent phase
+14145 CCX q18 q3 q22 if b1447 :: outcome-dependent phase
+14151 CCX q19 q4 q36 if b1447 :: outcome-dependent phase
+14192 CCX q14 q25 q22 if b1458 :: outcome-dependent phase
+14200 CCX q15 q0 q36 if b1458 :: outcome-dependent phase
+14206 CCX q16 q1 q35 if b1458 :: outcome-dependent phase
+14277 CCX q18 q3 q36 if b1442 :: outcome-dependent phase
+14319 CCX q14 q25 q22 if b1470 :: outcome-dependent phase
+14327 CCX q15 q0 q36 if b1470 :: outcome-dependent phase
+14333 CCX q16 q1 q35 if b1470 :: outcome-dependent phase
+14375 CCX q19 q4 q22 if b1466 :: outcome-dependent phase
+14416 CCX q14 q25 q22 if b1478 :: outcome-dependent phase
+14424 CCX q15 q0 q36 if b1478 :: outcome-dependent phase
+14430 CCX q16 q1 q35 if b1478 :: outcome-dependent phase
+14549 CCX q14 q25 q36 if b1486 :: outcome-dependent phase
+14595 CCX q15 q0 q22 if b1495 :: outcome-dependent phase
+14601 CCX q16 q1 q35 if b1495 :: outcome-dependent phase
+14643 CCX q18 q3 q22 if b1492 :: outcome-dependent phase
+14692 CCX q15 q0 q22 if b1503 :: outcome-dependent phase
+14652 CCZ q19 q4 q5 if b1492 :: outcome-dependent phase
+14698 CCX q16 q1 q35 if b1503 :: outcome-dependent phase
+14770 CCX q14 q25 q36 if b1487 :: outcome-dependent phase
+14794 CCX q18 q3 q22 if b1511 :: outcome-dependent phase
+14837 CCX q15 q0 q22 if b1516 :: outcome-dependent phase
+14843 CCX q16 q1 q35 if b1516 :: outcome-dependent phase
+14885 CCX q18 q3 q22 if b1512 :: outcome-dependent phase
+14900 CCZ q19 q4 q5 if b1512 :: outcome-dependent phase
+14940 CCX q15 q0 q22 if b1524 :: outcome-dependent phase
+14946 CCX q16 q1 q35 if b1524 :: outcome-dependent phase
+15177 CCX q14 q0 q22 if b1356 :: outcome-dependent phase
+15185 CCX q15 q1 q36 if b1356 :: outcome-dependent phase
+15191 CCX q16 q2 q35 if b1356 :: outcome-dependent phase
+15233 CCX q18 q4 q22 if b1353 :: outcome-dependent phase
+15239 CCX q19 q5 q36 if b1353 :: outcome-dependent phase
+15280 CCX q14 q0 q22 if b1364 :: outcome-dependent phase
+15288 CCX q15 q1 q36 if b1364 :: outcome-dependent phase
+15294 CCX q16 q2 q35 if b1364 :: outcome-dependent phase
+15365 CCX q18 q4 q36 if b1348 :: outcome-dependent phase
+15407 CCX q14 q0 q22 if b1376 :: outcome-dependent phase
+15415 CCX q15 q1 q36 if b1376 :: outcome-dependent phase
+15421 CCX q16 q2 q35 if b1376 :: outcome-dependent phase
+15463 CCX q19 q5 q22 if b1372 :: outcome-dependent phase
+15504 CCX q14 q0 q22 if b1384 :: outcome-dependent phase
+15512 CCX q15 q1 q36 if b1384 :: outcome-dependent phase
+15518 CCX q16 q2 q35 if b1384 :: outcome-dependent phase
+15637 CCX q14 q0 q36 if b1392 :: outcome-dependent phase
+15683 CCX q15 q1 q22 if b1401 :: outcome-dependent phase
+15689 CCX q16 q2 q35 if b1401 :: outcome-dependent phase
+15731 CCX q18 q4 q22 if b1398 :: outcome-dependent phase
+15740 CCZ q19 q5 q6 if b1398 :: outcome-dependent phase
+15780 CCX q15 q1 q22 if b1409 :: outcome-dependent phase
+15786 CCX q16 q2 q35 if b1409 :: outcome-dependent phase
+15858 CCX q14 q0 q36 if b1393 :: outcome-dependent phase
+15882 CCX q18 q4 q22 if b1417 :: outcome-dependent phase
+15925 CCX q15 q1 q22 if b1422 :: outcome-dependent phase
+15931 CCX q16 q2 q35 if b1422 :: outcome-dependent phase
+15973 CCX q18 q4 q22 if b1418 :: outcome-dependent phase
+15988 CCZ q19 q5 q6 if b1418 :: outcome-dependent phase
+16028 CCX q15 q1 q22 if b1430 :: outcome-dependent phase
+16034 CCX q16 q2 q35 if b1430 :: outcome-dependent phase
+16265 CCX q14 q1 q22 if b1262 :: outcome-dependent phase
+16273 CCX q15 q2 q36 if b1262 :: outcome-dependent phase
+16279 CCX q16 q3 q35 if b1262 :: outcome-dependent phase
+16321 CCX q18 q5 q22 if b1259 :: outcome-dependent phase
+16327 CCX q19 q6 q36 if b1259 :: outcome-dependent phase
+16368 CCX q14 q1 q22 if b1270 :: outcome-dependent phase
+16376 CCX q15 q2 q36 if b1270 :: outcome-dependent phase
+16382 CCX q16 q3 q35 if b1270 :: outcome-dependent phase
+16453 CCX q18 q5 q36 if b1254 :: outcome-dependent phase
+16495 CCX q14 q1 q22 if b1282 :: outcome-dependent phase
+16503 CCX q15 q2 q36 if b1282 :: outcome-dependent phase
+16509 CCX q16 q3 q35 if b1282 :: outcome-dependent phase
+16551 CCX q19 q6 q22 if b1278 :: outcome-dependent phase
+16592 CCX q14 q1 q22 if b1290 :: outcome-dependent phase
+16600 CCX q15 q2 q36 if b1290 :: outcome-dependent phase
+16606 CCX q16 q3 q35 if b1290 :: outcome-dependent phase
+16725 CCX q14 q1 q36 if b1298 :: outcome-dependent phase
+16771 CCX q15 q2 q22 if b1307 :: outcome-dependent phase
+16777 CCX q16 q3 q35 if b1307 :: outcome-dependent phase
+16819 CCX q18 q5 q22 if b1304 :: outcome-dependent phase
+16828 CCZ q19 q6 q7 if b1304 :: outcome-dependent phase
+16868 CCX q15 q2 q22 if b1315 :: outcome-dependent phase
+16874 CCX q16 q3 q35 if b1315 :: outcome-dependent phase
+16946 CCX q14 q1 q36 if b1299 :: outcome-dependent phase
+16970 CCX q18 q5 q22 if b1323 :: outcome-dependent phase
+17013 CCX q15 q2 q22 if b1328 :: outcome-dependent phase
+17019 CCX q16 q3 q35 if b1328 :: outcome-dependent phase
+17061 CCX q18 q5 q22 if b1324 :: outcome-dependent phase
+17076 CCZ q19 q6 q7 if b1324 :: outcome-dependent phase
+17116 CCX q15 q2 q22 if b1336 :: outcome-dependent phase
+17122 CCX q16 q3 q35 if b1336 :: outcome-dependent phase
+17353 CCX q14 q2 q22 if b1168 :: outcome-dependent phase
+17361 CCX q15 q3 q36 if b1168 :: outcome-dependent phase
+17367 CCX q16 q4 q35 if b1168 :: outcome-dependent phase
+17409 CCX q18 q6 q22 if b1165 :: outcome-dependent phase
+17415 CCX q19 q7 q36 if b1165 :: outcome-dependent phase
+17456 CCX q14 q2 q22 if b1176 :: outcome-dependent phase
+17464 CCX q15 q3 q36 if b1176 :: outcome-dependent phase
+17470 CCX q16 q4 q35 if b1176 :: outcome-dependent phase
+17541 CCX q18 q6 q36 if b1160 :: outcome-dependent phase
+17583 CCX q14 q2 q22 if b1188 :: outcome-dependent phase
+17591 CCX q15 q3 q36 if b1188 :: outcome-dependent phase
+17597 CCX q16 q4 q35 if b1188 :: outcome-dependent phase
+17639 CCX q19 q7 q22 if b1184 :: outcome-dependent phase
+17680 CCX q14 q2 q22 if b1196 :: outcome-dependent phase
+17688 CCX q15 q3 q36 if b1196 :: outcome-dependent phase
+17694 CCX q16 q4 q35 if b1196 :: outcome-dependent phase
+17813 CCX q14 q2 q36 if b1204 :: outcome-dependent phase
+17859 CCX q15 q3 q22 if b1213 :: outcome-dependent phase
+17865 CCX q16 q4 q35 if b1213 :: outcome-dependent phase
+17907 CCX q18 q6 q22 if b1210 :: outcome-dependent phase
+17916 CCZ q19 q7 q8 if b1210 :: outcome-dependent phase
+17956 CCX q15 q3 q22 if b1221 :: outcome-dependent phase
+17962 CCX q16 q4 q35 if b1221 :: outcome-dependent phase
+18034 CCX q14 q2 q36 if b1205 :: outcome-dependent phase
+18058 CCX q18 q6 q22 if b1229 :: outcome-dependent phase
+18101 CCX q15 q3 q22 if b1234 :: outcome-dependent phase
+18107 CCX q16 q4 q35 if b1234 :: outcome-dependent phase
+18149 CCX q18 q6 q22 if b1230 :: outcome-dependent phase
+18164 CCZ q19 q7 q8 if b1230 :: outcome-dependent phase
+18204 CCX q15 q3 q22 if b1242 :: outcome-dependent phase
+18210 CCX q16 q4 q35 if b1242 :: outcome-dependent phase
+18441 CCX q14 q3 q22 if b1074 :: outcome-dependent phase
+18449 CCX q15 q4 q36 if b1074 :: outcome-dependent phase
+18455 CCX q16 q5 q35 if b1074 :: outcome-dependent phase
+18497 CCX q18 q7 q22 if b1071 :: outcome-dependent phase
+18503 CCX q19 q8 q36 if b1071 :: outcome-dependent phase
+18544 CCX q14 q3 q22 if b1082 :: outcome-dependent phase
+18552 CCX q15 q4 q36 if b1082 :: outcome-dependent phase
+18558 CCX q16 q5 q35 if b1082 :: outcome-dependent phase
+18629 CCX q18 q7 q36 if b1066 :: outcome-dependent phase
+18671 CCX q14 q3 q22 if b1094 :: outcome-dependent phase
+18679 CCX q15 q4 q36 if b1094 :: outcome-dependent phase
+18685 CCX q16 q5 q35 if b1094 :: outcome-dependent phase
+18727 CCX q19 q8 q22 if b1090 :: outcome-dependent phase
+18768 CCX q14 q3 q22 if b1102 :: outcome-dependent phase
+18776 CCX q15 q4 q36 if b1102 :: outcome-dependent phase
+18782 CCX q16 q5 q35 if b1102 :: outcome-dependent phase
+18901 CCX q14 q3 q36 if b1110 :: outcome-dependent phase
+18947 CCX q15 q4 q22 if b1119 :: outcome-dependent phase
+18953 CCX q16 q5 q35 if b1119 :: outcome-dependent phase
+18995 CCX q18 q7 q22 if b1116 :: outcome-dependent phase
+19004 CCZ q19 q8 q9 if b1116 :: outcome-dependent phase
+19044 CCX q15 q4 q22 if b1127 :: outcome-dependent phase
+19050 CCX q16 q5 q35 if b1127 :: outcome-dependent phase
+19122 CCX q14 q3 q36 if b1111 :: outcome-dependent phase
+19146 CCX q18 q7 q22 if b1135 :: outcome-dependent phase
+19189 CCX q15 q4 q22 if b1140 :: outcome-dependent phase
+19195 CCX q16 q5 q35 if b1140 :: outcome-dependent phase
+19237 CCX q18 q7 q22 if b1136 :: outcome-dependent phase
+19252 CCZ q19 q8 q9 if b1136 :: outcome-dependent phase
+19292 CCX q15 q4 q22 if b1148 :: outcome-dependent phase
+19298 CCX q16 q5 q35 if b1148 :: outcome-dependent phase
+19529 CCX q14 q4 q22 if b980 :: outcome-dependent phase
+19537 CCX q15 q5 q36 if b980 :: outcome-dependent phase
+19543 CCX q16 q6 q35 if b980 :: outcome-dependent phase
+19585 CCX q18 q8 q22 if b977 :: outcome-dependent phase
+19591 CCX q19 q9 q36 if b977 :: outcome-dependent phase
+19632 CCX q14 q4 q22 if b988 :: outcome-dependent phase
+19640 CCX q15 q5 q36 if b988 :: outcome-dependent phase
+19646 CCX q16 q6 q35 if b988 :: outcome-dependent phase
+19717 CCX q18 q8 q36 if b972 :: outcome-dependent phase
+19759 CCX q14 q4 q22 if b1000 :: outcome-dependent phase
+19767 CCX q15 q5 q36 if b1000 :: outcome-dependent phase
+19773 CCX q16 q6 q35 if b1000 :: outcome-dependent phase
+19815 CCX q19 q9 q22 if b996 :: outcome-dependent phase
+19856 CCX q14 q4 q22 if b1008 :: outcome-dependent phase
+19864 CCX q15 q5 q36 if b1008 :: outcome-dependent phase
+19870 CCX q16 q6 q35 if b1008 :: outcome-dependent phase
+19989 CCX q14 q4 q36 if b1016 :: outcome-dependent phase
+20035 CCX q15 q5 q22 if b1025 :: outcome-dependent phase
+20041 CCX q16 q6 q35 if b1025 :: outcome-dependent phase
+20083 CCX q18 q8 q22 if b1022 :: outcome-dependent phase
+20092 CCZ q19 q9 q10 if b1022 :: outcome-dependent phase
+20132 CCX q15 q5 q22 if b1033 :: outcome-dependent phase
+20138 CCX q16 q6 q35 if b1033 :: outcome-dependent phase
+20210 CCX q14 q4 q36 if b1017 :: outcome-dependent phase
+20234 CCX q18 q8 q22 if b1041 :: outcome-dependent phase
+20277 CCX q15 q5 q22 if b1046 :: outcome-dependent phase
+20283 CCX q16 q6 q35 if b1046 :: outcome-dependent phase
+20325 CCX q18 q8 q22 if b1042 :: outcome-dependent phase
+20340 CCZ q19 q9 q10 if b1042 :: outcome-dependent phase
+20380 CCX q15 q5 q22 if b1054 :: outcome-dependent phase
+20386 CCX q16 q6 q35 if b1054 :: outcome-dependent phase
+20617 CCX q14 q5 q22 if b886 :: outcome-dependent phase
+20625 CCX q15 q6 q36 if b886 :: outcome-dependent phase
+20631 CCX q16 q7 q35 if b886 :: outcome-dependent phase
+20673 CCX q18 q9 q22 if b883 :: outcome-dependent phase
+20679 CCX q19 q10 q36 if b883 :: outcome-dependent phase
+20720 CCX q14 q5 q22 if b894 :: outcome-dependent phase
+20728 CCX q15 q6 q36 if b894 :: outcome-dependent phase
+20734 CCX q16 q7 q35 if b894 :: outcome-dependent phase
+20805 CCX q18 q9 q36 if b878 :: outcome-dependent phase
+20847 CCX q14 q5 q22 if b906 :: outcome-dependent phase
+20855 CCX q15 q6 q36 if b906 :: outcome-dependent phase
+20861 CCX q16 q7 q35 if b906 :: outcome-dependent phase
+20903 CCX q19 q10 q22 if b902 :: outcome-dependent phase
+20944 CCX q14 q5 q22 if b914 :: outcome-dependent phase
+20952 CCX q15 q6 q36 if b914 :: outcome-dependent phase
+20958 CCX q16 q7 q35 if b914 :: outcome-dependent phase
+21077 CCX q14 q5 q36 if b922 :: outcome-dependent phase
+21123 CCX q15 q6 q22 if b931 :: outcome-dependent phase
+21129 CCX q16 q7 q35 if b931 :: outcome-dependent phase
+21171 CCX q18 q9 q22 if b928 :: outcome-dependent phase
+21180 CCZ q19 q10 q11 if b928 :: outcome-dependent phase
+21220 CCX q15 q6 q22 if b939 :: outcome-dependent phase
+21226 CCX q16 q7 q35 if b939 :: outcome-dependent phase
+21298 CCX q14 q5 q36 if b923 :: outcome-dependent phase
+21322 CCX q18 q9 q22 if b947 :: outcome-dependent phase
+21365 CCX q15 q6 q22 if b952 :: outcome-dependent phase
+21371 CCX q16 q7 q35 if b952 :: outcome-dependent phase
+21413 CCX q18 q9 q22 if b948 :: outcome-dependent phase
+21428 CCZ q19 q10 q11 if b948 :: outcome-dependent phase
+21669 CCX q36 q26 q30 if b783 :: FAIL unrepairable diff at HMR b598 (op 23852)
+21468 CCX q15 q6 q22 if b960 :: outcome-dependent phase
+21474 CCX q16 q7 q35 if b960 :: outcome-dependent phase
+21705 CCX q14 q6 q22 if b792 :: outcome-dependent phase
+21713 CCX q15 q7 q36 if b792 :: outcome-dependent phase
+21719 CCX q16 q8 q35 if b792 :: outcome-dependent phase
+21761 CCX q18 q10 q22 if b789 :: outcome-dependent phase
+21767 CCX q19 q11 q36 if b789 :: outcome-dependent phase
+21808 CCX q14 q6 q22 if b800 :: outcome-dependent phase
+21816 CCX q15 q7 q36 if b800 :: outcome-dependent phase
+21822 CCX q16 q8 q35 if b800 :: outcome-dependent phase
+21878 CCX q36 q26 q30 if b784 :: outcome-dependent phase
+21893 CCX q18 q10 q36 if b784 :: outcome-dependent phase
+21935 CCX q14 q6 q22 if b812 :: outcome-dependent phase
+21943 CCX q15 q7 q36 if b812 :: outcome-dependent phase
+21949 CCX q16 q8 q35 if b812 :: outcome-dependent phase
+21991 CCX q19 q11 q22 if b808 :: outcome-dependent phase
+22032 CCX q14 q6 q22 if b820 :: outcome-dependent phase
+22040 CCX q15 q7 q36 if b820 :: outcome-dependent phase
+22046 CCX q16 q8 q35 if b820 :: outcome-dependent phase
+22149 CCX q36 q26 q30 if b828 :: outcome-dependent phase
+22165 CCX q14 q6 q36 if b828 :: outcome-dependent phase
+22211 CCX q15 q7 q22 if b837 :: outcome-dependent phase
+22217 CCX q16 q8 q35 if b837 :: outcome-dependent phase
+22259 CCX q18 q10 q22 if b834 :: outcome-dependent phase
+22268 CCZ q19 q11 q12 if b834 :: outcome-dependent phase
+22308 CCX q15 q7 q22 if b845 :: outcome-dependent phase
+22314 CCX q16 q8 q35 if b845 :: outcome-dependent phase
+22370 CCX q36 q26 q30 if b829 :: outcome-dependent phase
+22386 CCX q14 q6 q36 if b829 :: outcome-dependent phase
+22410 CCX q18 q10 q22 if b853 :: outcome-dependent phase
+22453 CCX q15 q7 q22 if b858 :: outcome-dependent phase
+22459 CCX q16 q8 q35 if b858 :: outcome-dependent phase
+22501 CCX q18 q10 q22 if b854 :: outcome-dependent phase
+22516 CCZ q19 q11 q12 if b854 :: outcome-dependent phase
+22556 CCX q15 q7 q22 if b866 :: outcome-dependent phase
+22743 CCX q21 q26 q36 if b689 :: FAIL unrepairable diff at HMR b598 (op 23852)
+22757 CCX q36 q30 q24 if b689 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+22562 CCX q16 q8 q35 if b866 :: outcome-dependent phase
+22793 CCX q14 q7 q22 if b698 :: outcome-dependent phase
+22801 CCX q15 q8 q36 if b698 :: outcome-dependent phase
+22807 CCX q16 q9 q35 if b698 :: outcome-dependent phase
+22849 CCX q18 q11 q22 if b695 :: outcome-dependent phase
+22855 CCX q19 q12 q36 if b695 :: outcome-dependent phase
+22896 CCX q14 q7 q22 if b706 :: outcome-dependent phase
+22904 CCX q15 q8 q36 if b706 :: outcome-dependent phase
+22910 CCX q16 q9 q35 if b706 :: outcome-dependent phase
+22952 CCX q21 q26 q36 if b690 :: outcome-dependent phase
+22966 CCX q36 q30 q24 if b690 :: outcome-dependent phase
+22981 CCX q18 q11 q36 if b690 :: outcome-dependent phase
+23023 CCX q14 q7 q22 if b718 :: outcome-dependent phase
+23031 CCX q15 q8 q36 if b718 :: outcome-dependent phase
+23037 CCX q16 q9 q35 if b718 :: outcome-dependent phase
+23079 CCX q19 q12 q22 if b714 :: outcome-dependent phase
+23120 CCX q14 q7 q22 if b726 :: outcome-dependent phase
+23128 CCX q15 q8 q36 if b726 :: outcome-dependent phase
+23134 CCX q16 q9 q35 if b726 :: outcome-dependent phase
+23223 CCX q21 q26 q36 if b734 :: outcome-dependent phase
+23237 CCX q36 q30 q24 if b734 :: outcome-dependent phase
+23253 CCX q14 q7 q36 if b734 :: outcome-dependent phase
+23299 CCX q15 q8 q22 if b743 :: outcome-dependent phase
+23305 CCX q16 q9 q35 if b743 :: outcome-dependent phase
+23347 CCX q18 q11 q22 if b740 :: outcome-dependent phase
+23356 CCZ q19 q12 q13 if b740 :: outcome-dependent phase
+23396 CCX q15 q8 q22 if b751 :: outcome-dependent phase
+23402 CCX q16 q9 q35 if b751 :: outcome-dependent phase
+23444 CCX q21 q26 q36 if b735 :: outcome-dependent phase
+23458 CCX q36 q30 q24 if b735 :: outcome-dependent phase
+23474 CCX q14 q7 q36 if b735 :: outcome-dependent phase
+23498 CCX q18 q11 q22 if b759 :: outcome-dependent phase
+23541 CCX q15 q8 q22 if b764 :: outcome-dependent phase
+23547 CCX q16 q9 q35 if b764 :: outcome-dependent phase
+23589 CCX q18 q11 q22 if b760 :: outcome-dependent phase
+23604 CCZ q19 q12 q13 if b760 :: outcome-dependent phase
+23644 CCX q15 q8 q22 if b772 :: outcome-dependent phase
+23807 CCX q20 q26 q22 if b590 :: FAIL unrepairable diff at HMR b598 (op 23852)
+23831 CCX q21 q30 q36 if b595 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+23845 CCX q36 q24 q27 if b595 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+23650 CCX q16 q9 q35 if b772 :: outcome-dependent phase
+23881 CCX q14 q8 q22 if b604 :: outcome-dependent phase
+23889 CCX q15 q9 q36 if b604 :: outcome-dependent phase
+23895 CCX q16 q10 q35 if b604 :: outcome-dependent phase
+23937 CCX q18 q12 q22 if b601 :: outcome-dependent phase
+23943 CCX q19 q13 q36 if b601 :: outcome-dependent phase
+23984 CCX q14 q8 q22 if b612 :: outcome-dependent phase
+23992 CCX q15 q9 q36 if b612 :: outcome-dependent phase
+23998 CCX q16 q10 q35 if b612 :: outcome-dependent phase
+24040 CCX q21 q30 q36 if b596 :: outcome-dependent phase
+24054 CCX q36 q24 q27 if b596 :: outcome-dependent phase
+24069 CCX q18 q12 q36 if b596 :: outcome-dependent phase
+24111 CCX q14 q8 q22 if b624 :: outcome-dependent phase
+24119 CCX q15 q9 q36 if b624 :: outcome-dependent phase
+24125 CCX q16 q10 q35 if b624 :: outcome-dependent phase
+24167 CCX q19 q13 q22 if b620 :: outcome-dependent phase
+24208 CCX q14 q8 q22 if b632 :: outcome-dependent phase
+24216 CCX q15 q9 q36 if b632 :: outcome-dependent phase
+24222 CCX q16 q10 q35 if b632 :: outcome-dependent phase
+24287 CCX q20 q26 q22 if b589 :: outcome-dependent phase
+24311 CCX q21 q30 q36 if b640 :: outcome-dependent phase
+24325 CCX q36 q24 q27 if b640 :: outcome-dependent phase
+24341 CCX q14 q8 q36 if b640 :: outcome-dependent phase
+24387 CCX q15 q9 q22 if b649 :: outcome-dependent phase
+24393 CCX q16 q10 q35 if b649 :: outcome-dependent phase
+24435 CCX q18 q12 q22 if b646 :: outcome-dependent phase
+24444 CCZ q19 q13 q26 if b646 :: outcome-dependent phase
+24484 CCX q15 q9 q22 if b657 :: outcome-dependent phase
+24490 CCX q16 q10 q35 if b657 :: outcome-dependent phase
+24532 CCX q21 q30 q36 if b641 :: outcome-dependent phase
+24546 CCX q36 q24 q27 if b641 :: outcome-dependent phase
+24562 CCX q14 q8 q36 if b641 :: outcome-dependent phase
+24586 CCX q18 q12 q22 if b665 :: outcome-dependent phase
+24629 CCX q15 q9 q22 if b670 :: outcome-dependent phase
+24635 CCX q16 q10 q35 if b670 :: outcome-dependent phase
+24677 CCX q18 q12 q22 if b666 :: outcome-dependent phase
+24692 CCZ q19 q13 q26 if b666 :: outcome-dependent phase
+25076 CCX q19 q26 q36 if b1894 :: FAIL unrepairable diff at HMR b1901 (op 25133)
+24732 CCX q15 q9 q22 if b678 :: outcome-dependent phase
+24738 CCX q16 q10 q35 if b678 :: outcome-dependent phase
+24939 CCZ q21 q19 q18 if b1883 :: outcome-dependent phase
+25099 CCX q20 q30 q34 if b1894 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+25127 CCX q21 q24 q27 if b1894 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+25161 CCX q14 q9 q34 if b1907 :: outcome-dependent phase
+25167 CCX q15 q10 q36 if b1907 :: outcome-dependent phase
+25173 CCX q16 q11 q35 if b1907 :: outcome-dependent phase
+25212 CCX q18 q13 q34 if b1904 :: outcome-dependent phase
+25243 CCX q14 q9 q34 if b1914 :: outcome-dependent phase
+25249 CCX q15 q10 q36 if b1914 :: outcome-dependent phase
+25255 CCX q16 q11 q35 if b1914 :: outcome-dependent phase
+25294 CCX q19 q26 q36 if b1895 :: outcome-dependent phase
+25317 CCX q20 q30 q34 if b1895 :: outcome-dependent phase
+25345 CCX q21 q24 q27 if b1895 :: outcome-dependent phase
+25359 CCX q14 q9 q34 if b1895 :: outcome-dependent phase
+25400 CCX q15 q10 q36 if b1929 :: outcome-dependent phase
+25406 CCX q16 q11 q35 if b1929 :: outcome-dependent phase
+25445 CCX q18 q13 q36 if b1926 :: outcome-dependent phase
+25485 CCX q15 q10 q36 if b1937 :: outcome-dependent phase
+25491 CCX q16 q11 q35 if b1937 :: outcome-dependent phase
+25624 CCX q19 q26 q36 if b1950 :: outcome-dependent phase
+25647 CCX q20 q30 q34 if b1950 :: outcome-dependent phase
+25671 CCX q21 q24 q36 if b1956 :: outcome-dependent phase
+25722 CCX q14 q9 q34 if b1966 :: outcome-dependent phase
+25728 CCX q15 q10 q36 if b1966 :: outcome-dependent phase
+25734 CCX q16 q11 q35 if b1966 :: outcome-dependent phase
+25773 CCX q18 q13 q34 if b1963 :: outcome-dependent phase
+25779 CCX q19 q26 q36 if b1963 :: outcome-dependent phase
+25819 CCX q14 q9 q34 if b1974 :: outcome-dependent phase
+25825 CCX q15 q10 q36 if b1974 :: outcome-dependent phase
+25831 CCX q16 q11 q35 if b1974 :: outcome-dependent phase
+25870 CCX q21 q24 q36 if b1957 :: outcome-dependent phase
+25901 CCX q18 q13 q36 if b1957 :: outcome-dependent phase
+25942 CCX q14 q9 q34 if b1987 :: outcome-dependent phase
+25948 CCX q15 q10 q36 if b1987 :: outcome-dependent phase
+25954 CCX q16 q11 q35 if b1987 :: outcome-dependent phase
+25993 CCX q19 q26 q34 if b1983 :: outcome-dependent phase
+26033 CCX q14 q9 q34 if b1995 :: outcome-dependent phase
+26039 CCX q15 q10 q36 if b1995 :: outcome-dependent phase
+26045 CCX q16 q11 q35 if b1995 :: outcome-dependent phase
+26084 CCX q19 q26 q36 if b1951 :: outcome-dependent phase
+26107 CCX q20 q30 q34 if b1951 :: outcome-dependent phase
+26131 CCX q21 q24 q36 if b2003 :: outcome-dependent phase
+26162 CCX q14 q9 q36 if b2003 :: outcome-dependent phase
+26203 CCX q15 q10 q34 if b2013 :: outcome-dependent phase
+26209 CCX q16 q11 q35 if b2013 :: outcome-dependent phase
+26248 CCX q18 q13 q34 if b2010 :: outcome-dependent phase
+26257 CCZ q19 q26 q30 if b2010 :: outcome-dependent phase
+26294 CCX q15 q10 q34 if b2021 :: outcome-dependent phase
+26300 CCX q16 q11 q35 if b2021 :: outcome-dependent phase
+26339 CCX q21 q24 q36 if b2004 :: outcome-dependent phase
+26370 CCX q14 q9 q36 if b2004 :: outcome-dependent phase
+26392 CCX q18 q13 q34 if b2030 :: outcome-dependent phase
+26432 CCX q15 q10 q34 if b2035 :: outcome-dependent phase
+26438 CCX q16 q11 q35 if b2035 :: outcome-dependent phase
+26477 CCX q18 q13 q34 if b2031 :: outcome-dependent phase
+26492 CCZ q19 q26 q30 if b2031 :: outcome-dependent phase
+26529 CCX q15 q10 q34 if b2043 :: outcome-dependent phase
+26535 CCX q16 q11 q35 if b2043 :: outcome-dependent phase
+26696 CCX q21 q27 q36 if b2048 :: outcome-dependent phase
+26878 CCX q18 q26 q35 if b2053 :: FAIL unrepairable diff at HMR b2065 (op 26936)
+26901 CCX q19 q30 q36 if b2053 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+26929 CCX q20 q24 q27 if b2053 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+26706 CCX q17 q16 q35 if b2048 :: outcome-dependent phase
+26714 CCX q27 q16 q22 if b2048 :: outcome-dependent phase
+26964 CCX q14 q10 q36 if b2071 :: outcome-dependent phase
+26970 CCX q15 q11 q35 if b2071 :: outcome-dependent phase
+27000 CCX q17 q13 q36 if b2068 :: outcome-dependent phase
+27031 CCX q14 q10 q36 if b2077 :: outcome-dependent phase
+27037 CCX q15 q11 q35 if b2077 :: outcome-dependent phase
+27137 CCX q18 q26 q36 if b2052 :: outcome-dependent phase
+27161 CCX q19 q30 q35 if b2088 :: outcome-dependent phase
+27184 CCX q20 q24 q36 if b2088 :: outcome-dependent phase
+27238 CCX q14 q10 q36 if b2100 :: outcome-dependent phase
+27250 CCX q16 q12 q22 if b2100 :: outcome-dependent phase
+27244 CCX q15 q11 q35 if b2100 :: outcome-dependent phase
+27289 CCX q18 q26 q36 if b2097 :: outcome-dependent phase
+27320 CCX q14 q10 q36 if b2107 :: outcome-dependent phase
+27332 CCX q16 q12 q22 if b2107 :: outcome-dependent phase
+27326 CCX q15 q11 q35 if b2107 :: outcome-dependent phase
+27371 CCX q19 q30 q35 if b2089 :: outcome-dependent phase
+27394 CCX q20 q24 q36 if b2089 :: outcome-dependent phase
+27428 CCX q14 q10 q36 if b2089 :: outcome-dependent phase
+27469 CCX q15 q11 q35 if b2121 :: outcome-dependent phase
+27475 CCX q16 q12 q22 if b2121 :: outcome-dependent phase
+27514 CCX q18 q26 q35 if b2118 :: outcome-dependent phase
+27554 CCX q15 q11 q35 if b2129 :: outcome-dependent phase
+27560 CCX q16 q12 q22 if b2129 :: outcome-dependent phase
+27647 CCX q16 q27 q34 if b2134 :: outcome-dependent phase
+27815 CCX q17 q26 q22 if b2138 :: FAIL unrepairable diff at HMR b2148 (op 27873)
+27838 CCX q18 q30 q34 if b2138 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+27659 CCX q34 q17 q35 if b2134 :: outcome-dependent phase
+27866 CCX q19 q24 q27 if b2138 :: FAIL unrepairable diff at HMR b2191 (op 28307)
+27676 CCZ q16 q18 q36 if b2134 :: outcome-dependent phase
+27901 CCX q14 q11 q34 if b2154 :: outcome-dependent phase
+27922 CCX q16 q13 q34 if b2151 :: outcome-dependent phase
+27953 CCX q14 q11 q34 if b2159 :: outcome-dependent phase
+28030 CCX q17 q26 q34 if b2137 :: outcome-dependent phase
+28044 CCX q18 q30 q35 if b2137 :: outcome-dependent phase
+28067 CCX q19 q24 q34 if b2137 :: outcome-dependent phase
+28121 CCX q14 q11 q34 if b2177 :: outcome-dependent phase
+28127 CCX q15 q12 q35 if b2177 :: outcome-dependent phase
+28157 CCX q17 q26 q34 if b2174 :: outcome-dependent phase
+28188 CCX q14 q11 q34 if b2183 :: outcome-dependent phase
+28194 CCX q15 q12 q35 if b2183 :: outcome-dependent phase
+28246 CCX q18 q34 q36 if b2186 :: outcome-dependent phase
+28333 CCX q16 q26 q35 :: FAIL unrepairable diff at HMR b2367 (op 28363)
+28357 Z_POW q18 0.25 if b2190 :: ERR IndexError('tuple index out of range')
+28358 Z_POW q24 0.25 if b2190 :: ERR IndexError('tuple index out of range')
+28342 CCX q17 q30 q22 :: FAIL unrepairable diff at HMR b2371 (op 28541)
+28359 Z_POW q22 0.25 if b2190 :: ERR IndexError('tuple index out of range')
+28252 CCX q36 q17 q35 if b2186 :: outcome-dependent phase
+28362 Z_POW q24 1.75 if b2190 :: ERR IndexError('tuple index out of range')
+28255 CCX q35 q27 q22 if b2186 :: outcome-dependent phase
+28430 CCX q15 q17 q27 if b2194 :: outcome-dependent phase
+28470 CCX q15 q17 q27 if b2196 :: outcome-dependent phase
+28480 CCX q18 q20 q34 if b2195 :: outcome-dependent phase
+28483 CCX q19 q21 q36 if b2195 :: outcome-dependent phase
+28487 CCX q34 q27 q35 if b2195 :: outcome-dependent phase
+28489 CCZ q35 q36 q17 if b2195 :: outcome-dependent phase
+29046 CCX q22 q23 q36 if b295 :: outcome-dependent phase
+29062 CCX q27 q25 q36 if b292 :: outcome-dependent phase
+29092 CCX q22 q23 q36 if b300 :: outcome-dependent phase
+29257 CCX q22 q23 q36 if b321 :: outcome-dependent phase
+29273 CCX q27 q25 q36 if b318 :: outcome-dependent phase
+29303 CCX q22 q23 q36 if b326 :: outcome-dependent phase
+29319 CCX q30 q1 q36 if b315 :: outcome-dependent phase
+29359 CCX q22 q23 q36 if b334 :: outcome-dependent phase
+29375 CCX q27 q25 q36 if b331 :: outcome-dependent phase
+29405 CCX q22 q23 q36 if b339 :: outcome-dependent phase
+32929 CCX q4 q13 q30 :: FAIL unrepairable diff at HMR b2551 (op 32980)
+32871 CCX q19 q31 q36 if b2203 :: outcome-dependent phase
+33037 CCX q19 q25 q35 if b2204 :: outcome-dependent phase
+33059 CCX q17 q24 q36 if b2205 :: outcome-dependent phase
+33237 CCX q19 q0 q35 if b2206 :: outcome-dependent phase
+33327 CCX q6 q11 q30 :: FAIL unrepairable diff at HMR b2569 (op 33371)
+33259 CCX q16 q24 q22 if b2207 :: outcome-dependent phase
+33265 CCX q17 q31 q35 if b2207 :: outcome-dependent phase
+33469 CCX q19 q1 q35 if b2208 :: outcome-dependent phase
+33491 CCX q16 q31 q36 if b2209 :: outcome-dependent phase
+33576 CCX q7 q10 q30 :: FAIL unrepairable diff at HMR b2580 (op 33631)
+33597 CCX q12 q26 q27 :: FAIL unrepairable diff at HMR b2580 (op 33631)
+33497 CCX q17 q25 q35 if b2209 :: outcome-dependent phase
+33528 CCX q14 q29 q22 if b2210 :: outcome-dependent phase
+33736 CCX q19 q2 q36 if b2211 :: outcome-dependent phase
+33758 CCX q16 q25 q34 if b2212 :: outcome-dependent phase
+33764 CCX q17 q0 q36 if b2212 :: outcome-dependent phase
+33795 CCX q13 q29 q35 if b2213 :: outcome-dependent phase
+33801 CCX q14 q24 q34 if b2213 :: outcome-dependent phase
+34032 CCX q19 q3 q36 if b2214 :: outcome-dependent phase
+34054 CCX q16 q0 q22 if b2215 :: outcome-dependent phase
+34060 CCX q17 q1 q36 if b2215 :: outcome-dependent phase
+36582 CCX q3 q2 q22 if b2217 :: outcome-dependent phase
+36593 CCX q5 q4 q22 if b2218 :: outcome-dependent phase
+36604 CCX q7 q6 q22 if b2219 :: outcome-dependent phase
+36615 CCX q9 q8 q22 if b2220 :: outcome-dependent phase
+36626 CCX q11 q10 q22 if b2221 :: outcome-dependent phase
+36637 CCX q13 q12 q22 if b2222 :: outcome-dependent phase
+36648 CCX q15 q14 q22 if b2223 :: outcome-dependent phase
+36659 CCX q17 q16 q22 if b2224 :: outcome-dependent phase
+36670 CCX q19 q18 q22 if b2225 :: outcome-dependent phase

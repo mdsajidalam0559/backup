@@ -1,0 +1,20 @@
+{
+ "k": 1,
+ "products": 218,
+ "toffoli": 286,
+ "qubits": 119,
+ "num_addresses": 1108,
+ "selection_qubits": 11,
+ "high_cache": 62,
+ "low_computes": 6,
+ "relations": 0,
+ "sum_cuts": 89,
+ "proof_toffoli": 286,
+ "proofs": [
+  "previous_to_current",
+  "current_to_previous"
+ ],
+ "kmx_sha256": "e7a5a367d1f881ef9f75b4be48f7a951662c0045f4cb5e98714bcc0859fd7661",
+ "match_emit_prove_seconds": 2.7,
+ "seconds": 813.5
+}

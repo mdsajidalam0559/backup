@@ -1,0 +1,13 @@
+[{"stream_name":"stdout","time":9.513469181,"data":"{\"col\": \"c6_2\", \"nbases\": 32, \"base_sec\": 0.06497359275817871, \"trials\": 67470, \"gpu_sec\": 2.819957971572876, \"rate\": 23925.888499099703, \"groups\": 924, \"valid_of_30\": 30, \"stats\": [65868, 1602, 0, 73845, 5750080, 924, 0, 0]}\n"}
+,{"stream_name":"stdout","time":25.788169476,"data":"{\"col\": \"c6_2\", \"nbases\": 256, \"base_sec\": 0.5231707096099854, \"trials\": 539826, \"gpu_sec\": 15.260823965072632, \"rate\": 35373.319372236845, \"groups\": 838843, \"valid_of_30\": 30, \"stats\": [530255, 9571, 0, 546114, 41787840, 109342098, 0, 0]}\n"}
+,{"stream_name":"stdout","time":35.19062493,"data":"cpu trial rate 1783.5923671447874\n"}
+,{"stream_name":"stdout","time":37.666687223,"data":"{\"col\": \"c9_2\", \"nbases\": 32, \"base_sec\": 0.06464505195617676, \"trials\": 67600, \"gpu_sec\": 1.7229275703430176, \"rate\": 39235.5437126945, \"groups\": 865, \"valid_of_30\": 30, \"stats\": [65381, 2219, 0, 55197, 6627192, 865, 0, 0]}\n"}
+,{"stream_name":"stdout","time":49.77590045,"data":"{\"col\": \"c9_2\", \"nbases\": 256, \"base_sec\": 0.5216879844665527, \"trials\": 539435, \"gpu_sec\": 11.082394123077393, \"rate\": 48674.9518208082, \"groups\": 5909, \"valid_of_30\": 30, \"stats\": [523973, 15462, 0, 368847, 42528104, 5909, 0, 0]}\n"}
+,{"stream_name":"stdout","time":54.987252669,"data":"cpu trial rate 3205.4742111479063\n"}
+,{"stream_name":"stderr","time":58.712495427,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":58.712521765,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":59.009447437,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":59.009477651,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":60.951417299,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":62.041101289,"data":"[NbConvertApp] Writing 579367 bytes to __results__.html\n"}
+]

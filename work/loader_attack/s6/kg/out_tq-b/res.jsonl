@@ -1,0 +1,10 @@
+{"kind": "sat", "dims": [8, 4, 20], "T": "random", "seed": 0, "N": 14, "phi": true, "tlimit": 2400, "i": 0, "dimC": 20, "vars": 15208, "res": true, "valid": true, "indep": true, "sec": 87.2}
+{"kind": "sat", "dims": [8, 4, 20], "T": "random", "seed": 0, "N": 13, "phi": true, "tlimit": 2400, "i": 2, "dimC": 20, "vars": 14180, "res": null, "sec": 2426.6}
+{"kind": "sat", "dims": [8, 4, 20], "T": "random", "seed": 0, "N": 13, "phi": false, "tlimit": 2400, "i": 3, "dimC": 20, "vars": 12256, "res": null, "sec": 2427.0}
+{"kind": "sat", "dims": [8, 4, 20], "T": "random", "seed": 0, "N": 14, "phi": false, "tlimit": 2400, "i": 1, "dimC": 20, "vars": 13192, "res": null, "sec": 2427.5}
+{"kind": "sat", "dims": [8, 4, 20], "T": "planted", "Np": 12, "seed": 0, "N": 12, "phi": true, "tlimit": 2400, "i": 4, "dimC": 20, "vars": 12944, "res": null, "sec": 2426.4}
+{"kind": "sat", "dims": [8, 4, 20], "T": "planted", "Np": 11, "seed": 0, "N": 11, "phi": true, "tlimit": 2400, "i": 6, "dimC": 20, "vars": 11548, "res": null, "sec": 2424.5}
+{"kind": "sat", "dims": [8, 4, 20], "T": "planted", "Np": 12, "seed": 0, "N": 12, "phi": false, "tlimit": 2400, "i": 5, "dimC": 20, "vars": 11312, "res": null, "sec": 2425.8}
+{"kind": "sat", "dims": [8, 4, 20], "T": "planted", "Np": 11, "seed": 0, "N": 11, "phi": false, "tlimit": 2400, "i": 7, "dimC": 20, "vars": 10360, "res": null, "sec": 2425.0}
+{"kind": "sat", "dims": [10, 4, 24], "T": "random", "seed": 0, "N": 17, "phi": true, "tlimit": 2400, "i": 8, "dimC": 24, "vars": 26206, "res": null, "sec": 2425.3}
+{"kind": "sat", "dims": [10, 4, 24], "T": "random", "seed": 0, "N": 17, "phi": false, "tlimit": 2400, "i": 9, "dimC": 24, "vars": 22466, "res": null, "sec": 2416.3}

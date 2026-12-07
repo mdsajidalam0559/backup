@@ -1,0 +1,14 @@
+chunk 0 0s
+base min margin 53936452 worst ratio 0.9989875177643798 x 3878
+  it 0 active 20000 LP 1.826838e+09 exact -4.875561e+10 viol 303
+  it 1 active 20303 LP 1.826838e+09 exact -7.853436e+09 viol 31
+  it 2 active 20334 LP 1.826838e+09 exact -1.222796e+10 viol 2
+  it 3 active 20336 LP 1.826838e+09 exact -1.189773e+09 viol 3
+  it 4 active 20338 LP 1.826838e+09 exact 1.826838e+09 viol 0
+LP full: min margin 1826837509 LP bound 1.826838e+09 ratio 33.87018317408049 T saved 93.914
+saved
+removal tests (angle -> nearest multiple of 1/4 half-turn); dToffEq = change in rotation+T cost / 4
+ rot 0 -> 7/4: infeasible (min -1824785107261809653)
+ rot 0 -> 2: margin 1067496574 dToffEq -3.179
+ rot 1 -> 0: infeasible (min -15056440774)
+ rot 1 -> 1/4: infeasible (min -1904665932348008090)

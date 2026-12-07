@@ -1,0 +1,3 @@
+k6 parts [[0, 11, 2], [1, 5, 4], [3, 8, 12], [7, 14, 9], [6, 10, 13]] F [14, 14, 15, 15, 24] full [36, 36, 37, 37, 37] (product bound 171)
+   seed 1: start 141 -> LS 147 (products 189; 336s)
+COMPILED {"k": 6, "products": 189, "toffoli": 257, "qubits": 119, "num_addresses": 1108, "selection_qubits": 11, "high_cache": 62, "low_computes": 6, "relations": 6, "sum_cuts": 147, "proof_toffoli": 257, "proofs": ["previous_to_current", "current_to_previous"], "kmx_sha256": "768898b75b361fb83003554443aa4773d602ad5a85bba379b787f1eca5981a0c", "match_emit_prove_seconds": 8.5, "seconds": 351.2}

@@ -1,0 +1,4 @@
+base min_margin 36584657
+iter 0: active 20000  LP t 3.658466e+07  true min 3.658466e+07  violators 7
+iter 1: active 20000  LP t 3.658466e+07  true min 3.658466e+07  violators 0
+RESULT base 36584657 new 36584657 ratio 1.0 eps0 1.8880574198146154e-13 eps1 1.8880574198146154e-13 T saved 0.0 Toffoli-eq saved 0.0

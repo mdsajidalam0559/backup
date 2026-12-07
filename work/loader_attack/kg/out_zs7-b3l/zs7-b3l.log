@@ -1,0 +1,11 @@
+[{"stream_name":"stdout","time":39001.861302698,"data":"{'tag': 'C_k3_b3_a13_s11', 'good': 43, 'nprod': 40, 'half': True, 'rank': 81, 'rank_all': 83, 'target': 83}\n"}
+,{"stream_name":"stdout","time":39001.861476428,"data":"{'tag': 'C_k3_b3_a13_s10', 'good': 44, 'nprod': 41, 'half': True, 'rank': 83, 'rank_all': 83, 'target': 83}\n"}
+,{"stream_name":"stdout","time":39001.861716441,"data":"{'tag': 'C_k3_b3_a13_s12', 'good': 43, 'nprod': 41, 'half': True, 'rank': 83, 'rank_all': 83, 'target': 83}\n"}
+,{"stream_name":"stdout","time":39001.864498885,"data":"{'tag': 'C_k3_b3_a13_s13', 'good': 39, 'nprod': 39, 'half': True, 'rank': 79, 'rank_all': 83, 'target': 83}\n"}
+,{"stream_name":"stderr","time":39005.26702446,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":39005.267066328,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":39005.709251514,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":39005.709411222,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":39007.990302821,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":39009.530108468,"data":"[NbConvertApp] Writing 345054 bytes to __results__.html\n"}
+]

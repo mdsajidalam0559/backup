@@ -1,0 +1,299 @@
+0 6 q46 a4 H a5 H -> H tgtold 0
+1 8 q47 a4 H a6 H -> H tgtold 0
+2 9 q48 a5 H a6 H -> H tgtold 0
+3 11 q49 q46 H a6 H -> H tgtold 0
+4 14 q50 a4 H a7 H -> H tgtold 0
+5 17 q51 a5 H a4 H -> H tgtold 0
+6 19 q52 q46 H a7 H -> H tgtold 0
+7 21 q53 a6 H a7 H -> H tgtold 0
+8 23 q54 q47 H a7 H -> H tgtold 0
+9 25 q55 q48 H a4 H -> H tgtold 0
+10 28 q56 q49 H a7 H -> H tgtold 0
+11 31 q57 a4 H a8 H -> H tgtold 0
+12 34 q58 a5 H a4 H -> H tgtold 0
+13 36 q59 q46 H a8 H -> H tgtold 0
+14 38 q60 a6 H a8 H -> H tgtold 0
+15 41 q61 q47 H a5 H -> H tgtold 0
+16 43 q62 q48 H a8 H -> H tgtold 0
+17 44 q63 q49 H a8 H -> H tgtold 0
+18 46 q64 a7 H a4 H -> H tgtold 0
+19 49 q65 q50 H a6 H -> H tgtold 0
+20 51 q66 q51 H a8 H -> H tgtold 0
+21 52 q67 q52 H a8 H -> H tgtold 0
+22 54 q68 q53 H a4 H -> H tgtold 0
+23 56 q69 q54 H a8 H -> H tgtold 0
+24 57 q70 q55 H a8 H -> H tgtold 0
+25 58 q71 q56 H a8 H -> H tgtold 0
+26 60 q72 a4 H a9 H -> H tgtold 0
+27 62 q73 a5 H a9 H -> H tgtold 0
+28 63 q74 q46 H a9 H -> H tgtold 0
+29 65 q75 a6 H a9 H -> H tgtold 0
+30 67 q76 q47 H a9 H -> H tgtold 0
+31 68 q77 q48 H a9 H -> H tgtold 0
+32 70 q78 q49 H a9 H -> H tgtold 0
+33 72 q79 a7 H a9 H -> H tgtold 0
+34 74 q80 q50 H a5 H -> H tgtold 0
+35 76 q81 q51 H a9 H -> H tgtold 0
+36 77 q82 q52 H a9 H -> H tgtold 0
+37 79 q83 q53 H a4 H -> H tgtold 0
+38 81 q84 q54 H a9 H -> H tgtold 0
+39 83 q85 q55 H a4 H -> H tgtold 0
+40 85 q86 q56 H a9 H -> H tgtold 0
+41 86 q87 a8 H a9 H -> H tgtold 0
+42 87 q88 q57 H a9 H -> H tgtold 0
+43 88 q89 q58 H a9 H -> H tgtold 0
+44 89 q90 q59 H a9 H -> H tgtold 0
+45 90 q91 q60 H a9 H -> H tgtold 0
+46 92 q92 q61 H a5 H -> H tgtold 0
+47 95 q93 q62 H a9 H -> H tgtold 0
+48 98 q94 q63 H a9 H -> H tgtold 0
+49 101 q95 q64 H a4 H -> H tgtold 0
+50 103 q96 q65 H a9 H -> H tgtold 0
+51 104 q97 q66 H a9 H -> H tgtold 0
+52 106 q98 q67 H a6 H -> H tgtold 0
+53 109 q99 q68 H a9 H -> H tgtold 0
+54 111 q100 q69 H a9 H -> H tgtold 0
+55 113 q101 q70 H a4 H -> H tgtold 0
+56 116 q102 a4 H a9 H -> H tgtold 0
+57 119 q103 a4 H a10 H -> H tgtold 0
+58 121 q104 a5 H a10 H -> H tgtold 0
+59 123 q105 q46 H a10 H -> H tgtold 0
+60 125 q106 a6 H a10 H -> H tgtold 0
+61 127 q107 q47 H a5 H -> H tgtold 0
+62 129 q108 q48 H a10 H -> H tgtold 0
+63 130 q109 q49 H a10 H -> H tgtold 0
+64 132 q110 a7 H a4 H -> H tgtold 0
+65 134 q111 q50 H a10 H -> H tgtold 0
+66 136 q112 q51 H a10 H -> H tgtold 0
+67 139 q113 q52 H a10 H -> H tgtold 0
+68 141 q114 a3 L a2 L -> L tgtold 0
+69 142 q115 w2.6 L a0 L -> L tgtold 0
+70 143 q116 w4.6 L a0 L -> L tgtold 0
+71 144 q117 q114 L a0 L -> L tgtold 0
+72 145 q118 q114 L a1 L -> L tgtold 0
+73 146 q119 q118 L a0 L -> L tgtold 0
+74 186 q120 q115 L a4 H -> M1 tgtold 0
+75 256 q121 q115 L a10 H -> M1 tgtold 0
+76 315 q122 q115 L a9 H -> M1 tgtold 0
+77 394 q123 q115 L a4 H -> M1 tgtold 0
+78 488 q124 q118 L a4 H -> M1 tgtold 0
+79 571 q125 q118 L a5 H -> M1 tgtold 0
+80 648 q126 q118 L a7 H -> M1 tgtold 0
+81 711 q127 q118 L q47 H -> M1 tgtold 0
+82 853 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+83 1079 W0.4 a2 M4 a0 M4 -> M6 tgtold M16
+84 1305 W0.2 a1 M4 a0 M4 -> M6 tgtold M16
+85 1538 W0.1 a1 M4 a0 M4 -> M6 tgtold M16
+86 1763 W0.2 a2 M4 a0 M4 -> M6 tgtold M16
+87 1974 W0.1 a2 M4 a1 M4 -> M6 tgtold M16
+88 2182 W0.1 a0 M4 a1 M4 -> M6 tgtold M16
+89 2387 W0.2 a2 M4 a0 M4 -> M6 tgtold M16
+90 2593 W0.3 a0 M4 a1 M4 -> M6 tgtold M16
+91 2810 W0.1 a2 M4 a1 M4 -> M6 tgtold M16
+92 3024 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+93 3240 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+94 3461 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+95 3662 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+96 3860 W0.1 a2 M4 a1 M4 -> M6 tgtold M16
+97 4072 W0.5 a0 M4 a1 M3 -> M6 tgtold M16
+98 4280 W0.2 a0 M4 a5 M4 -> M6 tgtold M16
+99 4482 W0.3 a2 M4 a0 M4 -> M6 tgtold M16
+100 4684 W0.3 a0 M4 a3 M4 -> M6 tgtold M16
+101 4899 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+102 5130 W0.3 a2 M3 a0 M4 -> M6 tgtold M16
+103 5362 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+104 5582 W0.1 a0 M4 a4 M4 -> M6 tgtold M16
+105 5800 W0.2 a0 M4 a1 M4 -> M6 tgtold M16
+106 6017 W0.1 a1 M3 a0 M4 -> M6 tgtold M16
+107 6221 W0.1 a1 M4 a0 M4 -> M5 tgtold M16
+108 6425 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+109 6635 W0.4 a1 M4 a0 M4 -> M6 tgtold M16
+110 6854 W0.1 a1 M4 a7 M4 -> M6 tgtold M16
+111 7070 W0.1 a1 M4 a0 M4 -> M6 tgtold M16
+112 7276 W0.3 a2 M4 a0 M4 -> M6 tgtold M16
+113 7491 W0.2 a2 M3 a0 M4 -> M6 tgtold M16
+114 7707 W0.1 a0 M4 a1 M4 -> M6 tgtold M16
+115 7923 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+116 8140 W1.1 a1 M4 a4 M4 -> M6 tgtold M16
+117 8344 W0.1 a2 M4 a0 M4 -> M6 tgtold M16
+118 8553 W0.1 a0 M4 a5 M4 -> M6 tgtold M16
+119 8762 W0.1 a2 M4 a4 M4 -> M6 tgtold M16
+120 8972 W0.2 a1 M3 a0 M3 -> M5 tgtold M16
+121 9195 W1.3 a2 M4 a0 M4 -> M6 tgtold M16
+122 9401 W1.3 a2 M4 a1 M4 -> M6 tgtold M16
+123 9601 W1.3 a0 M4 a5 M4 -> M6 tgtold M16
+124 9818 W2.3 a2 M4 a0 M4 -> M6 tgtold M16
+125 10033 W1.4 a2 M4 a0 M4 -> M6 tgtold M16
+126 10242 W1.3 a1 M4 a0 M4 -> M6 tgtold M16
+127 10464 W1.4 a1 M3 a0 M4 -> M6 tgtold M16
+128 10678 W1.3 a1 M4 a0 M3 -> M6 tgtold M16
+129 10878 W1.4 a2 M3 a0 M4 -> M6 tgtold M16
+130 11081 W1.5 a0 M4 a3 M4 -> M6 tgtold M16
+131 11292 W1.4 a1 M4 a0 M4 -> M6 tgtold M16
+132 11506 W1.5 a1 M4 a0 M4 -> M6 tgtold M16
+133 11719 W1.3 a0 M4 a1 M4 -> M6 tgtold M16
+134 11930 W1.3 a2 M4 a0 M4 -> M6 tgtold M16
+135 12134 W1.3 a1 M4 a3 M4 -> M6 tgtold M16
+136 12348 W1.3 a2 M4 a1 M4 -> M6 tgtold M16
+137 12565 W1.5 a1 M4 a0 M4 -> M6 tgtold M16
+138 12784 W1.3 a1 M4 a0 M4 -> M6 tgtold M16
+139 12999 W1.4 a2 M4 a1 M4 -> M6 tgtold M16
+140 13214 W1.3 a2 M3 a0 M4 -> M6 tgtold M16
+141 13439 W1.4 a2 M4 a0 M4 -> M6 tgtold M16
+142 13645 W1.3 a2 M4 a1 M4 -> M6 tgtold M16
+143 13836 W1.4 a2 M4 a0 M4 -> M6 tgtold M16
+144 14046 W1.4 a2 M4 a0 M4 -> M6 tgtold M16
+145 14275 W1.4 a2 M4 a1 M3 -> M6 tgtold M16
+146 14502 W1.3 a2 M4 a0 M4 -> M6 tgtold M16
+147 14726 W2.3 a2 M4 a0 M4 -> M6 tgtold M16
+148 14957 W2.1 a0 M4 a3 M4 -> M6 tgtold M16
+149 15186 W1.4 a2 M4 a1 M4 -> M6 tgtold M16
+150 15409 W1.3 a2 M4 a1 M4 -> M6 tgtold M16
+151 15627 W1.3 a2 M4 a0 M4 -> M6 tgtold M16
+152 15836 W1.3 a2 M4 a0 M4 -> M6 tgtold M16
+153 16045 W1.5 a2 M4 a0 M4 -> M6 tgtold M16
+154 16258 W1.4 a0 M4 a1 M4 -> M6 tgtold M16
+155 16464 W2.1 a2 M4 a1 M4 -> M6 tgtold M16
+156 16681 W1.3 a2 M4 a1 M4 -> M5 tgtold M16
+157 16918 W1.3 a2 M3 a0 M4 -> M6 tgtold M16
+158 17141 W1.3 a2 M4 a1 M4 -> M6 tgtold M16
+159 17344 W1.3 a0 M4 a1 M4 -> M6 tgtold M16
+160 17546 W3.3 a1 M4 a3 M4 -> M6 tgtold M16
+161 17746 W3.3 a0 M4 a4 M4 -> M5 tgtold M16
+162 17961 W2.5 a3 M4 a0 M4 -> M6 tgtold M16
+163 18179 W3.1 a0 M4 a6 M4 -> M6 tgtold M16
+164 18381 W2.5 a0 M4 a7 M4 -> M5 tgtold M16
+165 18568 W2.5 a1 M4 a0 M2 -> M6 tgtold M16
+166 18754 W2.5 a1 M3 a0 M4 -> M6 tgtold M16
+167 18956 W3.1 a0 M4 a4 M4 -> M6 tgtold M16
+168 19167 W3.1 a0 M4 a4 M4 -> M6 tgtold M16
+169 19365 W3.2 a0 M4 a5 M4 -> M6 tgtold M16
+170 19564 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+171 19778 W3.1 a1 M4 a0 M4 -> M6 tgtold M16
+172 19974 W2.5 a0 M4 a6 M4 -> M6 tgtold M16
+173 20175 W3.1 a1 M4 a6 M4 -> M6 tgtold M16
+174 20380 W3.3 a6 M4 a0 M3 -> M6 tgtold M16
+175 20583 W3.1 a7 M4 a0 M4 -> M6 tgtold M16
+176 20785 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+177 20977 W3.1 a1 M4 a5 M3 -> M6 tgtold M16
+178 21168 W2.5 a1 M4 a4 M3 -> M6 tgtold M16
+179 21358 W2.5 a3 M4 a0 M4 -> M6 tgtold M16
+180 21553 W3.3 a1 M4 a0 M3 -> M6 tgtold M16
+181 21745 W3.2 a1 M4 a5 M3 -> M6 tgtold M16
+182 21926 W2.5 a7 M3 a3 M4 -> M5 tgtold M16
+183 22124 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+184 22327 W3.1 a3 M4 a0 M3 -> M6 tgtold M16
+185 22523 W3.1 a1 M4 a10 M4 -> M5 tgtold M16
+186 22733 W2.5 a0 M4 a3 M4 -> M6 tgtold M16
+187 22942 W2.5 a3 M4 a0 M4 -> M6 tgtold M16
+188 23139 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+189 23342 W3.2 a1 M4 a0 M4 -> M6 tgtold M16
+190 23545 W3.2 a0 M3 a3 M4 -> M5 tgtold M16
+191 23738 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+192 23925 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+193 24109 W4.2 a1 M4 a0 M3 -> M6 tgtold M16
+194 24301 W3.1 a0 M4 a6 M4 -> M5 tgtold M16
+195 24503 W3.1 a1 M4 a0 M3 -> M5 tgtold M16
+196 24714 W3.3 a1 M4 a0 M4 -> M6 tgtold M16
+197 24925 W2.5 a1 M4 a7 M4 -> M6 tgtold M16
+198 25145 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+199 25362 W3.2 a4 M3 a0 M4 -> M6 tgtold M16
+200 25577 W3.1 a5 M4 a0 M4 -> M6 tgtold M16
+201 25790 W2.5 a0 M4 a4 M4 -> M5 tgtold M16
+202 25989 W2.5 a0 M3 a4 M4 -> M6 tgtold M16
+203 26184 W3.1 a1 M4 a0 M4 -> M5 tgtold M16
+204 26382 W3.2 a1 M4 a0 M4 -> M5 tgtold M16
+205 26591 W3.1 a3 M4 a0 M4 -> M6 tgtold M16
+206 26813 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+207 27026 W2.5 a1 M4 a0 M4 -> M6 tgtold M16
+208 27222 W3.1 a1 M4 a0 M4 -> M6 tgtold M16
+209 27423 W2.5 a8 M4 a0 M4 -> M6 tgtold M16
+210 27621 W2.5 a0 M4 a3 M4 -> M6 tgtold M16
+211 27808 W2.5 a0 M4 a3 M3 -> M6 tgtold M16
+212 27995 W2.5 a0 M4 a4 M3 -> M6 tgtold M16
+213 28182 W0.2 a4 M2 a5 M2 -> M3 tgtold M16
+214 28353 W0.3 a4 M2 a6 M2 -> M3 tgtold M16
+215 28514 W2.2 a6 M2 a5 M2 -> M3 tgtold M16
+216 28696 W0.1 a4 M2 a6 M2 -> M3 tgtold M16
+   HMR [127, 0] 30249
+   HMR [126, 0] 30313
+   HMR [125, 0] 30391
+   HMR [124, 0] 30475
+   HMR [123, 0] 30570
+   HMR [122, 0] 30650
+   HMR [121, 0] 30710
+   HMR [120, 0] 30781
+   HMR [119, 0] 30822
+   HMR [118, 0] 30824
+   HMR [117, 0] 30826
+   HMR [116, 0] 30828
+   HMR [115, 0] 30830
+   HMR [114, 0] 30832
+   HMR [113, 0] 30835
+   HMR [112, 0] 30839
+   HMR [111, 0] 30842
+   HMR [110, 0] 30845
+   HMR [109, 0] 30848
+   HMR [108, 0] 30850
+   HMR [107, 0] 30853
+   HMR [106, 0] 30856
+   HMR [105, 0] 30859
+   HMR [104, 0] 30862
+   HMR [103, 0] 30865
+   HMR [102, 0] 30869
+   HMR [101, 0] 30873
+   HMR [100, 0] 30876
+   HMR [99, 0] 30879
+   HMR [98, 0] 30883
+   HMR [97, 0] 30886
+   HMR [96, 0] 30888
+   HMR [95, 0] 30891
+   HMR [94, 0] 30895
+   HMR [93, 0] 30899
+   HMR [92, 0] 30903
+   HMR [91, 0] 30906
+   HMR [90, 0] 30908
+   HMR [89, 0] 30910
+   HMR [88, 0] 30912
+   HMR [87, 0] 30914
+   HMR [86, 0] 30916
+   HMR [85, 0] 30919
+   HMR [84, 0] 30922
+   HMR [83, 0] 30925
+   HMR [82, 0] 30928
+   HMR [81, 0] 30930
+   HMR [80, 0] 30933
+   HMR [79, 0] 30936
+   HMR [78, 0] 30939
+   HMR [77, 0] 30942
+   HMR [76, 0] 30944
+   HMR [75, 0] 30947
+   HMR [74, 0] 30950
+   HMR [73, 0] 30952
+   HMR [72, 0] 30955
+   HMR [71, 0] 30958
+   HMR [70, 0] 30960
+   HMR [69, 0] 30962
+   HMR [68, 0] 30965
+   HMR [67, 0] 30968
+   HMR [66, 0] 30970
+   HMR [65, 0] 30973
+   HMR [64, 0] 30977
+   HMR [63, 0] 30980
+   HMR [62, 0] 30982
+   HMR [61, 0] 30985
+   HMR [60, 0] 30989
+   HMR [59, 0] 30992
+   HMR [58, 0] 30995
+   HMR [57, 0] 30999
+   HMR [56, 0] 31003
+   HMR [55, 0] 31007
+   HMR [54, 0] 31010
+   HMR [53, 0] 31013
+   HMR [52, 0] 31016
+   HMR [51, 0] 31019
+   HMR [50, 0] 31023
+   HMR [49, 0] 31027
+   HMR [48, 0] 31030
+   HMR [47, 0] 31032
+   HMR [46, 0] 31035

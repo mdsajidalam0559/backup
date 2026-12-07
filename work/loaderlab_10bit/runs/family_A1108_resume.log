@@ -1,0 +1,6 @@
+table standin/standin_A1108.npz rows 1108 -> /home/sajid/Work/google_quantum_ai/work/loaderlab_10bit/runs/family_A1108; jobs 5
+  k= 2: 290 Toffolis, 119 qubits, products 222, proved both directions (722s)
+Toffolis per loader [296, 289, 290, 288, 260, 260, 257, 259, 256, 261, 260, 260, 255, 255, 254] per pass 4000
+qubits per loader   [124, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119] max 124 (cap 128)
+official family check PASS executed Toffolis/pass 4000.0 angles temporary qubits 73 T_total 14634.0 Q_total 427 loader width binds Q: False
+total 735s (compile 722s, checks 13s)

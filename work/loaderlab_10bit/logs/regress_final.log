@@ -1,0 +1,8 @@
+k8 parts [[0, 4, 5], [1, 14, 9], [3, 12, 8], [7, 6, 10], [2, 13, 11]] F [12, 13, 13, 14, 19] full [29, 29, 30, 30, 29]
+   top-down: start 139 -> LS 141 (products 192)
+k8 parts [[0, 4, 5], [1, 8, 14], [3, 13, 2], [7, 9, 6], [11, 12, 10]] F [12, 13, 13, 13, 20] full [29, 29, 29, 30, 30]
+   top-down: start 141 -> LS 141 (products 192)
+k8 parts [[0, 9, 5], [1, 6, 11], [3, 10, 12], [7, 4, 2], [8, 13, 14]] F [12, 13, 14, 12, 20] full [29, 29, 30, 29, 30]
+   top-down: start 141 -> LS 141 (products 192)
+COMPILED {"k": 8, "products": 192, "toffoli": 267, "qubits": 126, "num_addresses": 1220, "selection_qubits": 11, "high_cache": 69, "low_computes": 6, "sum_cuts": 141, "proof_toffoli": 267, "proof_hmr": 75, "kmx_sha256": "7a913ca3c266842d39415ed9832c9b31e5e407e494fcb1a83b4d8b1aebd9f6da", "match_seconds": 2.9}
+RESULT {"k": 8, "products": 192, "toffoli": 267, "qubits": 126, "num_addresses": 1220, "selection_qubits": 11, "high_cache": 69, "low_computes": 6, "sum_cuts": 141, "proof_toffoli": 267, "proof_hmr": 75, "kmx_sha256": "7a913ca3c266842d39415ed9832c9b31e5e407e494fcb1a83b4d8b1aebd9f6da", "match_seconds": 2.9} 428 s

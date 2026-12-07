@@ -1,0 +1,11 @@
+(
+[dict(kind='greedy',dims=(8,4,20),T='random',seed=s) for s in range(10)]+
+[dict(kind='greedy',dims=(10,4,24),T='random',seed=s) for s in range(10)]+
+[dict(kind='greedy',dims=(12,5,40),T='random',seed=s) for s in range(6)]+
+[dict(kind='greedy',dims=(16,5,52),T='random',seed=s) for s in range(4)]+
+[dict(kind='greedy',dims=(20,6,90),T='random',seed=s) for s in range(2)]+
+[dict(kind='greedy',dims=(8,4,20),T='planted',Np=n,seed=s) for n in (11,12) for s in range(5)]+
+[dict(kind='greedy',dims=(10,4,24),T='planted',Np=n,seed=s) for n in (14,15) for s in range(4)]+
+[dict(kind='greedy',dims=(12,5,40),T='planted',Np=n,seed=s) for n in (23,24) for s in range(3)]+
+[dict(kind='greedy',dims=(16,5,52),T='planted',Np=n,seed=s) for n in (32,33) for s in range(2)]
+)

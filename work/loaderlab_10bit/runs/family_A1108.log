@@ -1,0 +1,32 @@
+table standin/standin_A1108.npz rows 1108 -> /home/sajid/Work/google_quantum_ai/work/loaderlab_10bit/runs/family_A1108; jobs 5
+  k= 3: 288 Toffolis, 119 qubits, products 220, proved both directions (420s)
+  k= 4: 260 Toffolis, 119 qubits, products 192, proved both directions (421s)
+  k= 1: 289 Toffolis, 119 qubits, products 221, proved both directions (458s)
+  k= 0: 296 Toffolis, 124 qubits, products 223, proved both directions (550s)
+  k= 6: 257 Toffolis, 119 qubits, products 189, proved both directions (351s)
+  k= 5: 260 Toffolis, 119 qubits, products 192, proved both directions (392s)
+  k= 7: 259 Toffolis, 119 qubits, products 191, proved both directions (390s)
+  k= 8: 256 Toffolis, 119 qubits, products 188, proved both directions (330s)
+  k= 9: 261 Toffolis, 119 qubits, products 193, proved both directions (462s)
+  k=12: 255 Toffolis, 119 qubits, products 187, proved both directions (284s)
+  k=11: 260 Toffolis, 119 qubits, products 192, proved both directions (371s)
+  k=10: 260 Toffolis, 119 qubits, products 192, proved both directions (412s)
+  k=13: 255 Toffolis, 119 qubits, products 187, proved both directions (313s)
+  k=14: 254 Toffolis, 119 qubits, products 186, proved both directions (218s)
+Traceback (most recent call last):
+  File "/home/sajid/Work/google_quantum_ai/work/loaderlab_10bit/build_family.py", line 115, in <module>
+    if __name__ == '__main__':
+                 ^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/work/loaderlab_10bit/build_family.py", line 84, in main
+    futs = {k: ex.submit(compile_worker, words_npz, k, out, a) for k in order}
+                  ^^^^^^^^^^
+  File "/home/sajid/Work/google_quantum_ai/.mamba313/lib/python3.13/concurrent/futures/_base.py", line 460, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/sajid/Work/google_quantum_ai/.mamba313/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+  File "/home/sajid/Work/google_quantum_ai/.mamba313/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/sajid/Work/google_quantum_ai/work/loaderlab_10bit/build_family.py", line 51, in compile_worker
+    raise RuntimeError(f'k={k} failed (exit {p.returncode}); see {outdir}/angle_k_{k}.log')
+RuntimeError: k=2 failed (exit 1); see /home/sajid/Work/google_quantum_ai/work/loaderlab_10bit/runs/family_A1108/angle_k_2.log

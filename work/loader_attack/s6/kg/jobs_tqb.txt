@@ -1,0 +1,5 @@
+(
+[dict(kind='sat',dims=(8,4,20),T='random',seed=0,N=n,phi=p,tlimit=2400) for n in (14,13) for p in (True,False)]+
+[dict(kind='sat',dims=(8,4,20),T='planted',Np=n,seed=0,N=n,phi=p,tlimit=2400) for n in (12,11) for p in (True,False)]+
+[dict(kind='sat',dims=(10,4,24),T='random',seed=0,N=17,phi=p,tlimit=2400) for p in (True,False)]
+)

@@ -1,0 +1,62 @@
+[      6s] seed (8,214,44) after weight sweeps: 2717.465 mHa
+[      6s] STAGE grow_start shape (8,214,44) exact err 2717.465 mHa  (total evals 0)
+/home/sajid/Work/google_quantum_ai/work/optlab_grow/grow_prune.py:196: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  l = float(o.step(closure))
+[     79s]   grow evals=262 err~207.013
+[    151s]   grow evals=519 err~118.241
+[    224s]   grow evals=777 err~90.105
+[    298s]   grow evals=1035 err~75.556
+[    367s]   grow evals=1296 err~66.341
+[    440s]   grow evals=1556 err~59.912
+[    510s]   grow evals=1818 err~55.131
+[    582s]   grow evals=2082 err~51.372
+[    651s]   grow evals=2344 err~48.363
+[    718s]   grow evals=2604 err~45.865
+[    788s]   grow evals=2866 err~43.771
+[    818s] STAGE grown shape (8,214,44) exact err 42.644 mHa  (total evals 2971)
+[    820s] shrink 1/8 -> (8,205,44): after prune 50.738, after sweeps 49.423 mHa
+[    892s]   stage1 evals=260 err~42.495
+[    932s] STAGE shrink1 shape (8,205,44) exact err 41.631 mHa  (total evals 3388)
+[    934s] shrink 2/8 -> (8,196,44): after prune 72.264, after sweeps 63.908 mHa
+[    998s]   stage2 evals=261 err~42.551
+[   1049s] STAGE shrink2 shape (8,196,44) exact err 41.560 mHa  (total evals 3855)
+[   1050s] shrink 3/8 -> (8,187,44): after prune 99.817, after sweeps 83.803 mHa
+[   1124s]   stage3 evals=260 err~43.292
+[   1171s] STAGE shrink3 shape (8,187,44) exact err 42.289 mHa  (total evals 4271)
+[   1174s] shrink 4/8 -> (8,178,44): after prune 131.846, after sweeps 102.306 mHa
+[   1240s]   stage4 evals=210 err~45.963
+[   1299s] STAGE shrink4 shape (8,178,44) exact err 43.621 mHa  (total evals 4689)
+[   1301s] shrink 5/8 -> (8,169,44): after prune 190.130, after sweeps 139.569 mHa
+[   1361s]   stage5 evals=158 err~51.490
+[   1422s]   stage5 evals=313 err~47.390
+[   1423s] STAGE shrink5 shape (8,169,44) exact err 46.774 mHa  (total evals 5002)
+[   1426s] shrink 6/8 -> (8,160,44): after prune 233.029, after sweeps 164.176 mHa
+[   1503s]   stage6 evals=209 err~53.817
+[   1543s] STAGE shrink6 shape (8,160,44) exact err 50.317 mHa  (total evals 5315)
+[   1546s] shrink 7/8 -> (8,151,44): after prune 300.137, after sweeps 204.690 mHa
+[   1622s]   stage7 evals=208 err~58.910
+[   1677s] STAGE shrink7 shape (8,151,44) exact err 53.875 mHa  (total evals 5682)
+[   1679s] shrink 8/8 -> (8,143,44): after prune 295.284, after sweeps 208.803 mHa
+[   1748s]   stage8 evals=207 err~63.008
+[   1820s]   stage8 evals=415 err~57.457
+[   1899s]   stage8 evals=628 err~54.525
+[   1975s]   stage8 evals=836 err~52.314
+[   2052s]   stage8 evals=1044 err~50.559
+[   2132s]   stage8 evals=1253 err~49.098
+[   2210s]   stage8 evals=1457 err~47.833
+[   2291s]   stage8 evals=1666 err~46.730
+[   2368s]   stage8 evals=1873 err~45.776
+[   2439s]   stage8 evals=2081 err~44.939
+[   2483s] STAGE final shape (8,143,44) exact err 44.195 mHa  (total evals 7919)
+[   2484s] FINAL (8, 143, 44) exact err 44.195 mHa, evals 7919, saved runs/gp8/final_8_143_44.npz
+HIST {"stage": "grow_start", "shape": "(8,214,44)", "error_mHa": 2717.4654938804756, "evals": 0, "elapsed_s": 6.432562351226807}
+HIST {"stage": "grown", "shape": "(8,214,44)", "error_mHa": 42.644323946886416, "evals": 2971, "elapsed_s": 817.7517652511597}
+HIST {"stage": "shrink1", "shape": "(8,205,44)", "error_mHa": 41.63056368964833, "evals": 3388, "elapsed_s": 932.3001573085785}
+HIST {"stage": "shrink2", "shape": "(8,196,44)", "error_mHa": 41.560276587676064, "evals": 3855, "elapsed_s": 1048.5084013938904}
+HIST {"stage": "shrink3", "shape": "(8,187,44)", "error_mHa": 42.28888745573159, "evals": 4271, "elapsed_s": 1170.8721385002136}
+HIST {"stage": "shrink4", "shape": "(8,178,44)", "error_mHa": 43.6213741179474, "evals": 4689, "elapsed_s": 1298.7138178348541}
+HIST {"stage": "shrink5", "shape": "(8,169,44)", "error_mHa": 46.77381789399741, "evals": 5002, "elapsed_s": 1422.7754487991333}
+HIST {"stage": "shrink6", "shape": "(8,160,44)", "error_mHa": 50.317362071555635, "evals": 5315, "elapsed_s": 1542.673795223236}
+HIST {"stage": "shrink7", "shape": "(8,151,44)", "error_mHa": 53.87527566622915, "evals": 5682, "elapsed_s": 1676.7706682682037}
+HIST {"stage": "final", "shape": "(8,143,44)", "error_mHa": 44.19475326460535, "evals": 7919, "elapsed_s": 2483.3305735588074}

@@ -1,0 +1,10 @@
+LAYOUT {"num_addresses": 791, "NHIGH": 50, "NLOW": 16, "NSLOTS": 800, "NHBITS": 6, "selection_qubits": 10, "padding_rows": 9, "high_computes": 43}
+k8 parts [[0, 2, 6], [1, 5, 9], [3, 4, 10], [7, 8, 13], [14, 12, 11]] F [13, 12, 13, 13, 20] full [56, 56, 56, 57, 57]
+   top-down: start 133 -> LS 143 (products 191)
+k8 parts [[0, 4, 2], [1, 9, 5], [3, 14, 12], [7, 11, 13], [8, 10, 6]] F [12, 12, 14, 13, 20] full [56, 56, 56, 57, 57]
+   top-down: start 133 -> LS 143 (products 191)
+k8 parts [[0, 9, 13], [1, 2, 5], [3, 8, 4], [7, 11, 12], [14, 10, 6]] F [13, 12, 12, 13, 21] full [56, 56, 56, 57, 57]
+   top-down: start 135 -> LS 141 (products 192)
+COMPILED {"k": 8, "products": 191, "toffoli": 240, "qubits": 99, "num_addresses": 791, "selection_qubits": 10, "high_cache": 43, "low_computes": 6, "sum_cuts": 143, "proof_toffoli": 240, "proof_hmr": 49, "kmx_sha256": "7d82e53f1d865fe0593b40f0f5f8ede975c17602f6098e6f686aaeb24b1064ca", "match_seconds": 1.1}
+RESULT {"k": 8, "products": 191, "toffoli": 240, "qubits": 99, "num_addresses": 791, "selection_qubits": 10, "high_cache": 43, "low_computes": 6, "sum_cuts": 143, "proof_toffoli": 240, "proof_hmr": 49, "kmx_sha256": "7d82e53f1d865fe0593b40f0f5f8ede975c17602f6098e6f686aaeb24b1064ca", "match_seconds": 1.1} 1071 s
+OFFICIAL_STYLE {"forward": "all 791 addresses x 64 shots correct", "reverse": "all 791 addresses x 64 shots correct", "num_vectors": 791, "selection_qubits": 10, "num_qubits": 99, "static_toffoli": 240, "executed_toffoli_per_shot_per_pass": 240.0}

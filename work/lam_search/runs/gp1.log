@@ -1,0 +1,14 @@
+Phi0 = 46.9179820851
+C47 it 500: Phi=46.918326525 f=46.918102035 g=[ 2.05e-06  3.86e-05 -1.74e-06] 242s
+C47 it 1000: Phi=46.918283906 f=46.918172705 g=[ 4.49e-06  2.05e-05 -2.19e-06] 479s
+C47 it 1001: Phi=96759874671919376.000000000 f=nan g=[3752.22  152.24    5.26] 481s
+group 0: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 0.881
+group 1: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 3.621
+group 2: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 1.239
+group 3: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 1.137
+group 4: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 0.875
+group 5: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 0.950
+group 6: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 0.854
+group 7: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 0.859
+group 8: drop col 0 dPhi=nan (new col dPhi=nan; 2nd nan) col l1 0.815
+C46 it 9: Phi=9951066169149378002944.000000000 f=27.572674826 g=[463.1  361.18   2.6 ] 3s

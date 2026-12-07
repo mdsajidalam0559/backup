@@ -1,0 +1,81 @@
+chunk 0 1s
+chunk 524288 2s
+chunk 1048576 2s
+chunk 1572864 3s
+chunk 2097152 3s
+chunk 2621440 4s
+base min margin 53936452 worst ratio 0.9989875177643798 x 3878
+  it 0 active 20000 LP 5.393651e+07 exact -4.066638e+09 viol 182923
+  it 1 active 40000 LP 5.393651e+07 exact -3.691469e+10 viol 51809
+  it 2 active 60000 LP 5.393651e+07 exact -4.018810e+10 viol 168
+  it 3 active 60168 LP 5.393651e+07 exact 5.393650e+07 viol 0
+LP full: min margin 53936505 LP bound 5.393651e+07 ratio 1.0000009826378642 T saved 0.000
+saved
+removal tests (angle -> nearest multiple of 1/4 half-turn); dToffEq = change in rotation+T cost / 4
+ rot 0 -> 7/4: infeasible (min -1847544098304108393)
+ rot 0 -> 2: infeasible (min -1051171012)
+ rot 1 -> 0: infeasible (min -17115266312)
+ rot 1 -> 1/4: infeasible (min -1921535532222016511)
+ rot 2 -> 7/4: infeasible (min -1650718223189886692)
+ rot 2 -> 2: infeasible (min -6248039788528)
+ rot 3 -> 7/4: infeasible (min -1665711084791349611)
+ rot 3 -> 2: infeasible (min -366697006623)
+ rot 4 -> 7/4: infeasible (min -1670866433039207691)
+ rot 4 -> 2: infeasible (min -1633245096819346)
+ rot 5 -> 7/4: infeasible (min -1680983748810878257)
+ rot 5 -> 2: infeasible (min -102551425909108)
+ rot 6 -> 7/4: infeasible (min -1224718126478219261)
+ rot 6 -> 2: infeasible (min -408239359222957795)
+ rot 7 -> 7/4: infeasible (min -1667528214858002677)
+ rot 7 -> 2: infeasible (min -26468658913405313)
+ rot 8 -> 7/4: infeasible (min -1427776520017348747)
+ rot 8 -> 2: infeasible (min -203968021392888108)
+ rot 9 -> 7/4: infeasible (min -1665945579420711507)
+ rot 9 -> 2: infeasible (min -13117622882560488)
+ rot 10 -> 7/4: infeasible (min -1537228660942056165)
+ rot 10 -> 2: infeasible (min -466985733)
+ rot 11 -> 7/4: infeasible (min -1537228625469974389)
+ rot 11 -> 2: infeasible (min -8524234012)
+ rot 12 -> 7/4: infeasible (min -1537225707758559325)
+ rot 12 -> 2: infeasible (min -2919487589490)
+ rot 13 -> 7/4: infeasible (min -1537228478401187571)
+ rot 13 -> 2: infeasible (min -178439120993)
+ rot 14 -> 7/4: infeasible (min -1655160065623883936)
+ rot 14 -> 2: infeasible (min -808536694166630)
+ rot 15 -> 7/4: infeasible (min None)
+ rot 15 -> 2: infeasible (min -50646809216340)
+ rot 16 -> 7/4: infeasible (min -1665331021371368278)
+ rot 16 -> 2: infeasible (min -54117893)
+ rot 17 -> 7/4: infeasible (min None)
+ rot 17 -> 2: infeasible (min -2083800583)
+ rot 18 -> 7/4: infeasible (min -1613531601976051393)
+ rot 18 -> 2: infeasible (min -39177943487)
+ rot 19 -> 7/4: infeasible (min -1537227929785047476)
+ rot 19 -> 2: infeasible (min -709908705947)
+ rot 20 -> 7/4: infeasible (min -1655580090942822461)
+ rot 20 -> 2: infeasible (min -12584534282519)
+ rot 21 -> 7/4: infeasible (min -1669886897908289091)
+ rot 21 -> 2: infeasible (min -203828391609190)
+ rot 22 -> 7/4: infeasible (min -831363418444738621)
+ rot 22 -> 2: infeasible (min -831363412368071031)
+ rot 23 -> 7/4: infeasible (min -1627544852062319016)
+ rot 23 -> 2: infeasible (min -52501410406666065)
+ rot 24 -> 7/4: infeasible (min -1670452198955360990)
+ rot 24 -> 2: infeasible (min -3268933330730303)
+ rot 25 -> 7/4: infeasible (min None)
+ rot 25 -> 2: infeasible (min -6590961816028759)
+ rot 26 -> 7/4: infeasible (min -1501426367669105735)
+ rot 26 -> 2: infeasible (min -100095048512206060)
+ rot 27 -> 7/4: infeasible (min -1537228630306573876)
+ rot 27 -> 2: infeasible (min -189921964)
+ rot 28 -> 7/4: infeasible (min -1537228628612204701)
+ rot 28 -> 2: infeasible (min -4214090524)
+ rot 29 -> 7/4: infeasible (min -1537228540968781999)
+ rot 29 -> 2: infeasible (min -86801640295)
+ rot 30 -> 7/4: infeasible (min -1537227168734485542)
+ rot 30 -> 2: infeasible (min -1461308728084)
+ rot 31 -> 7/4: infeasible (min -1654433163553758185)
+ rot 31 -> 2: infeasible (min -25186922158209)
+ rot 32 -> 7/4: infeasible (min None)
+ rot 32 -> 2: infeasible (min -406160885299762)
+done 6969s

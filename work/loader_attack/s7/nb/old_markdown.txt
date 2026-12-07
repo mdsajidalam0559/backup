@@ -1,0 +1,577 @@
+######## v13
+--- cell 1
+# QCC | Shorter Chemistry Loaders | LB 33.18910
+
+Public score of this version: **33.18910** (version 12: 33.17067).
+
+**What this version changes.** Only the chemistry. Eight of the fifteen angle loaders are new and shorter:
+
+| Loaders | Public (maoxin123) | Ours | Saved per pass |
+|---|---:|---:|---:|
+| batches 2, 3, 4, 6, 9, 10, 12 | 217 each | **216** each | 7 |
+| batch 14 | 211 | **207** | 4 |
+| the other seven | unchanged | unchanged | 0 |
+| one pass | 3,357 | **3,346** | **11** |
+
+The loaders run twice, so the chemistry T count drops from 13,214 to **13,192**. λ_eff, E_gap and both errors are
+identical in the official verifier. The invsqrt `bb676b95` and the DQI are the same files as in version 12.
+
+**What a loader is.** It XORs 35 bits into the word registers, for 1,219 addresses. An address is a *bank* (7 bits, 77
+banks) and a *low* part (4 bits, 16 columns). As in maoxin123's loaders, 82 cached ANDs hold all bank functions, all low
+functions and 8 mixed ones. After that, every Toffoli adds one product `u · v` to a chosen set of outputs (its *mask* c).
+On 14 of the 16 low columns, `u = α(bank) + q1(low)` and `v = β(bank) + q2(low)`, so the product contributes
+
+&nbsp;&nbsp;&nbsp;&nbsp;`c ⊗ (α(bank) · q2 + β(bank) · q1)`,
+
+which covers two dimensions, `c ⊗ q1` and `c ⊗ q2`. The number of products is therefore half the number of dimensions that
+all 76 banks together need. The two special columns (7 and 14) cost a few more.
+
+**What is new here.** Let Z be the space orthogonal to everything the products cover. A larger Z means fewer products, but
+the products that remain must still span all of its orthogonal space. In the public solutions we checked (batches 2, 8 and
+14), Z contains no rank-one element at all. We plant low-rank elements in Z first and search only the rest:
+
+1. **Block 1 (8 outputs, 89 dimensions).** A rank-3 element of Z leaves one mask in eight unconstrained. Every random
+   3-dimensional space of low functions contains one with probability about 1/8, so we collect 500,000 of them in about a
+   minute and look for four that share an 8-dimensional output space. A GPU search then finds the remaining part of Z.
+2. **Block 2 (8 outputs, 88 dimensions).** The 45 products of block 1 may also feed the outputs of block 2, at no cost. We
+   use these 45 free bits per output to force four elements `u ⊗ x1 + v ⊗ x2` into Z, one per pair of outputs.
+3. **Block 3 (8 outputs, 83 dimensions).** The 89 products so far can remove one whole low column from every remaining output.
+4. **Special columns.** The 76 banks are split into five groups. Each group is one linear system that must be consistent.
+   A GPU search collects up to 30,000 consistent groups of 15 banks and looks for a partition. One bank may
+   be matched by the XOR of three groups, which makes a partition much easier to find.
+
+That gives 89 + 88 + 83 = 260 dimensions instead of 262, so one Toffoli less in seven loaders.
+
+**Batch 14** saves four. It is the last batch, and 285 of its 6,095 words are multiplied by an amplitude of zero (below 1e-10).
+These words are free. They let nine rank-one elements into Z, and block 1 needs 71 dimensions for 7 outputs (the public solution needs 78).
+Our loader writes 263 new words there.
+
+**Checks.** The next cells rebuild every file from the public inputs. The new loaders are stored as their products only
+(39 KB in total); the notebook emits the circuits, simulates them forward and back on all 1,219 addresses, compares them
+with the public loaders, and runs the unmodified official verifiers on every file.
+
+The method was found by our own analysis of the public circuits. maoxin123's layout (feature cache, 4-bit low split, special
+columns, measured uncomputation) is unchanged, and it is what makes this possible.
+--- cell 10
+## Credits and thanks
+
+Most of the circuits here are other people's published work. We re-solve eight of the fifteen chemistry loaders, rewrite
+eight gates of the DQI and refit the weights of one table.
+Thank you all.
+
+- **Syed Asad Ali** (`syed3000/vqcc-own-circuit-portfolio`, Apache-2.0) built the original inverse-square-root and DQI
+  generator lines that both circuits come from. The NOTICE of that portfolio requires us to say so first.
+  - **rithvikredrouthu / team "Shut up and Calculate"**: the invsqrt parent `d2148a7c` (37 qubits).
+  - **tonylica (Tony Li)**: the DQI decoder `4b572141` (900 qubits), from "Quantum AI 32.85306 Ready", which this notebook
+    rewrites in ten places. It builds on team ThemBones' decoder and on Atakan Aldemir, SomeJoint and James Day (jday96314).
+- **evgendvorkin**: the DQI rewrite `CCZ q103 q54 q163` → `CZ q103 q54` (DQI `1e6787a0`), from "Google Quantum AI |
+  Deep EDA with Analogies".
+- **ozertuu (Ertuğrul Özer)**: the DQI rewrite that deletes `CCZ q63 q507 q204 if b49140` (DQI `141f02ac`), from
+  "Google Quantum AI VQCC 33.170350". Also the new words and loaders of our version 10, and the public table `fc4b4c01`.
+- **maoxin123**: the 15 chemistry loaders (3,357 Toffolis per pass) and the table `508364c7` that we compare with, from
+  "QCC 33.17 | 3,357-Toffoli chemistry loaders", version 3 (2026-11-22 12:58 UTC). Seven of these loaders are used
+  unchanged. Our eight follow their layout (82 cached features, 4-bit low split, special columns 7 and 14, tail products,
+  measured uncomputation); only the choice of the products is ours. maoxin123's short note on the method (matroid parity, FWHT) pointed us
+  to the right kind of search. We take that notebook's output, which also carries the invsqrt `bb676b95` and the DQI `4b572141`.
+- **prvsiyan**: the table `70ace3ef` that we refit, from "Verifier-Guided Quantum Circuit Optimization" (2026-11-21).
+  It is prvsiyan's refit of leotang09's table, and that output also carries the parent invsqrt `d2148a7c`.
+- **leotang09 (Leo Tang)**: the table that prvsiyan's refit starts from (`edf0f87b`, as prvsiyan's notebook records), the
+  table `51f412e9` (2026-11-21 14:05 UTC, compared in version 11), and the new-word tables we used in versions 9 and 10.
+- **varianceofx**: the three-T phase edit that turns `d2148a7c` into `bb676b95`, from "VQCC Three T Phase Compiler".
+- **manwithacat (James Barlow)**, **mizeroluckygall**, **alexchilton**, **areebbb**, **asteriospanoras**, **lucifer19**,
+  **arsen123** and others: their public sets, ledgers and salt studies.
+- **The table design and the words**: team ThemBones (Danish Ali), Almond Labs, Lera / marculera and everyone named in
+  their NOTICE files.
+- **Google Quantum AI**: kickmix, the official verifiers and the tasks.
+
+Our earlier versions are in this notebook's version history:
+- DQI swap collapse, −24 Toffolis;
+- the port of manwithacat's 19-Toffoli GF(2⁶) inverse, −9;
+- loader and table exchanges;
+- the dead-word chain DP, LB 33.10186;
+- the 3,375-T loaders with a tightened table, LB 33.13517;
+- the 3,372-T loaders with a refit of Leo's first table, LB 33.13877;
+- varianceofx's 3-T phase fold with a refit of Leo's newest table, LB 33.14394;
+- maoxin123's 3,357-T loaders with prvsiyan's table, refit by us, LB 33.17029;
+- our DQI zero-test cuts at positions 17 to 24, with evgendvorkin's and ozertuu's rewrites, LB 33.17067 (version 12; this
+  version keeps that DQI).
+
+Licence of this notebook, of `dqiscan`, of our loaders and of our weights and rewrites: Apache-2.0. Each upstream file keeps its authors' terms.
+######## v14
+--- cell 1
+# QCC | Shorter Chemistry Loaders | LB 33.19288
+
+**Version 14.** Two more loaders (batches 8 and 13) and maoxin123's newest words: T 13,192 → 13,188, λ_eff 46.917982 → 46.916189. The previous version scored 33.18910.
+
+**What this notebook does.** It takes maoxin123's newest chemistry (version 4: words, weights and 15 angle loaders) and
+replaces ten of the fifteen loaders with shorter ones of our own:
+
+| Loaders | Public (maoxin123) | Ours | Saved per pass |
+|---|---:|---:|---:|
+| batches 2, 3, 4, 6, 9, 10, 12 | 217 each | **216** each | 7 |
+| batches 8 and 13 | 211 each | **210** each | 2 |
+| batch 14 | 211 | **207** | 4 |
+| the other five | unchanged | unchanged | 0 |
+| one pass | 3,357 | **3,344** | **13** |
+
+The loaders run twice, so the chemistry T count drops from 13,214 to **13,188**. λ_eff = 46.916189 is maoxin123's, unchanged.
+The invsqrt `bb676b95` and the DQI are the same files as in our version 12.
+
+**What a loader is.** It XORs 35 bits into the word registers, for 1,219 addresses. An address is a *bank* (7 bits, 77
+banks) and a *low* part (4 bits, 16 columns). As in maoxin123's loaders, 82 cached ANDs hold all bank functions, all low
+functions and 8 mixed ones. After that, every Toffoli adds one product `u · v` to a chosen set of outputs (its *mask* c).
+On 14 of the 16 low columns, `u = α(bank) + q1(low)` and `v = β(bank) + q2(low)`, so the product contributes
+
+&nbsp;&nbsp;&nbsp;&nbsp;`c ⊗ (α(bank) · q2 + β(bank) · q1)`,
+
+which covers two dimensions, `c ⊗ q1` and `c ⊗ q2`. The number of products is therefore half the number of dimensions that
+all 76 banks together need. The two special columns (7 and 14) cost a few more.
+
+**The idea.** Let Z be the space orthogonal to everything the products cover. A larger Z means fewer products, but
+the products that remain must still span all of its orthogonal space. In the public solutions we checked (batches 2, 8 and
+14), Z contains no rank-one element at all. We plant low-rank elements in Z first and search only the rest:
+
+1. **Block 1 (8 outputs, 89 dimensions).** A rank-3 element of Z leaves one mask in eight unconstrained. Random
+   3-dimensional spaces of low functions contain one with probability 1/8 (24 outputs) or 1/64 (23 outputs), so we collect
+   hundreds of thousands of them and look for four that share an 8-dimensional output space. A GPU search then finds the
+   remaining part of Z.
+2. **Block 2.** The 45 products of block 1 may also feed the outputs of block 2, at no cost. We use these 45 free bits per
+   output to force elements `u ⊗ x1 + v ⊗ x2` into Z, one per pair of outputs. For the 23-output loaders we add a second
+   layer, `u ⊗ x3 + u' ⊗ x4`, which links the pairs. Such pairs are the right shape: longer chains also satisfy the
+   equations, but then the products can no longer span what they must (we tried, and the shortfall is exactly predictable).
+3. **Block 3 (8 outputs, 83 dimensions).** The products so far can remove one whole low column from every remaining output.
+4. **Special columns.** The 76 banks are split into five groups. Each group is one linear system that must be consistent.
+   A GPU search collects up to 30,000 consistent groups of 15 banks and looks for a partition. One bank may
+   be matched by the XOR of three groups, which makes a partition much easier to find.
+
+That gives 89 + 88 + 83 = 260 dimensions instead of 262 for 24 outputs, and 89 + 76 + 83 = 248 instead of 250 for 23.
+
+**Batch 14** saves 4. It is the last batch, and 285 of its 6,095 words are multiplied by an amplitude of zero (below
+1e-10). These words are free. They let nine rank-one elements into Z, and block 1 needs 71 dimensions for 7 outputs (the
+public solution needs 78).
+
+**Checks.** The next cells rebuild every file from the public inputs. The new loaders are stored as their products only
+(about 5 KB each); the notebook emits the circuits, simulates them forward and back on all 1,219 addresses, compares them
+with the public loaders, and runs the unmodified official verifiers on every file.
+
+The method was found by our own analysis of the public circuits. maoxin123's layout (feature cache, 4-bit low split, special
+columns, measured uncomputation) is unchanged, and it is what makes this possible.
+--- cell 10
+## Credits and thanks
+
+Most of the circuits here are other people's published work. We re-solve ten of the fifteen chemistry loaders and rewrite
+eight gates of the DQI.
+Thank you all.
+
+- **Syed Asad Ali** (`syed3000/vqcc-own-circuit-portfolio`, Apache-2.0) built the original inverse-square-root and DQI
+  generator lines that both circuits come from. The NOTICE of that portfolio requires us to say so first.
+  - **rithvikredrouthu / team "Shut up and Calculate"**: the invsqrt parent `d2148a7c` (37 qubits).
+  - **tonylica (Tony Li)**: the DQI decoder `4b572141` (900 qubits), from "Quantum AI 32.85306 Ready", which this notebook
+    rewrites in ten places. It builds on team ThemBones' decoder and on Atakan Aldemir, SomeJoint and James Day (jday96314).
+- **evgendvorkin**: the DQI rewrite `CCZ q103 q54 q163` → `CZ q103 q54` (DQI `1e6787a0`), from "Google Quantum AI |
+  Deep EDA with Analogies".
+- **ozertuu (Ertuğrul Özer)**: the DQI rewrite that deletes `CCZ q63 q507 q204 if b49140` (DQI `141f02ac`), from
+  "Google Quantum AI VQCC 33.170350". Also the new words and loaders of our version 10, and the public table `fc4b4c01`.
+- **maoxin123**: the chemistry of this version. Words, weights and the table `ec85d969`, and the 15 loaders (3,357 Toffolis per
+  pass), from "QCC 33.17 | 3,357-Toffoli chemistry loaders", version 4 (2026-11-24 11:50 UTC). Five of these loaders are used
+  unchanged. Our ten follow their layout (82 cached features, 4-bit low split, special columns 7 and 14, tail products,
+  measured uncomputation); only the choice of the products is ours. maoxin123's short note on the method (matroid parity,
+  FWHT) pointed us to the right kind of search. We take that notebook's output, which also carries the invsqrt `bb676b95` and
+  the DQI `4b572141`.
+- **prvsiyan**, **leotang09 (Leo Tang)**: the tables that our versions 8 to 13 refitted. prvsiyan's output also carries the parent
+  invsqrt `d2148a7c`.
+- **varianceofx**: the three-T phase edit that turns `d2148a7c` into `bb676b95`, from "VQCC Three T Phase Compiler".
+- **manwithacat (James Barlow)**, **mizeroluckygall**, **alexchilton**, **areebbb**, **asteriospanoras**, **lucifer19**,
+  **arsen123** and others: their public sets, ledgers and salt studies.
+- **The table design and the words**: team ThemBones (Danish Ali), Almond Labs, Lera / marculera and everyone named in
+  their NOTICE files.
+- **Google Quantum AI**: kickmix, the official verifiers and the tasks.
+
+Our earlier versions are in this notebook's version history:
+- DQI swap collapse, −24 Toffolis;
+- the port of manwithacat's 19-Toffoli GF(2⁶) inverse, −9;
+- loader and table exchanges;
+- the dead-word chain DP, LB 33.10186;
+- the 3,375-T loaders with a tightened table, LB 33.13517;
+- the 3,372-T loaders with a refit of Leo's first table, LB 33.13877;
+- varianceofx's 3-T phase fold with a refit of Leo's newest table, LB 33.14394;
+- maoxin123's 3,357-T loaders with prvsiyan's table, refit by us, LB 33.17029;
+- our DQI zero-test cuts at positions 17 to 24, with evgendvorkin's and ozertuu's rewrites, LB 33.17067 (version 12; this
+  version keeps that DQI);
+- eight shorter loaders on maoxin123's earlier words, LB 33.18910 (version 13).
+
+Licence of this notebook, of `dqiscan`, of our loaders and of our rewrites: Apache-2.0. Each upstream file keeps its authors' terms.
+######## v15
+--- cell 1
+# QCC | Shorter Chemistry Loaders | LB 33.21010
+
+**Version 15.** All ten loaders are shorter again (seven with a ninth mixed function on the same ancillas, batches 8 and 13 with three corrections per column, batch 14 with one planted element more), and the weights are refitted from ozertuu's: T 13,188 → 13,168, λ_eff 46.916189 → 46.914377. The previous version scored 33.19287 (its title said 33.19288).
+
+**What this notebook does.** It takes maoxin123's newest chemistry (version 4: words and 15 angle loaders), replaces ten of the
+fifteen loaders with shorter ones of our own, and refits ozertuu's newest weights for the same words:
+
+| Loaders | Public (maoxin123) | Ours | Saved per pass |
+|---|---:|---:|---:|
+| batches 2, 3, 4, 6, 9, 10 and 12 | 217 each | **215** each | 14 |
+| batches 8 and 13 | 211 each | **209** each | 4 |
+| batch 14 | 211 | **206** | 5 |
+| the other five | unchanged | unchanged | 0 |
+| one pass | 3,357 | **3,334** | **23** |
+
+The loaders run twice, so the chemistry T count drops from 13,214 to **13,168**. The weights give λ_eff = **46.914377**
+(maoxin123's: 46.916189; ozertuu's public refit, from which ours starts: 46.914532). The invsqrt `bb676b95` and the DQI are the same files as in our version 12.
+
+**What a loader is.** It XORs 35 bits into the word registers, for 1,219 addresses. An address is a *bank* (7 bits, 77
+banks) and a *low* part (4 bits, 16 columns). As in maoxin123's loaders, 82 ancillas hold all bank functions, all low
+functions and some mixed ones. After that, every Toffoli adds one product `u · v` to a chosen set of outputs (its *mask* c).
+On 14 of the 16 low columns, `u = α(bank) + q1(low)` and `v = β(bank) + q2(low)`, so the product contributes
+
+&nbsp;&nbsp;&nbsp;&nbsp;`c ⊗ (α(bank) · q2 + β(bank) · q1)`,
+
+which covers two dimensions, `c ⊗ q1` and `c ⊗ q2`. The number of products is therefore half the number of dimensions that
+all 76 banks together need. The two special columns (7 and 14) cost a few more.
+
+**The idea.** Let Z be the space orthogonal to everything the products cover. A larger Z means fewer products, but
+the products that remain must still span all of its orthogonal space. In the public solutions we checked (batches 2, 8 and
+14), Z contains no rank-one element at all. We plant low-rank elements in Z first and search only the rest:
+
+1. **Block 1 (8 outputs, 89 dimensions).** A rank-3 element of Z leaves one mask in eight unconstrained. Random
+   3-dimensional spaces of low functions contain one with probability 1/8 (24 outputs) or 1/64 (23 outputs), so we collect
+   hundreds of thousands of them and look for four that share an 8-dimensional output space. A GPU search then finds the
+   remaining part of Z.
+2. **Block 2.** The 45 products of block 1 may also feed the outputs of block 2, at no cost. We use these 45 free bits per
+   output to force elements `u ⊗ x1 + v ⊗ x2` into Z, one per pair of outputs. Such pairs are the right shape: longer chains
+   also satisfy the equations, but then the products can no longer span what they must.
+3. **Block 3 (8 outputs, 83 dimensions).** The products so far can remove one whole low column from every remaining output.
+
+That gives 89 + 88 + 83 = 260 dimensions instead of 262 for 24 outputs, and 89 + 76 + 83 = 248 instead of 250 for 23.
+
+**New in this version, 1: a ninth mixed function on the same ancillas (the seven loaders with 24 outputs).** In columns 7 and 14 a
+product may shift `u` and `v` by a constant per group of banks. Eight cached functions give five groups per column, and what
+the groups cannot express costs four corrections per column (two Toffolis per column). A ninth function would allow six groups in
+column 7 and remove its four corrections, but all 82 ancillas are taken. So we free one:
+
+- The free bits of blocks 2 and 3 can also make all their products **blind to one combination λ of the banks**
+  (`Σ λ(bank) · α(bank) = 0`). Then only about 13 products of block 1 see λ.
+- These products (and the four rank-one products that repair column 14) run **first**. Afterwards one cached bank function is
+  not needed any more. It is measured away, and its ancilla takes the one bank function that the first products did not need.
+  Only 67 of the 68 bank functions are ever alive.
+- The free ancilla holds the ninth mixed function. A loader then needs 83 cached ANDs + 132 products = **215** Toffolis
+  instead of 82 + 134 = 216.
+
+**New in this version, 2: three corrections per column (batches 8 and 13).** The partitions of the banks are easier than we
+thought. A bank may belong to the XOR of three groups, and once the other groups are solved its equations stay linear in the
+last one, so the last group has eight choices per bank instead of one. We list a few thousand consistent groups of 15 banks on
+the GPU, look for three disjoint ones whose XOR also fits a further bank, and solve the remaining two groups on the CPU. With
+three corrections per column instead of four a loader needs 82 + 127 = **209** Toffolis.
+
+**Batch 14** saves 5. It is the last batch, and 285 of its 6,095 words are multiplied by an amplitude of zero (below
+1e-10). These words are free. They let nine rank-one elements into Z, and block 1 needs 71 dimensions for 7 outputs (the
+public solution needs 78). Six planted elements in block 2 save one dimension more.
+
+**Checks.** The next cells rebuild every file from the public inputs. The new loaders are stored as their products only
+(about 5 KB each); the notebook emits the circuits, simulates them forward and back on all 1,219 addresses, compares them
+with the public loaders, and runs the unmodified official verifiers on every file.
+
+The method was found by our own analysis of the public circuits. maoxin123's layout (feature cache, 4-bit low split, special
+columns, measured uncomputation) is unchanged, and it is what makes this possible.
+--- cell 10
+## Credits and thanks
+
+Most of the circuits here are other people's published work. We re-solve ten of the fifteen chemistry loaders and rewrite
+eight gates of the DQI.
+Thank you all.
+
+- **Syed Asad Ali** (`syed3000/vqcc-own-circuit-portfolio`, Apache-2.0) built the original inverse-square-root and DQI
+  generator lines that both circuits come from. The NOTICE of that portfolio requires us to say so first.
+  - **rithvikredrouthu / team "Shut up and Calculate"**: the invsqrt parent `d2148a7c` (37 qubits).
+  - **tonylica (Tony Li)**: the DQI decoder `4b572141` (900 qubits), from "Quantum AI 32.85306 Ready", which this notebook
+    rewrites in ten places. It builds on team ThemBones' decoder and on Atakan Aldemir, SomeJoint and James Day (jday96314).
+- **evgendvorkin**: the DQI rewrite `CCZ q103 q54 q163` → `CZ q103 q54` (DQI `1e6787a0`), from "Google Quantum AI |
+  Deep EDA with Analogies".
+- **ozertuu (Ertuğrul Özer)**: the DQI rewrite that deletes `CCZ q63 q507 q204 if b49140` (DQI `141f02ac`), from
+  "Google Quantum AI VQCC 33.170350". **The chemistry weights of this version start from ozertuu's refit** (λ_eff 46.914532, output of
+  `ozertuu/google-quantum-ai-vqcc-33-17067-sota-apex`, 2026-11-24 15:06 UTC); we only tighten it further. Also the new words and loaders
+  of our version 10, and the public table `fc4b4c01`.
+- **maoxin123**: the chemistry of this version. Words and the table `ec85d969`, and the 15 loaders (3,357 Toffolis per
+  pass), from "QCC 33.17 | 3,357-Toffoli chemistry loaders", version 4 (2026-11-24 11:50 UTC). Five of these loaders are used
+  unchanged. Our ten follow their layout (82 cached features, 4-bit low split, special columns 7 and 14, tail products,
+  measured uncomputation); only the choice of the products is ours. maoxin123's short note on the method (matroid parity,
+  FWHT) pointed us to the right kind of search. We take that notebook's output, which also carries the invsqrt `bb676b95` and
+  the DQI `4b572141`.
+- **prvsiyan**, **leotang09 (Leo Tang)**: the tables that our versions 8 to 13 refitted. prvsiyan's output also carries the parent
+  invsqrt `d2148a7c`.
+- **varianceofx**: the three-T phase edit that turns `d2148a7c` into `bb676b95`, from "VQCC Three T Phase Compiler".
+- **manwithacat (James Barlow)**, **mizeroluckygall**, **alexchilton**, **areebbb**, **asteriospanoras**, **lucifer19**,
+  **arsen123** and others: their public sets, ledgers and salt studies.
+- **The table design and the words**: team ThemBones (Danish Ali), Almond Labs, Lera / marculera and everyone named in
+  their NOTICE files.
+- **Google Quantum AI**: kickmix, the official verifiers and the tasks.
+
+Our earlier versions are in this notebook's version history:
+- DQI swap collapse, −24 Toffolis;
+- the port of manwithacat's 19-Toffoli GF(2⁶) inverse, −9;
+- loader and table exchanges;
+- the dead-word chain DP, LB 33.10186;
+- the 3,375-T loaders with a tightened table, LB 33.13517;
+- the 3,372-T loaders with a refit of Leo's first table, LB 33.13877;
+- varianceofx's 3-T phase fold with a refit of Leo's newest table, LB 33.14394;
+- maoxin123's 3,357-T loaders with prvsiyan's table, refit by us, LB 33.17029;
+- our DQI zero-test cuts at positions 17 to 24, with evgendvorkin's and ozertuu's rewrites, LB 33.17067 (version 12; this
+  version keeps that DQI);
+- eight shorter loaders on maoxin123's earlier words, LB 33.18910 (version 13);
+- ten shorter loaders on maoxin123's newest words, LB 33.19287 (version 14; its title said 33.19288, one unit too high in the last digit).
+
+Licence of this notebook, of `dqiscan`, of our loaders and of our rewrites: Apache-2.0. Each upstream file keeps its authors' terms.
+######## v16
+--- cell 1
+# QCC | Shorter Chemistry Loaders | LB 33.21011
+
+**Version 16.** Same loaders as version 15 (T 13,168). The weights are refitted once more, by many short restarts: λ_eff 46.914377 → 46.914326. The previous version scored 33.21010.
+
+**What this notebook does.** It takes maoxin123's newest chemistry (version 4: words and 15 angle loaders), replaces ten of the
+fifteen loaders with shorter ones of our own, and refits ozertuu's newest weights for the same words:
+
+| Loaders | Public (maoxin123) | Ours | Saved per pass |
+|---|---:|---:|---:|
+| batches 2, 3, 4, 6, 9, 10 and 12 | 217 each | **215** each | 14 |
+| batches 8 and 13 | 211 each | **209** each | 4 |
+| batch 14 | 211 | **206** | 5 |
+| the other five | unchanged | unchanged | 0 |
+| one pass | 3,357 | **3,334** | **23** |
+
+The loaders run twice, so the chemistry T count drops from 13,214 to **13,168**. The weights give λ_eff = **46.914326**
+(maoxin123's: 46.916189; ozertuu's public refit, from which ours starts: 46.914532). The invsqrt `bb676b95` and the DQI are the same files as in our version 12.
+
+**What a loader is.** It XORs 35 bits into the word registers, for 1,219 addresses. An address is a *bank* (7 bits, 77
+banks) and a *low* part (4 bits, 16 columns). As in maoxin123's loaders, 82 ancillas hold all bank functions, all low
+functions and some mixed ones. After that, every Toffoli adds one product `u · v` to a chosen set of outputs (its *mask* c).
+On 14 of the 16 low columns, `u = α(bank) + q1(low)` and `v = β(bank) + q2(low)`, so the product contributes
+
+&nbsp;&nbsp;&nbsp;&nbsp;`c ⊗ (α(bank) · q2 + β(bank) · q1)`,
+
+which covers two dimensions, `c ⊗ q1` and `c ⊗ q2`. The number of products is therefore half the number of dimensions that
+all 76 banks together need. The two special columns (7 and 14) cost a few more.
+
+**The idea.** Let Z be the space orthogonal to everything the products cover. A larger Z means fewer products, but
+the products that remain must still span all of its orthogonal space. In the public solutions we checked (batches 2, 8 and
+14), Z contains no rank-one element at all. We plant low-rank elements in Z first and search only the rest:
+
+1. **Block 1 (8 outputs, 89 dimensions).** A rank-3 element of Z leaves one mask in eight unconstrained. Random
+   3-dimensional spaces of low functions contain one with probability 1/8 (24 outputs) or 1/64 (23 outputs), so we collect
+   hundreds of thousands of them and look for four that share an 8-dimensional output space. A GPU search then finds the
+   remaining part of Z.
+2. **Block 2.** The 45 products of block 1 may also feed the outputs of block 2, at no cost. We use these 45 free bits per
+   output to force elements `u ⊗ x1 + v ⊗ x2` into Z, one per pair of outputs. Such pairs are the right shape: longer chains
+   also satisfy the equations, but then the products can no longer span what they must.
+3. **Block 3 (8 outputs, 83 dimensions).** The products so far can remove one whole low column from every remaining output.
+
+That gives 89 + 88 + 83 = 260 dimensions instead of 262 for 24 outputs, and 89 + 76 + 83 = 248 instead of 250 for 23.
+
+**New since version 15, 1: a ninth mixed function on the same ancillas (the seven loaders with 24 outputs).** In columns 7 and 14 a
+product may shift `u` and `v` by a constant per group of banks. Eight cached functions give five groups per column, and what
+the groups cannot express costs four corrections per column (two Toffolis per column). A ninth function would allow six groups in
+column 7 and remove its four corrections, but all 82 ancillas are taken. So we free one:
+
+- The free bits of blocks 2 and 3 can also make all their products **blind to one combination λ of the banks**
+  (`Σ λ(bank) · α(bank) = 0`). Then only about 13 products of block 1 see λ.
+- These products (and the four rank-one products that repair column 14) run **first**. Afterwards one cached bank function is
+  not needed any more. It is measured away, and its ancilla takes the one bank function that the first products did not need.
+  Only 67 of the 68 bank functions are ever alive.
+- The free ancilla holds the ninth mixed function. A loader then needs 83 cached ANDs + 132 products = **215** Toffolis
+  instead of 82 + 134 = 216.
+
+**New since version 15, 2: three corrections per column (batches 8 and 13).** The partitions of the banks are easier than we
+thought. A bank may belong to the XOR of three groups, and once the other groups are solved its equations stay linear in the
+last one, so the last group has eight choices per bank instead of one. We list a few thousand consistent groups of 15 banks on
+the GPU, look for three disjoint ones whose XOR also fits a further bank, and solve the remaining two groups on the CPU. With
+three corrections per column instead of four a loader needs 82 + 127 = **209** Toffolis.
+
+**Batch 14** saves 5. It is the last batch, and 285 of its 6,095 words are multiplied by an amplitude of zero (below
+1e-10). These words are free. They let nine rank-one elements into Z, and block 1 needs 71 dimensions for 7 outputs (the
+public solution needs 78). Six planted elements in block 2 save one dimension more.
+
+**Checks.** The next cells rebuild every file from the public inputs. The new loaders are stored as their products only
+(about 5 KB each); the notebook emits the circuits, simulates them forward and back on all 1,219 addresses, compares them
+with the public loaders, and runs the unmodified official verifiers on every file.
+
+The method was found by our own analysis of the public circuits. maoxin123's layout (feature cache, 4-bit low split, special
+columns, measured uncomputation) is unchanged, and it is what makes this possible.
+--- cell 10
+## Credits and thanks
+
+Most of the circuits here are other people's published work. We re-solve ten of the fifteen chemistry loaders and rewrite
+eight gates of the DQI.
+Thank you all.
+
+- **Syed Asad Ali** (`syed3000/vqcc-own-circuit-portfolio`, Apache-2.0) built the original inverse-square-root and DQI
+  generator lines that both circuits come from. The NOTICE of that portfolio requires us to say so first.
+  - **rithvikredrouthu / team "Shut up and Calculate"**: the invsqrt parent `d2148a7c` (37 qubits).
+  - **tonylica (Tony Li)**: the DQI decoder `4b572141` (900 qubits), from "Quantum AI 32.85306 Ready", which this notebook
+    rewrites in ten places. It builds on team ThemBones' decoder and on Atakan Aldemir, SomeJoint and James Day (jday96314).
+- **evgendvorkin**: the DQI rewrite `CCZ q103 q54 q163` → `CZ q103 q54` (DQI `1e6787a0`), from "Google Quantum AI |
+  Deep EDA with Analogies".
+- **ozertuu (Ertuğrul Özer)**: the DQI rewrite that deletes `CCZ q63 q507 q204 if b49140` (DQI `141f02ac`), from
+  "Google Quantum AI VQCC 33.170350". **The chemistry weights of this version start from ozertuu's refit** (λ_eff 46.914532, output of
+  `ozertuu/google-quantum-ai-vqcc-33-17067-sota-apex`, 2026-11-24 15:06 UTC); we only tighten it further. Also the new words and loaders
+  of our version 10, and the public table `fc4b4c01`.
+- **maoxin123**: the chemistry of this version. Words and the table `ec85d969`, and the 15 loaders (3,357 Toffolis per
+  pass), from "QCC 33.17 | 3,357-Toffoli chemistry loaders", version 4 (2026-11-24 11:50 UTC). Five of these loaders are used
+  unchanged. Our ten follow their layout (82 cached features, 4-bit low split, special columns 7 and 14, tail products,
+  measured uncomputation); only the choice of the products is ours. maoxin123's short note on the method (matroid parity,
+  FWHT) pointed us to the right kind of search. We take that notebook's output, which also carries the invsqrt `bb676b95` and
+  the DQI `4b572141`.
+- **prvsiyan**, **leotang09 (Leo Tang)**: the tables that our versions 8 to 13 refitted. prvsiyan's output also carries the parent
+  invsqrt `d2148a7c`.
+- **varianceofx**: the three-T phase edit that turns `d2148a7c` into `bb676b95`, from "VQCC Three T Phase Compiler".
+- **manwithacat (James Barlow)**, **mizeroluckygall**, **alexchilton**, **areebbb**, **asteriospanoras**, **lucifer19**,
+  **arsen123** and others: their public sets, ledgers and salt studies.
+- **The table design and the words**: team ThemBones (Danish Ali), Almond Labs, Lera / marculera and everyone named in
+  their NOTICE files.
+- **Google Quantum AI**: kickmix, the official verifiers and the tasks.
+
+Our earlier versions are in this notebook's version history:
+- DQI swap collapse, −24 Toffolis;
+- the port of manwithacat's 19-Toffoli GF(2⁶) inverse, −9;
+- loader and table exchanges;
+- the dead-word chain DP, LB 33.10186;
+- the 3,375-T loaders with a tightened table, LB 33.13517;
+- the 3,372-T loaders with a refit of Leo's first table, LB 33.13877;
+- varianceofx's 3-T phase fold with a refit of Leo's newest table, LB 33.14394;
+- maoxin123's 3,357-T loaders with prvsiyan's table, refit by us, LB 33.17029;
+- our DQI zero-test cuts at positions 17 to 24, with evgendvorkin's and ozertuu's rewrites, LB 33.17067 (version 12; this
+  version keeps that DQI);
+- eight shorter loaders on maoxin123's earlier words, LB 33.18910 (version 13);
+- ten shorter loaders on maoxin123's newest words, LB 33.19287 (version 14; its title said 33.19288, one unit too high in the last digit);
+- a ninth mixed function on the same ancillas and three corrections per column, T 13,168, LB 33.21010 (version 15).
+
+Licence of this notebook, of `dqiscan`, of our loaders and of our rewrites: Apache-2.0. Each upstream file keeps its authors' terms.
+######## v17
+--- cell 1
+# QCC | Shorter Chemistry Loaders | LB 33.21179
+
+**Version 17.** Batch 14 needs two corrections less, which is one Toffoli: 206 → 205, so T 13,168 → 13,166. The other loaders are those of version 15; λ_eff = 46.914325. The previous version scored 33.21011.
+
+**What this notebook does.** It takes maoxin123's newest chemistry (version 4: words and 15 angle loaders), replaces ten of the
+fifteen loaders with shorter ones of our own, and refits ozertuu's newest weights for the same words:
+
+| Loaders | Public (maoxin123) | Ours | Saved per pass |
+|---|---:|---:|---:|
+| batches 2, 3, 4, 6, 9, 10 and 12 | 217 each | **215** each | 14 |
+| batches 8 and 13 | 211 each | **209** each | 4 |
+| batch 14 | 211 | **205** | 6 |
+| the other five | unchanged | unchanged | 0 |
+| one pass | 3,357 | **3,333** | **24** |
+
+The loaders run twice, so the chemistry T count drops from 13,214 to **13,166**. The weights give λ_eff = **46.914325**
+(maoxin123's: 46.916189; ozertuu's public refit, from which ours starts: 46.914532). The invsqrt `bb676b95` and the DQI are the same files as in our version 12.
+
+**What a loader is.** It XORs 35 bits into the word registers, for 1,219 addresses. An address is a *bank* (7 bits, 77
+banks) and a *low* part (4 bits, 16 columns). As in maoxin123's loaders, 82 ancillas hold all bank functions, all low
+functions and some mixed ones. After that, every Toffoli adds one product `u · v` to a chosen set of outputs (its *mask* c).
+On 14 of the 16 low columns, `u = α(bank) + q1(low)` and `v = β(bank) + q2(low)`, so the product contributes
+
+&nbsp;&nbsp;&nbsp;&nbsp;`c ⊗ (α(bank) · q2 + β(bank) · q1)`,
+
+which covers two dimensions, `c ⊗ q1` and `c ⊗ q2`. The number of products is therefore half the number of dimensions that
+all 76 banks together need. The two special columns (7 and 14) cost a few more.
+
+**The idea.** Let Z be the space orthogonal to everything the products cover. A larger Z means fewer products, but
+the products that remain must still span all of its orthogonal space. In the public solutions we checked (batches 2, 8 and
+14), Z contains no rank-one element at all. We plant low-rank elements in Z first and search only the rest:
+
+1. **Block 1 (8 outputs, 89 dimensions).** A rank-3 element of Z leaves one mask in eight unconstrained. Random
+   3-dimensional spaces of low functions contain one with probability 1/8 (24 outputs) or 1/64 (23 outputs), so we collect
+   hundreds of thousands of them and look for four that share an 8-dimensional output space. A GPU search then finds the
+   remaining part of Z.
+2. **Block 2.** The 45 products of block 1 may also feed the outputs of block 2, at no cost. We use these 45 free bits per
+   output to force elements `u ⊗ x1 + v ⊗ x2` into Z, one per pair of outputs. Such pairs are the right shape: longer chains
+   also satisfy the equations, but then the products can no longer span what they must.
+3. **Block 3 (8 outputs, 83 dimensions).** The products so far can remove one whole low column from every remaining output.
+
+That gives 89 + 88 + 83 = 260 dimensions instead of 262 for 24 outputs, and 89 + 76 + 83 = 248 instead of 250 for 23.
+
+**New since version 15, 1: a ninth mixed function on the same ancillas (the seven loaders with 24 outputs).** In columns 7 and 14 a
+product may shift `u` and `v` by a constant per group of banks. Eight cached functions give five groups per column, and what
+the groups cannot express costs four corrections per column (two Toffolis per column). A ninth function would allow six groups in
+column 7 and remove its four corrections, but all 82 ancillas are taken. So we free one:
+
+- The free bits of blocks 2 and 3 can also make all their products **blind to one combination λ of the banks**
+  (`Σ λ(bank) · α(bank) = 0`). Then only about 13 products of block 1 see λ.
+- These products (and the four rank-one products that repair column 14) run **first**. Afterwards one cached bank function is
+  not needed any more. It is measured away, and its ancilla takes the one bank function that the first products did not need.
+  Only 67 of the 68 bank functions are ever alive.
+- The free ancilla holds the ninth mixed function. A loader then needs 83 cached ANDs + 132 products = **215** Toffolis
+  instead of 82 + 134 = 216.
+
+**New since version 15, 2: three corrections per column (batches 8 and 13).** The partitions of the banks are easier than we
+thought. A bank may belong to the XOR of three groups, and once the other groups are solved its equations stay linear in the
+last one, so the last group has eight choices per bank instead of one. We list a few thousand consistent groups of 15 banks on
+the GPU, look for three disjoint ones whose XOR also fits a further bank, and solve the remaining two groups on the CPU. With
+three corrections per column instead of four a loader needs 82 + 127 = **209** Toffolis.
+
+**New in this version: batch 14 with five corrections instead of seven** (three in column 7, two in column 14): 82 + 123 = **205**
+Toffolis. With two corrections a group of 15 banks is consistent with probability about 2⁻³⁸, so we use the banks with unused words
+(fewer equations) evenly, let a bank with only 12 equations be the XOR of three groups, and find the last two groups on the GPU by
+treating every (bank, choice) pair as a virtual bank of its own.
+
+**Batch 14** saves 6. It is the last batch, and 285 of its 6,095 words are multiplied by an amplitude of zero (below
+1e-10). These words are free. They let nine rank-one elements into Z, and block 1 needs 71 dimensions for 7 outputs (the
+public solution needs 78). Six planted elements in block 2 save one dimension more.
+
+**Checks.** The next cells rebuild every file from the public inputs. The new loaders are stored as their products only
+(about 5 KB each); the notebook emits the circuits, simulates them forward and back on all 1,219 addresses, compares them
+with the public loaders, and runs the unmodified official verifiers on every file.
+
+The method was found by our own analysis of the public circuits. maoxin123's layout (feature cache, 4-bit low split, special
+columns, measured uncomputation) is unchanged, and it is what makes this possible.
+--- cell 10
+## Credits and thanks
+
+Most of the circuits here are other people's published work. We re-solve ten of the fifteen chemistry loaders and rewrite
+eight gates of the DQI.
+Thank you all.
+
+- **Syed Asad Ali** (`syed3000/vqcc-own-circuit-portfolio`, Apache-2.0) built the original inverse-square-root and DQI
+  generator lines that both circuits come from. The NOTICE of that portfolio requires us to say so first.
+  - **rithvikredrouthu / team "Shut up and Calculate"**: the invsqrt parent `d2148a7c` (37 qubits).
+  - **tonylica (Tony Li)**: the DQI decoder `4b572141` (900 qubits), from "Quantum AI 32.85306 Ready", which this notebook
+    rewrites in ten places. It builds on team ThemBones' decoder and on Atakan Aldemir, SomeJoint and James Day (jday96314).
+- **evgendvorkin**: the DQI rewrite `CCZ q103 q54 q163` → `CZ q103 q54` (DQI `1e6787a0`), from "Google Quantum AI |
+  Deep EDA with Analogies".
+- **ozertuu (Ertuğrul Özer)**: the DQI rewrite that deletes `CCZ q63 q507 q204 if b49140` (DQI `141f02ac`), from
+  "Google Quantum AI VQCC 33.170350". **The chemistry weights of this version start from ozertuu's refit** (λ_eff 46.914532, output of
+  `ozertuu/google-quantum-ai-vqcc-33-17067-sota-apex`, 2026-11-24 15:06 UTC); we only tighten it further. Also the new words and loaders
+  of our version 10, and the public table `fc4b4c01`.
+- **maoxin123**: the chemistry of this version. Words and the table `ec85d969`, and the 15 loaders (3,357 Toffolis per
+  pass), from "QCC 33.17 | 3,357-Toffoli chemistry loaders", version 4 (2026-11-24 11:50 UTC). Five of these loaders are used
+  unchanged. Our ten follow their layout (82 cached features, 4-bit low split, special columns 7 and 14, tail products,
+  measured uncomputation); only the choice of the products is ours. maoxin123's short note on the method (matroid parity,
+  FWHT) pointed us to the right kind of search. We take that notebook's output, which also carries the invsqrt `bb676b95` and
+  the DQI `4b572141`.
+- **prvsiyan**, **leotang09 (Leo Tang)**: the tables that our versions 8 to 13 refitted. prvsiyan's output also carries the parent
+  invsqrt `d2148a7c`.
+- **varianceofx**: the three-T phase edit that turns `d2148a7c` into `bb676b95`, from "VQCC Three T Phase Compiler".
+- **manwithacat (James Barlow)**, **mizeroluckygall**, **alexchilton**, **areebbb**, **asteriospanoras**, **lucifer19**,
+  **arsen123** and others: their public sets, ledgers and salt studies.
+- **The table design and the words**: team ThemBones (Danish Ali), Almond Labs, Lera / marculera and everyone named in
+  their NOTICE files.
+- **Google Quantum AI**: kickmix, the official verifiers and the tasks.
+
+Our earlier versions are in this notebook's version history:
+- DQI swap collapse, −24 Toffolis;
+- the port of manwithacat's 19-Toffoli GF(2⁶) inverse, −9;
+- loader and table exchanges;
+- the dead-word chain DP, LB 33.10186;
+- the 3,375-T loaders with a tightened table, LB 33.13517;
+- the 3,372-T loaders with a refit of Leo's first table, LB 33.13877;
+- varianceofx's 3-T phase fold with a refit of Leo's newest table, LB 33.14394;
+- maoxin123's 3,357-T loaders with prvsiyan's table, refit by us, LB 33.17029;
+- our DQI zero-test cuts at positions 17 to 24, with evgendvorkin's and ozertuu's rewrites, LB 33.17067 (version 12; this
+  version keeps that DQI);
+- eight shorter loaders on maoxin123's earlier words, LB 33.18910 (version 13);
+- ten shorter loaders on maoxin123's newest words, LB 33.19287 (version 14; its title said 33.19288, one unit too high in the last digit);
+- a ninth mixed function on the same ancillas and three corrections per column, T 13,168, LB 33.21010 (version 15);
+- the same loaders with weights refitted by many short restarts, LB 33.21011 (version 16).
+
+Licence of this notebook, of `dqiscan`, of our loaders and of our rewrites: Apache-2.0. Each upstream file keeps its authors' terms.
